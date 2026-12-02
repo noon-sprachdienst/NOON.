@@ -242,6 +242,14 @@ function fallbackMarkup(page) {
   return `<main><article><p>${escapeHtml(page.eyebrow)}</p><h1>${escapeHtml(page.title)}</h1><p>${escapeHtml(page.intro)}</p>${branchInfo}${sectionsMarkup(page)}<p><a href="${quoteHref(page.lang)}">${escapeHtml(page.cta || 'Kostenloses Angebot anfordern')}</a></p></article></main>`;
 }
 
+// index.html carries an old hand-written LocalBusiness (one Osnabrück address, open 24/7, all
+// profiles in sameAs). Every prerendered page replaces it with the schema built from the data.
+function setSchemas(html, schemas) {
+  const withoutTemplate = html.replace(/\s*<!-- JSON-LD: LocalBusiness -->\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/, '');
+  if (withoutTemplate === html) throw new Error('index.html no longer has the LocalBusiness JSON-LD block that setSchemas replaces.');
+  return withoutTemplate.replace('</head>', `${schemas.map((schema) => `  <script type="application/ld+json">${JSON.stringify(schema)}</script>`).join('\n')}\n</head>`);
+}
+
 function renderPage(page) {
   const canonical = getCanonicalUrl(page.path);
   const schemas = [getOrganizationSchema(), getWebsiteSchema(), ...getPageSchema(page)];
@@ -260,8 +268,7 @@ function renderPage(page) {
   html = html.replace(/\s*<link rel="alternate" hrefLang="[^"]*" href="[^"]*"\s*\/?>/g, '');
   html = html.replace(/\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*"\s*\/?>/g, '');
   html = html.replace('</head>', `${alternates.map((item) => `  <link rel="alternate" hreflang="${item.lang}" href="${item.href}" />`).join('\n')}\n  <link rel="alternate" hreflang="x-default" href="${xDefaultFor(page)}" />\n</head>`);
-  html = html.replace(/\s*<!-- JSON-LD: LocalBusiness -->\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/, '');
-  html = html.replace('</head>', `${schemas.map((schema) => `  <script type="application/ld+json">${JSON.stringify(schema)}</script>`).join('\n')}\n</head>`);
+  html = setSchemas(html, schemas);
   const activeService = page.kind === 'service' && page.serviceGroup === 'specialist'
     ? getServiceNavigation(page.lang).find((item) => item.id === page.serviceNavId)
     : null;
@@ -318,6 +325,7 @@ function renderSimplePage(page) {
   html = html.replace(/\s*<link rel="alternate" hrefLang="[^"]*" href="[^"]*"\s*\/?>/g, '');
   html = html.replace(/\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*"\s*\/?>/g, '');
   html = html.replace('</head>', `${alternates.join('\n')}\n  <link rel="alternate" hreflang="x-default" href="${getCanonicalUrl(basePath)}" />\n</head>`);
+  html = setSchemas(html, [getOrganizationSchema(), getWebsiteSchema()]);
   html = fillRoot(html, `<main><article><h1>${escapeHtml(page.heading)}</h1><p>${escapeHtml(page.text)}</p>${simpleExtraMarkup(basePath, page.lang)}<p><a href="${quoteHref(page.lang)}">${escapeHtml(SIMPLE_PAGE_CTA[page.lang] || SIMPLE_PAGE_CTA.de)}</a></p></article></main>`, page.lang);
   return html;
 }
@@ -358,6 +366,7 @@ function renderLanguageHome(page) {
     `  <link rel="alternate" hreflang="${meta.html}" href="${getCanonicalUrl(code === 'de' ? '/' : `/${code}`)}" />`
   ));
   html = html.replace('</head>', `${alternates.join('\n')}\n  <link rel="alternate" hreflang="x-default" href="${getCanonicalUrl('/')}" />\n</head>`);
+  html = setSchemas(html, [getOrganizationSchema(), getWebsiteSchema()]);
   html = fillRoot(html, languageHomeMarkup(meta, page.code), page.code);
   return html;
 }
