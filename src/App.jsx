@@ -29,7 +29,7 @@ import { LEGAL_PAGES } from './data/legalInfo.js';
 const LegalPage = lazy(() => import('./pages/LegalPage.jsx'));
 import { initializeAnalytics, notifyRouteChange } from './lib/analytics.js';
 import { CONTACT } from './config/contact.js';
-import { getSimplePageMeta } from './data/simplePages.js';
+import { getSimplePageMeta, isSimplePageIndexed } from './data/simplePages.js';
 import { getCanonicalUrl, getLanguageAlternates, getPricingPage, getSeoPage, LANGUAGE_HOME_META, PRICE_PAGES, SEO_LANGUAGES, SEO_PATHS } from './data/seoRoutes.js';
 
 
@@ -54,7 +54,7 @@ const getSimpleRoute = (value) => {
 
 const getLocalizedSimplePath = (simplePath, code) => (code === 'de' ? simplePath : `/${code}${simplePath}`);
 
-const getSimpleAlternates = (simplePath) => Object.keys(SEO_LANGUAGES).map((code) => ({
+const getSimpleAlternates = (simplePath) => Object.keys(SEO_LANGUAGES).filter((code) => isSimplePageIndexed(simplePath, code)).map((code) => ({
   lang: SEO_LANGUAGES[code].html,
   href: getCanonicalUrl(getLocalizedSimplePath(simplePath, code)),
 }));
@@ -236,7 +236,7 @@ export default function App() {
       <Helmet htmlAttributes={{ lang: meta.html, dir: meta.dir }}>
         <title>{m.metaTitle || m.title}</title>
         <meta name="description" content={m.description} />
-        <meta name="robots" content={isNotFound || legalPage ? 'noindex, follow' : 'index, follow'} />
+        <meta name="robots" content={isNotFound || legalPage || (simpleCanonicalPath && !isSimplePageIndexed(simpleCanonicalPath, simpleRoute.lang || lang)) ? 'noindex, follow' : 'index, follow'} />
         <meta property="og:title" content={m.metaTitle || m.title} />
         <meta property="og:description" content={m.description} />
         <meta property="og:url" content={canonicalUrl} />

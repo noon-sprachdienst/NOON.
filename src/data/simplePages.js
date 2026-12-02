@@ -238,6 +238,15 @@ export const SIMPLE_PAGE_CTA = {
   uk: 'Зв’язатися з нами',
 };
 
+// Outside German these pages are short app shells (about 100 words of own text) that Google
+// left "discovered, not indexed": noindex, no hreflang and no sitemap entry, so the crawl
+// budget goes to the real landing pages. /angebot stays indexed in every language.
+const GERMAN_ONLY_SIMPLE_PATHS = ['/termin', '/bewerbung', '/leistungen', '/fachuebersetzungen'];
+
+export function isSimplePageIndexed(path, lang) {
+  return lang === 'de' || !GERMAN_ONLY_SIMPLE_PATHS.includes(path);
+}
+
 export function getSimplePageMeta(path, lang) {
   const page = SIMPLE_PAGE_META[path];
   if (!page) return null;

@@ -393,6 +393,8 @@ const MORE = {
 
 // ------------------------------------------------------------------ batch 2 (KAN-11)
 // Language pages, express, divorce documents and an apostille guide for München.
+// The language pages link each other: before, each was linked only from the München hub.
+const LANGUAGE_LINKS = MUENCHEN_LINKS.slice(MUENCHEN_LINKS.findIndex((link) => link.href.endsWith('/arabisch/')));
 const GENERAL_LANG_LINKS = [L('beglaubigte-uebersetzung', 'Beglaubigte Übersetzung München'), L('dolmetscher', 'Dolmetscher München')];
 
 function languagePage({ slug, name, metaTitle, description, title, intro, highlights, docs, docLinks, authorities, interpreting, extras = [], faqs }) {
@@ -409,6 +411,8 @@ function languagePage({ slug, name, metaTitle, description, title, intro, highli
       [`Für welche Münchner Stellen`, authorities],
       [`${name}-Dolmetscher in München`, interpreting, GENERAL_LANG_LINKS],
       ...extras,
+      ['Weitere Sprachen in München', `Neben ${name} übersetzen wir in München alle weiteren Sprachen – auf Wunsch als Express-Übersetzung am selben Tag:`,
+        [...LANGUAGE_LINKS.filter((link) => !link.href.endsWith(`/${slug}/`)), L('express', 'Express-Übersetzung München')]],
       translationPriceSection('München'),
       digitalSection(DIGITAL_TRANSLATION),
     ],

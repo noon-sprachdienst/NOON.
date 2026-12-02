@@ -29,7 +29,7 @@ const DE_TITLES = {
   '/de/geburtsurkunde-uebersetzung': 'Geburtsurkunde übersetzen lassen – beglaubigt',
   '/de/zeugnis-uebersetzung': 'Zeugnis übersetzen lassen – beglaubigt',
   '/de/gerichtsdolmetscher': 'Gerichtsdolmetscher – beeidigte Dolmetscher für Gericht',
-  '/de/standorte/frankfurt-am-main': 'Übersetzungsbüro Frankfurt – beglaubigt ab 39 € & Dolmetscher',
+  '/de/standorte/frankfurt-am-main': 'Übersetzungsbüro Frankfurt – beglaubigte Übersetzungen ab 39 €',
 };
 
 function cleanTitle(text = '') {
@@ -40,12 +40,18 @@ function renameBrand(text) {
   return typeof text === 'string' ? text.replace(OLD_NAME, OFFICIAL_NAME) : text;
 }
 
-function baseTitle(page) {
+function baseTitle(page, paths) {
   if (DE_TITLES[page.path]) return DE_TITLES[page.path];
   if (page.kind === 'location' && page.location?.city) {
     const { city } = page.location;
     // The price is in the title: at positions 5–10 it is what makes people click (Search Console, Nov 2026).
-    if (page.lang === 'de') return `Übersetzungsbüro ${city} – beglaubigt ab 39 € & Dolmetscher`;
+    // A city with its own interpreter page keeps "Dolmetscher" out of the hub title, so the two
+    // pages do not compete for "Dolmetscher <city>" (Semrush cannibalisation, Dec 2026).
+    if (page.lang === 'de') {
+      return paths.has(`${page.path}/dolmetscher`)
+        ? `Übersetzungsbüro ${city} – beglaubigte Übersetzungen ab 39 €`
+        : `Übersetzungsbüro ${city} – beglaubigt ab 39 € & Dolmetscher`;
+    }
     // Long city names (e.g. "Frankfurt am Main") drop the second half to stay within ~65 characters.
     if (page.lang === 'en') return city.length > 12 ? `Translation Office ${city} – Certified` : `Translation Office ${city} – Certified & Interpreters`;
   }
@@ -65,11 +71,12 @@ function fitTitle(title) {
   return short.length <= MAX_TITLE ? short : short.slice(0, -shortSuffix.length);
 }
 
-export function applyPageSeo(page) {
+// pages: all pages of the same list, to see which sub-pages a city has.
+export function applyPageSeo(page, pages = []) {
   const hasOwnTitle = page.metaTitle && !page.metaTitle.includes('NOON. Sprachdienst') && page.metaTitle.includes('| ');
   return {
     ...page,
-    metaTitle: fitTitle(hasOwnTitle ? page.metaTitle : `${baseTitle(page)} | ${TITLE_SUFFIX}`),
+    metaTitle: fitTitle(hasOwnTitle ? page.metaTitle : `${baseTitle(page, new Set(pages.map((item) => item.path)))} | ${TITLE_SUFFIX}`),
     description: renameBrand(page.description),
     intro: renameBrand(page.intro),
     sections: page.sections?.map(([heading, text, ...rest]) => [heading, renameBrand(text), ...rest]),

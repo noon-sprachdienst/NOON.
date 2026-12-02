@@ -1533,7 +1533,7 @@ export const PRICE_PAGES = [
     highlights: PRICE_PAGE.highlights,
     faqs: [],
   })),
-].map(applyPageSeo);
+].map((page) => applyPageSeo(page));
 
 export function getPricingPage(path) {
   const normalized = path.replace(/\/+$/, '') || '/';
@@ -1599,7 +1599,7 @@ export const SEO_PAGES = [...servicePages, ...locationPages, ...serviceAreaPages
   .map(withPhase1)
   .map(withCityHub)
   .map(withNovemberPlanDate)
-  .map(applyPageSeo);
+  .map((page, _index, pages) => applyPageSeo(page, pages));
 export const SEO_PATHS = SEO_PAGES.map((page) => page.path);
 
 export function getSeoPage(path) {
@@ -1635,7 +1635,7 @@ export function getOrganizationSchema() {
     telephone: COMPANY.telephone,
     foundingDate: COMPANY.foundingDate,
     areaServed: 'DE',
-    availableLanguage: ['de', 'en', 'ar', 'tr', 'ru', 'fr', 'uk'],
+    // availableLanguage is not a property of Organization; schema.org has it on ContactPoint.
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: COMPANY.telephone,
@@ -1705,23 +1705,22 @@ export function getPageSchema(page) {
   } : null;
 
   if (page.kind === 'location' && page.serviceArea) {
-    // Service-area city: no physical office, so no PostalAddress / opening
-    // hours. We only declare the city as an area we serve.
+    // Service-area city: no physical office. A ProfessionalService (a LocalBusiness) without an
+    // address is invalid, so the page describes a Service of the organisation for that city.
     return [common, breadcrumb, faqSchema, {
       '@context': 'https://schema.org',
-      '@type': 'ProfessionalService',
+      '@type': 'Service',
       '@id': `${getCanonicalUrl(page.path)}#servicearea`,
       name: `${COMPANY.name} — ${page.location.city}`,
       url: getCanonicalUrl(page.path),
-      email: COMPANY.email,
-      telephone: COMPANY.telephone,
+      serviceType: page.serviceType || 'Übersetzung und Dolmetschen',
+      provider: { '@id': `${SITE_URL}/#organization` },
       areaServed: { '@type': 'City', name: page.location.city },
       availableChannel: {
         '@type': 'ServiceChannel',
         serviceUrl: `${SITE_URL}/angebot/`,
         availableLanguage: ['de', 'en', 'ar', 'tr', 'ru', 'fr', 'uk'],
       },
-      parentOrganization: { '@id': `${SITE_URL}/#organization` },
     }].filter(Boolean);
   }
 

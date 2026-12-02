@@ -7,6 +7,7 @@ import {
   getPageSchema,
   getWebsiteSchema,
   LANGUAGE_HOME_META,
+  LOCATIONS,
   PRICE_PAGES,
   SEO_PAGES,
   SEO_LANGUAGES,
@@ -15,7 +16,7 @@ import {
 import { getServiceNavigation } from '../src/data/serviceContent.js';
 import { CONTENT_UPDATED } from '../src/data/pageUpgrades.js';
 import { homeExtraMarkup, simpleExtraMarkup } from './staticMain.mjs';
-import { SIMPLE_PAGE_CTA, SIMPLE_PAGE_META } from '../src/data/simplePages.js';
+import { isSimplePageIndexed, SIMPLE_PAGE_CTA, SIMPLE_PAGE_META } from '../src/data/simplePages.js';
 import { LEGAL_INFO, LEGAL_PAGES } from '../src/data/legalInfo.js';
 
 function isListHeadingText(text = '') {
@@ -194,13 +195,14 @@ function siteLinksMarkup(lang) {
   const specialist = services.filter((item) => item.serviceGroup === 'specialist');
   const pricing = PRICE_PAGES.find((item) => item.lang === lang);
   const cities = SEO_PAGES.filter((item) => item.lang === lang && item.kind === 'location');
-  const quote = SIMPLE_PAGE_META['/angebot'][lang] || SIMPLE_PAGE_META['/angebot'].de;
+  const simpleLink = (path) => ({ href: localPath(lang, path), label: (SIMPLE_PAGE_META[path][lang] || SIMPLE_PAGE_META[path].de).heading });
   const general = [
     { href: homePath(lang), label: labels.home },
     ...translation.map((item) => ({ href: item.path, label: item.title })),
     ...(pricing ? [{ href: pricing.path, label: pricing.eyebrow || pricing.title }] : []),
     { href: localPath(lang, '/leistungen'), label: labels.services },
-    { href: localPath(lang, '/angebot'), label: quote.heading },
+    // The nav links these pages only after JavaScript runs; the static footer gives crawlers a plain link.
+    ...['/fachuebersetzungen', '/angebot', '/termin', '/bewerbung'].map(simpleLink),
   ];
   const languages = Object.entries(SEO_LANGUAGES).map(([code, meta]) => ({ href: homePath(code), label: meta.label }));
   const languagePages = SEO_PAGES.filter((item) => item.lang === lang && item.serviceGroup === 'language');
@@ -279,6 +281,7 @@ const simplePages = Object.entries(SEO_LANGUAGES).flatMap(([lang]) => (
   Object.entries(SIMPLE_PAGE_META).map(([path, metaByLang]) => ({
     lang,
     path: lang === 'de' ? path : `/${lang}${path}`,
+    indexed: isSimplePageIndexed(path, lang),
     ...(metaByLang[lang] || metaByLang.de),
   }))
 ));
@@ -300,14 +303,14 @@ function renderSimplePage(page) {
   const htmlLang = SEO_LANGUAGES[page.lang]?.html || 'de-DE';
   const htmlDir = page.lang === 'ar' ? 'rtl' : 'ltr';
   const basePath = page.path.replace(/^\/(de|en|ar|tr|ru|fr|uk)/, '');
-  const alternates = Object.entries(SEO_LANGUAGES).map(([lang, meta]) => (
+  const alternates = Object.entries(SEO_LANGUAGES).filter(([lang]) => isSimplePageIndexed(basePath, lang)).map(([lang, meta]) => (
     `  <link rel="alternate" hreflang="${meta.html}" href="${getCanonicalUrl(lang === 'de' ? basePath : `/${lang}${basePath}`)}" />`
   ));
   let html = template;
   html = html.replace(/<html[^>]*>/, `<html lang="${htmlLang}" dir="${htmlDir}">`);
   html = setTag(html, /<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(page.title)}</title>`);
   html = setTag(html, /<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${escapeHtml(page.description)}" />`);
-  html = setTag(html, /<meta name="robots" content="[^"]*"\s*\/?>/, `<meta name="robots" content="index, follow" />`);
+  html = setTag(html, /<meta name="robots" content="[^"]*"\s*\/?>/, `<meta name="robots" content="${page.indexed ? 'index' : 'noindex'}, follow" />`);
   html = setTag(html, /<link rel="canonical" href="[^"]*"\s*\/?>/, `<link rel="canonical" href="${canonical}" />`);
   html = setTag(html, /<meta property="og:url" content="[^"]*"\s*\/?>/, `<meta property="og:url" content="${canonical}" />`);
   html = setTag(html, /<meta property="og:title" content="[^"]*"\s*\/?>/, `<meta property="og:title" content="${escapeHtml(page.title)}" />`);
@@ -399,16 +402,76 @@ for (const [path, page] of Object.entries(LEGAL_PAGES)) {
 await writeFile(join(distDir, 'app-shell.html'), template, 'utf8');
 await writeFile(join(distDir, 'index.html'), renderLanguageHome({ code: 'de', path: '/', meta: SEO_LANGUAGES.de }), 'utf8');
 
-const sitemapPaths = ['/', ...languageHomePages.map((page) => page.path), ...simplePages.map((page) => page.path), ...pricingPages.map((page) => page.path), ...SEO_PAGES.map((page) => page.path)];
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+const sitemapEntries = [
+  { path: '/', lang: 'de' },
+  ...languageHomePages.map((page) => ({ path: page.path, lang: page.code })),
+  ...simplePages.filter((page) => page.indexed),
+  ...pricingPages,
+  ...SEO_PAGES,
+].map(({ path, lang }) => ({ path, lang, updated: SEO_PAGES.find((page) => page.path === path)?.updated || CONTENT_UPDATED[path] }));
+const urlset = (entries) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapPaths.map((path) => {
-  const updated = SEO_PAGES.find((page) => page.path === path)?.updated || CONTENT_UPDATED[path];
-  return `  <url><loc>${getCanonicalUrl(path)}</loc>${updated ? `<lastmod>${updated}</lastmod>` : ''}</url>`;
-}).join('\n')}
+${entries.map(({ path, updated }) => `  <url><loc>${getCanonicalUrl(path)}</loc>${updated ? `<lastmod>${updated}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `;
-await writeFile(join(distDir, 'sitemap.xml'), sitemap, 'utf8');
+// sitemap.xml stays the complete list (robots.txt, Search Console, Bing and the deploy checks
+// read it). The per-language files and their index are submitted in Search Console as well,
+// so its page-indexing report can be filtered by language.
+await writeFile(join(distDir, 'sitemap.xml'), urlset(sitemapEntries), 'utf8');
+const sitemapLangs = Object.keys(SEO_LANGUAGES).filter((code) => sitemapEntries.some((entry) => entry.lang === code));
+for (const code of sitemapLangs) {
+  await writeFile(join(distDir, `sitemap-${code}.xml`), urlset(sitemapEntries.filter((entry) => entry.lang === code)), 'utf8');
+}
+const unassigned = sitemapEntries.filter((entry) => !sitemapLangs.includes(entry.lang));
+if (unassigned.length) throw new Error(`Sitemap pages without a known language: ${unassigned.map((entry) => entry.path).join(', ')}`);
+await writeFile(join(distDir, 'sitemap-index.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapLangs.map((code) => `  <sitemap><loc>${SITE_URL}/sitemap-${code}.xml</loc></sitemap>`).join('\n')}
+</sitemapindex>
+`, 'utf8');
+
+// /llms.txt (llmstxt.org): a short Markdown summary for AI assistants (ChatGPT, Copilot,
+// Perplexity, Gemini). Built from the same data as the pages, so offices and links stay current.
+function llmsLink(path) {
+  const page = [...SEO_PAGES, ...PRICE_PAGES].find((item) => item.path === path);
+  if (!page) throw new Error(`llms.txt links a page that does not exist: ${path}`);
+  return `- [${cleanLabel(page.metaTitle || page.title).replace(/\s*\|\s*Noon[^|]*$/, '')}](${getCanonicalUrl(path)}): ${page.description}`;
+}
+const llmsGuides = SEO_PAGES.filter((page) => page.lang === 'de' && page.serviceGroup === 'guide' && page.path !== '/de/ratgeber');
+const llmsTxt = `# ${COMPANY.name}
+
+> Übersetzungsbüro und Dolmetscherdienst in Deutschland (seit ${COMPANY.foundingDate}): beglaubigte Übersetzungen durch ermächtigte Übersetzer, Fachübersetzungen und Dolmetscher für Behörde, Standesamt, Notar, Gericht und Arzt – in alle gängigen Sprachen, bundesweit digital und in ${LOCATIONS.length} eigenen Büros.
+
+## Fakten
+
+- Beglaubigte Übersetzung ab 39 € pro Dokument, Festpreis vorab.
+- Dolmetschen ab 85 € pro Stunde, vor Ort, per Video oder Telefon.
+- Fachübersetzung ab 0,12 € pro Wort (Recht, Medizin, Wirtschaft, Technik, IT).
+- Lieferung in 2–3 Werktagen; Express am selben Tag in etwa 4–5 Stunden.
+- Bestellung online: Foto oder Scan per WhatsApp, E-Mail oder Formular; Übersetzung als PDF und auf Wunsch per Post.
+- Kontakt: ${COMPANY.email}, ${COMPANY.telephone} (${COMPANY.hours}).
+- Welche Übersetzung anerkannt wird, entscheidet die jeweilige Behörde.
+
+## Büros
+
+${LOCATIONS.map((location) => `- [${location.city}](${getCanonicalUrl(`/de/standorte/${location.slug}`)}): ${location.street}, ${location.postalCode} ${location.city}`).join('\n')}
+
+Für weitere Städte arbeiten wir digital; persönliche Termine nach Vereinbarung.
+
+## Leistungen
+
+${['/de/beglaubigte-uebersetzungen', '/de/dolmetschen', '/de/fachuebersetzungen', '/de/sprachen', '/preise'].map(llmsLink).join('\n')}
+- [Kostenloses Angebot anfordern](${getCanonicalUrl('/angebot')})
+
+## Ratgeber
+
+${llmsGuides.map((page) => llmsLink(page.path)).join('\n')}
+
+## Andere Sprachen
+
+${PRICE_PAGES.filter((page) => page.lang !== 'de').map((page) => `- [${SEO_LANGUAGES[page.lang].label}](${getCanonicalUrl(`/${page.lang}`)})`).join('\n')}
+`;
+await writeFile(join(distDir, 'llms.txt'), llmsTxt, 'utf8');
 
 let notFoundHtml = template;
 notFoundHtml = notFoundHtml.replace(/<html[^>]*>/, '<html lang="de-DE" dir="ltr">');

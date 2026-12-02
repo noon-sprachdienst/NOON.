@@ -12,7 +12,7 @@ const D = (slug, label) => ({ href: `/de/${slug}/`, label });
 
 export const FRANKFURT_LINKS = [
   L('beglaubigte-uebersetzung', 'Beglaubigte Übersetzung Frankfurt'),
-  L('dolmetscher', 'Dolmetscher Frankfurt'),
+  L('dolmetscher', 'Dolmetscher in Frankfurt'),
   L('gerichtsdolmetscher', 'Gerichtsdolmetscher Frankfurt'),
   L('dolmetscher-notar', 'Dolmetscher beim Notar in Frankfurt'),
   L('fachuebersetzungen', 'Fachübersetzungen Frankfurt'),

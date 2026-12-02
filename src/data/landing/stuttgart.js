@@ -10,7 +10,7 @@ const L = (slug, label) => ({ href: `/de/standorte/stuttgart/${slug}/`, label })
 
 export const STUTTGART_LINKS = [
   L('beglaubigte-uebersetzung', 'Beglaubigte Übersetzung Stuttgart'),
-  L('dolmetscher', 'Dolmetscher Stuttgart'),
+  L('dolmetscher', 'Dolmetscher in Stuttgart'),
   L('beeidigter-dolmetscher', 'Beeidigter Dolmetscher Stuttgart'),
   L('telefondolmetscher', 'Telefondolmetscher Stuttgart'),
   L('konferenzdolmetscher', 'Konferenzdolmetscher Stuttgart'),

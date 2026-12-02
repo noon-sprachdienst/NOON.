@@ -51,7 +51,7 @@ hides a failure.
 | Page pipeline, meta | `src/data/seoPages.js`, `src/data/pageTitles.js` | |
 | Light route index | `src/data/seoRoutes.js` | App, Nav and Footer must import this, never `seoPages.js` (keeps the main JS small). |
 | Homepage sections | `src/components/*`, order in `src/App.jsx` | Homepage link block: `src/data/homeLinks.js`. |
-| Static HTML / prerender | `scripts/prerender-seo.mjs`, `scripts/staticMain.mjs` | |
+| Static HTML / prerender | `scripts/prerender-seo.mjs`, `scripts/staticMain.mjs` | Also writes `sitemap.xml` (all URLs; the checks and IndexNow read it), `sitemap-<lang>.xml` with `sitemap-index.xml` (for Search Console), and `llms.txt`. Foreign `/termin`, `/bewerbung`, `/leistungen`, `/fachuebersetzungen` are noindex (`isSimplePageIndexed` in `simplePages.js`). |
 | Redirects, headers | `vercel.json` | |
 | UI texts (de, en, ar, tr, ru, fr, uk) | `src/data/translations.js`, `src/hooks/useI18n.jsx` | Arabic is RTL. |
 | Serverless API (forms, admin, analytics) | `api/` | Mind Vercel function limits. |

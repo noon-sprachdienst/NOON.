@@ -70,6 +70,14 @@ const BIG_CITIES = [
   city('hannover', 'Hannover'), city('leipzig', 'Leipzig'),
 ];
 
+// Cities with their own certified and specialist translation pages. Without these lists the
+// pages were linked only from their city hub (crawl depth 3, few internal links).
+const CITY_SERVICE_PAGES = [
+  ['berlin', 'Berlin'], ['stuttgart', 'Stuttgart'], ['muenchen', 'München'], ['koeln', 'Köln'], ['frankfurt-am-main', 'Frankfurt am Main'],
+  ['duesseldorf', 'Düsseldorf'], ['dortmund', 'Dortmund'], ['nuernberg', 'Nürnberg'], ['bremen', 'Bremen'],
+];
+const cityService = (service, label) => CITY_SERVICE_PAGES.map(([slug, name]) => city(`${slug}/${service}`, `${label} ${name}`));
+
 const INTERPRETING = [
   link('/de/gerichtsdolmetscher/', 'Gerichtsdolmetscher'),
   interp('beeidigte-dolmetscher', 'Beeidigte Dolmetscher'),
@@ -107,6 +115,8 @@ export const PHASE1 = {
       ['Für welche Stelle brauchen Sie die Übersetzung?', 'Welche Unterlagen übersetzt werden müssen, legt die jeweilige Stelle fest. Diese Seiten erklären, was Standesamt, Ausländerbehörde, Einbürgerungsbehörde, Anerkennungsstellen und Führerscheinstelle üblicherweise verlangen:', PURPOSES],
       ['Beglaubigte Übersetzung online – oder in Ihrer Nähe', 'Für die meisten Aufträge müssen Sie nirgendwo hinfahren: Sie senden ein Foto oder einen Scan, erhalten den Festpreis und bekommen die beglaubigte Übersetzung als PDF und auf Wunsch per Post. Das funktioniert in ganz Deutschland. Persönliche Termine bieten wir nach Vereinbarung in unseren Büros an; für viele weitere Städte gibt es eigene Seiten.',
         [...OFFICES, ...BIG_CITIES]],
+      ['Beglaubigte Übersetzung in Ihrer Stadt', 'Für diese Städte haben wir eigene Seiten mit den örtlichen Behörden, typischen Dokumenten und Terminen vor Ort:',
+        cityService('beglaubigte-uebersetzung', 'Beglaubigte Übersetzung')],
       ['Beglaubigte Übersetzungen in über 190 Sprachen', 'Besonders oft übersetzen wir aus diesen Sprachen ins Deutsche – und aus dem Deutschen in diese Sprachen:', ALL_LANGUAGES],
     ],
     faqs: [
@@ -123,8 +133,8 @@ export const PHASE1 = {
       ['Fachübersetzer statt Generalisten', 'Ein Arztbericht, ein Gesellschaftsvertrag und eine Betriebsanleitung verlangen jeweils anderes Fachwissen. Deshalb geben wir Fachtexte an Übersetzer, die im jeweiligen Gebiet arbeiten. Fachbegriffe werden im ganzen Dokument einheitlich übersetzt; bei wiederkehrenden Aufträgen nutzen wir Ihre Terminologie, damit Begriffe über alle Dokumente hinweg gleich bleiben. Die Übersetzung erhalten Sie im Format Ihrer Vorlage, zum Beispiel als Word-, Excel-, PowerPoint- oder PDF-Datei.'],
       ['Fachübersetzung mit Beglaubigung', 'Verträge, Urteile, Arztberichte oder Handelsregisterauszüge werden oft bei Behörden, Gerichten oder Anerkennungsstellen vorgelegt. Dann fertigen unsere ermächtigten Übersetzer die Fachübersetzung zusätzlich als beglaubigte Übersetzung an – fachlich präzise und amtlich anerkannt in einem Schritt.',
         [link('/de/beglaubigte-uebersetzungen/', 'Beglaubigte Übersetzungen'), doc('vertrag-uebersetzung', 'Verträge übersetzen'), doc('handelsregisterauszug-uebersetzung', 'Handelsregisterauszug übersetzen')]],
-      ['Fachübersetzungen in Ihrer Stadt', 'Fachübersetzungen laufen bei uns bundesweit digital. Für Unternehmen in Berlin und Stuttgart haben wir eigene Seiten mit lokalen Beispielen:',
-        [link('/de/standorte/berlin/fachuebersetzungen/', 'Fachübersetzungen Berlin'), link('/de/standorte/stuttgart/fachuebersetzungen/', 'Fachübersetzungen Stuttgart'), ...OFFICES.slice(0, 1), ...BIG_CITIES.slice(0, 4)]],
+      ['Fachübersetzungen in Ihrer Stadt', 'Fachübersetzungen laufen bei uns bundesweit digital. Für Unternehmen in diesen Städten haben wir eigene Seiten mit lokalen Beispielen:',
+        cityService('fachuebersetzungen', 'Fachübersetzungen')],
     ],
     faqs: [
       ['Was ist der Unterschied zwischen Fachübersetzung und normaler Übersetzung?', 'Eine Fachübersetzung verlangt Kenntnisse im jeweiligen Fachgebiet und die korrekte Fachterminologie. Allgemeine Texte können auch ohne Spezialwissen übersetzt werden; bei Verträgen, Medizin oder Technik führt das schnell zu Fehlern.'],
