@@ -28,15 +28,21 @@ function loadPublished() {
   if (loaded) return Promise.resolve(loaded);
   if (!pending) {
     pending = fetch('/api/cms/form', { headers: { Accept: 'application/json' } })
-      .then((response) => (response.ok ? response.json() : null))
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
       .then((data) => {
-        if (isUsableConfig(data?.config)) {
-          loaded = data.config;
-          try { sessionStorage.setItem(SESSION_KEY, JSON.stringify({ at: Date.now(), config: loaded })); } catch { /* private mode */ }
-        }
+        if (!isUsableConfig(data?.config)) throw new Error('response has no usable form config');
+        loaded = data.config;
+        try { sessionStorage.setItem(SESSION_KEY, JSON.stringify({ at: Date.now(), config: loaded })); } catch { /* private mode */ }
         return loaded;
       })
-      .catch(() => null);
+      .catch((error) => {
+        // Visitors keep the built-in form; the warning shows that CMS changes are not live.
+        console.warn('[Noon] CMS form settings not loaded, using the built-in form:', error.message);
+        return null;
+      });
   }
   return pending;
 }
