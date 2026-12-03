@@ -16,12 +16,28 @@ export const COMPANY = {
   name: 'Noon Dolmetscher & Übersetzungsbüro',
   email: 'info@noon-sprachdienst.de',
   telephone: '+4916095627666',
-  hours: 'Montag bis Samstag, telefonisch 24/7 erreichbar',
+  hours: 'Büros Montag bis Donnerstag 8–18 Uhr, Freitag 8–17 Uhr; Anfragen per Telefon, WhatsApp, E-Mail und Online-Formular rund um die Uhr, jeden Tag',
   foundingDate: '2019',
 };
 
-// Requests by message (WhatsApp, e-mail, form) are answered around the clock, as on the
-// Google profiles.
+// Office hours, the same in every office and on the Google Business Profiles (03.12.2026).
+const OFFICE_HOURS = [
+  {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
+    opens: '08:00',
+    closes: '18:00',
+  },
+  {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Friday'],
+    opens: '08:00',
+    closes: '17:00',
+  },
+];
+
+// Requests (phone, WhatsApp, e-mail, form) are taken around the clock, as the "Online operating
+// hours" on the Google profiles. Schema.org puts these on ContactPoint.hoursAvailable.
 const OPEN_24_7 = {
   '@type': 'OpeningHoursSpecification',
   dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
@@ -54,43 +70,43 @@ export const SEO_LANGUAGES = {
 export const LANGUAGE_HOME_META = {
   de: {
     title: 'Übersetzungsbüro & Dolmetscher – beglaubigt, 190+ Sprachen | Noon',
-    description: 'Beglaubigte Übersetzungen, Dolmetschdienste und Sprachförderung in 190+ Sprachen — von beeidigten Profis, deutschlandweit seit 2019.',
+    description: 'Beglaubigte Übersetzungen ab 39 € und Dolmetscher in 190+ Sprachen – rund um die Uhr online anfragen, Festpreis vorab, Express am selben Tag.',
     heading: 'Beglaubigte Übersetzungen & Dolmetschen in 190+ Sprachen',
     cta: 'Kostenloses Angebot anfordern',
   },
   en: {
     title: 'Translation Office – Certified Translations, 190+ Languages | Noon',
-    description: 'Certified translations, interpreting and language support in 190+ languages — by sworn professionals, across Germany since 2019.',
+    description: 'Certified translations from €39 and interpreters in 190+ languages – request online 24/7, fixed price up front, same-day express. Across Germany.',
     heading: 'Certified translations & interpreting in 190+ languages',
     cta: 'Request a free quote',
   },
   ar: {
     title: 'نون للخدمات اللغوية — ترجمات معتمدة وترجمة فورية بأكثر من 190 لغة',
-    description: 'ترجمات معتمدة، خدمات الترجمة الفورية والدعم اللغوي بأكثر من 190 لغة — من مترجمين محلفين، في جميع أنحاء ألمانيا منذ 2019.',
+    description: 'ترجمات معتمدة من 39 € ومترجمون فوريون بأكثر من 190 لغة – اطلب أونلاين 24/7 كل يوم، سعر ثابت مسبقًا، وخدمة مستعجلة في نفس اليوم في كل ألمانيا.',
     heading: 'ترجمات معتمدة وترجمة فورية بأكثر من 190 لغة',
     cta: 'اطلب عرض سعر مجاني',
   },
   tr: {
     title: 'Noon Übersetzungsbüro – 190+ Dilde Yeminli Çeviri ve Tercümanlık',
-    description: '190+ dilde yeminli çeviriler, tercümanlık ve dil desteği — yeminli profesyonellerden, tüm Almanya genelinde, 2019’dan beri.',
+    description: '39 €’dan başlayan yeminli çeviriler ve 190+ dilde tercümanlık – 7/24 online talep, önceden sabit fiyat, aynı gün ekspres. Tüm Almanya’da.',
     heading: '190+ dilde yeminli çeviri ve tercümanlık',
     cta: 'Ücretsiz teklif alın',
   },
   ru: {
     title: 'Бюро переводов – заверенные переводы, 190+ языков | Noon',
-    description: 'Заверенные переводы, услуги устных переводчиков и языковая поддержка на 190+ языках — от присяжных профессионалов, по всей Германии с 2019 года.',
+    description: 'Заверенные переводы от 39 € и устные переводчики на 190+ языках – заявки онлайн 24/7, фиксированная цена заранее, срочно в тот же день.',
     heading: 'Заверенные переводы и устный перевод на 190+ языках',
     cta: 'Запросить бесплатное предложение',
   },
   fr: {
     title: 'Bureau de traduction – traductions certifiées, 190+ langues | Noon',
-    description: 'Traductions certifiées et interprétation en 190+ langues — par des professionnels assermentés, partout en Allemagne depuis 2019.',
+    description: 'Traductions certifiées dès 39 € et interprètes en 190+ langues – demande en ligne 24h/24, 7j/7, prix fixe à l’avance, express le jour même.',
     heading: 'Traductions certifiées et interprétation en 190+ langues',
     cta: 'Demander un devis gratuit',
   },
   uk: {
     title: 'Бюро перекладів – засвідчені переклади, 190+ мов | Noon',
-    description: 'Завірені переклади, послуги усного перекладу та мовна підтримка 190+ мовами — від присяжних фахівців, по всій Німеччині з 2019 року.',
+    description: 'Засвідчені переклади від 39 € та усні перекладачі 190+ мовами – заявки онлайн 24/7, фіксована ціна наперед, терміново в той самий день.',
     heading: 'Завірені переклади та усний переклад 190+ мовами',
     cta: 'Замовити безкоштовну пропозицію',
   },
@@ -553,7 +569,7 @@ const locationIntros = {
 // Termine vor Ort nach Vereinbarung) plus publicly known authorities of the city.
 const locationDetails = {
   berlin: {
-    description: 'Übersetzungsbüro Berlin: beglaubigte Übersetzungen ab 39 € für LEA, Standesamt und Gericht, Festpreis in 5 Min., Express am selben Tag – plus Dolmetscher.',
+    description: 'Übersetzungsbüro Berlin: beglaubigte Übersetzungen ab 39 € für LEA, Standesamt und Gericht, Express am selben Tag, 24/7 online anfragen – plus Dolmetscher.',
     intro: 'Noon Dolmetscher & Übersetzungsbüro in Berlin: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine beim Landesamt für Einwanderung, beim Standesamt, vor Gericht und beim Notar – in der Potsdamer Straße 63 nach Terminvereinbarung oder komplett digital.',
     highlights: ['Ermächtigte Übersetzer', 'Express am selben Tag', 'Termine nach Vereinbarung'],
     sections: [
@@ -575,7 +591,7 @@ const locationDetails = {
     ],
   },
   stuttgart: {
-    description: 'Übersetzungsbüro Stuttgart: beglaubigte Übersetzungen ab 39 € für Behörden, Standesamt und Gericht, Festpreis in 5 Min., Express möglich – plus Dolmetscher.',
+    description: 'Übersetzungsbüro Stuttgart: beglaubigte Übersetzungen ab 39 € für Behörden, Standesamt und Gericht, Express möglich, 24/7 online anfragen – plus Dolmetscher.',
     intro: 'Noon Dolmetscher & Übersetzungsbüro in Stuttgart: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine bei Ausländerbehörde, Standesamt, Gericht und Notar – in der Friedrichstraße 15 nach Terminvereinbarung oder komplett digital.',
     highlights: ['Ermächtigte Übersetzer', 'Express am selben Tag', 'Termine nach Vereinbarung'],
     sections: [
@@ -599,7 +615,7 @@ const locationDetails = {
     ],
   },
   osnabrueck: {
-    description: 'Übersetzungsbüro Osnabrück, Hauptsitz Rosenplatz 17: beglaubigte Übersetzungen ab 39 €, Festpreis in 5 Min., Express am selben Tag – plus Dolmetscher.',
+    description: 'Übersetzungsbüro Osnabrück, Hauptsitz Rosenplatz 17: beglaubigte Übersetzungen ab 39 €, Express am selben Tag, 24/7 online anfragen – plus Dolmetscher.',
     intro: 'Am Rosenplatz 17 in Osnabrück hat Noon Dolmetscher & Übersetzungsbüro seinen Hauptsitz. Von hier aus betreuen wir Kundinnen und Kunden aus Osnabrück, dem Landkreis und dem Münsterland mit beglaubigten Übersetzungen durch ermächtigte Übersetzer und mit Dolmetschern für Behörde, Standesamt, Gericht und Notar.',
     highlights: ['Hauptsitz Osnabrück', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
     sections: [
@@ -628,7 +644,7 @@ const locationDetails = {
     ],
   },
   kiel: {
-    description: 'Übersetzungsbüro Kiel, Bothwellstraße 25: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, Festpreis in 5 Min. – plus Dolmetscher.',
+    description: 'Übersetzungsbüro Kiel, Bothwellstraße 25: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, 24/7 online anfragen – plus Dolmetscher.',
     intro: 'Noon Dolmetscher & Übersetzungsbüro in Kiel: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine bei Ausländerbehörde, Standesamt, Gericht und Notar – in der Bothwellstraße 25 in Kiel-Gaarden, mit eigener Kieler Telefon- und WhatsApp-Nummer.',
     highlights: ['Eigene Kieler Nummer', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
     sections: [
@@ -650,7 +666,7 @@ const locationDetails = {
     ],
   },
   bielefeld: {
-    description: 'Übersetzungsbüro Bielefeld, Teichstraße 24: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, Festpreis in 5 Min. – plus Dolmetscher.',
+    description: 'Übersetzungsbüro Bielefeld, Teichstraße 24: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, 24/7 online anfragen – plus Dolmetscher.',
     intro: 'Noon Dolmetscher & Übersetzungsbüro in Bielefeld: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine bei Ausländerbehörde, Standesamt, Gericht und Notar – in der Teichstraße 24 nach Terminvereinbarung oder komplett digital, für Bielefeld und ganz Ostwestfalen-Lippe.',
     highlights: ['Büro in Bielefeld-Mitte', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
     sections: [
@@ -678,7 +694,7 @@ const locationDetails = {
     ],
   },
   mainz: {
-    description: 'Übersetzungsbüro Mainz: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, Festpreis in 5 Min., Dolmetscher für Mainz und Wiesbaden.',
+    description: 'Übersetzungsbüro Mainz: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, 24/7 online anfragen, Dolmetscher für Mainz und Wiesbaden.',
     intro: 'Noon Dolmetscher & Übersetzungsbüro in der Landeshauptstadt Mainz: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine bei Ausländerbehörde, Standesamt, Gericht und Notar – in der Richard-Wagner-Straße 13 nach Terminvereinbarung oder komplett digital, für Mainz, Wiesbaden und das Rhein-Main-Gebiet.',
     highlights: ['Büro in Mainz', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
     sections: [
@@ -1642,6 +1658,7 @@ export function getOrganizationSchema() {
       email: COMPANY.email,
       contactType: 'customer service',
       areaServed: 'DE',
+      hoursAvailable: OPEN_24_7,
       availableLanguage: ['German', 'English', 'Arabic', 'Turkish', 'Russian', 'French', 'Ukrainian'],
     },
     address: LOCATIONS.map((location) => ({
@@ -1741,7 +1758,13 @@ export function getPageSchema(page) {
         addressLocality: page.location.city,
         addressCountry: 'DE',
       },
-      openingHoursSpecification: OPEN_24_7,
+      openingHoursSpecification: OFFICE_HOURS,
+      contactPoint: {
+        '@type': 'ContactPoint',
+        telephone: page.location.phone?.e164 || COMPANY.telephone,
+        contactType: 'customer service',
+        hoursAvailable: OPEN_24_7,
+      },
       ...(googleProfileUrl(page.location.slug) ? { sameAs: [googleProfileUrl(page.location.slug)] } : {}),
       parentOrganization: { '@id': `${SITE_URL}/#organization` },
     }].filter(Boolean);

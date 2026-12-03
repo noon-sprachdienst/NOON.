@@ -50,5 +50,9 @@ export const DELIVERY_SECTION = [
 export const LANGUAGES_TEXT = 'Unsere ermächtigten Übersetzer und Dolmetscher arbeiten unter anderem in Arabisch (auch syrischer, sudanesischer, libyscher, marokkanischer, algerischer und ägyptischer Dialekt), Türkisch, Ukrainisch, Persisch (Farsi und Dari), Englisch, Französisch, Rumänisch und Russisch – jeweils ins Deutsche und aus dem Deutschen.';
 
 export const FAQ_DIGITAL = ['Kann ich Dokumente auch digital senden?', 'Ja. Ein gut lesbares Foto oder ein Scan per WhatsApp, E-Mail oder Formular reicht für das Angebot und meist auch für die Übersetzung.'];
+// Requests by phone, WhatsApp, e-mail and form are taken 24/7; the offices are open Mon–Fri
+// (same as the Google Business Profiles since 03.12.2026).
+export const ANYTIME_REQUESTS = 'Anfragen nehmen wir rund um die Uhr an – per Telefon, WhatsApp, E-Mail und Online-Formular, jeden Tag.';
+export const FAQ_ANYTIME = ['Kann ich auch nachts oder am Wochenende anfragen?', 'Ja. Anfragen nehmen wir rund um die Uhr an – jeden Tag, auch abends, nachts und am Wochenende – per Telefon, WhatsApp, E-Mail oder Online-Formular. Senden Sie ein Foto oder einen Scan Ihres Dokuments, dann erhalten Sie vorab einen Festpreis. Persönliche Termine im Büro gibt es nach Vereinbarung.'];
 export const FAQ_SPEED = ['Wie schnell erhalte ich meine beglaubigte Übersetzung?', 'In der Regel innerhalb von 2–3 Werktagen. Im Express-Service ist die Übersetzung am selben Tag fertig, meist innerhalb von 4–5 Stunden.'];
 export const FAQ_PRICE = ['Was kostet eine beglaubigte Übersetzung?', 'Standarddokumente beginnen ab 39 Euro pro Dokument. Den genauen Festpreis nennen wir Ihnen vorab und kostenlos, sobald wir Ihr Dokument gesehen haben.'];

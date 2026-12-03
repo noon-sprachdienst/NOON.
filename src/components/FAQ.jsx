@@ -4,37 +4,37 @@ import { getFaqs, serviceUi } from '../data/serviceContent';
 
 const FAQ_GROUPS = {
   de: [
-    { title: 'Fragen zu Übersetzungen', keys: ['cost', 'duration', 'iso'] },
+    { title: 'Fragen zu Übersetzungen', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'Fragen zu beglaubigten Übersetzungen', keys: ['accepted', 'original', 'delivery'] },
     { title: 'Fragen zu Dolmetscherdiensten', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],
   en: [
-    { title: 'Questions about translations', keys: ['cost', 'duration', 'iso'] },
+    { title: 'Questions about translations', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'Questions about certified translations', keys: ['accepted', 'original', 'delivery'] },
     { title: 'Questions about interpreting services', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],
   ar: [
-    { title: 'أسئلة حول الترجمة', keys: ['cost', 'duration', 'iso'] },
+    { title: 'أسئلة حول الترجمة', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'أسئلة حول الترجمات المعتمدة', keys: ['accepted', 'original', 'delivery'] },
     { title: 'أسئلة حول خدمات الترجمة الفورية', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],
   tr: [
-    { title: 'Çeviriler hakkında sorular', keys: ['cost', 'duration', 'iso'] },
+    { title: 'Çeviriler hakkında sorular', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'Yeminli çeviriler hakkında sorular', keys: ['accepted', 'original', 'delivery'] },
     { title: 'Tercümanlık hizmetleri hakkında sorular', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],
   ru: [
-    { title: 'Вопросы о письменных переводах', keys: ['cost', 'duration', 'iso'] },
+    { title: 'Вопросы о письменных переводах', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'Вопросы о заверенных переводах', keys: ['accepted', 'original', 'delivery'] },
     { title: 'Вопросы об устном переводе', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],
   fr: [
-    { title: 'Questions sur les traductions', keys: ['cost', 'duration', 'iso'] },
+    { title: 'Questions sur les traductions', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'Questions sur les traductions certifiées', keys: ['accepted', 'original', 'delivery'] },
     { title: 'Questions sur les services d’interprétation', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],
   uk: [
-    { title: 'Питання про письмові переклади', keys: ['cost', 'duration', 'iso'] },
+    { title: 'Питання про письмові переклади', keys: ['cost', 'duration', 'anytime', 'iso'] },
     { title: 'Питання про завірені переклади', keys: ['accepted', 'original', 'delivery'] },
     { title: 'Питання про усний переклад', keys: ['request', 'free', 'languages', 'interpreters', 'speed', 'cities'] },
   ],

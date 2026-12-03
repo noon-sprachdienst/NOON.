@@ -1,3 +1,5 @@
+import { FAQ_ANYTIME } from './contentLinks.js';
+
 const baseSpecialties = [
   {
     id: 'wirtschaft-finanzen',
@@ -2226,6 +2228,7 @@ const faqByLang = {
     ['original', 'Benötigen Sie das Originaldokument?', 'In den meisten Fällen reicht ein gut lesbares Foto oder ein Scan. Ob das Original benötigt wird, hängt vom Verwendungszweck ab – das prüfen wir individuell für Sie.'],
     ['delivery', 'Erhalte ich die Übersetzung digital oder per Post?', 'Sie erhalten die beglaubigte Übersetzung wahlweise als PDF, im Original per Post oder zur Abholung in einer unserer sechs Filialen deutschlandweit.'],
     ['request', 'Wie kann ich eine Übersetzung oder einen Dolmetscher anfragen?', 'Ganz einfach: per WhatsApp, E-Mail oder über unser Online-Formular. Senden Sie uns dabei – falls möglich – ein Handyfoto oder einen Scan des Dokuments bzw. eine kurze Beschreibung Ihres Dolmetschertermins (Ort, Datum, Sprachkombination, Anlass).'],
+    ['anytime', ...FAQ_ANYTIME],
     ['free', 'Ist die Anfrage wirklich kostenlos und unverbindlich?', 'Ja. Sie erhalten von uns einen Festpreis und alle Informationen zum Ablauf – komplett unverbindlich, transparent und ohne versteckte Kosten.'],
     ['languages', 'In welche Sprachen übersetzen Sie?', 'Wir bieten Übersetzungen und Dolmetscherdienste in über 190 Sprachen an – von gängigen europäischen Sprachen bis hin zu vielen außereuropäischen und seltenen Sprachkombinationen.'],
     ['interpreters', 'Welche Arten von Dolmetschern bieten Sie an?', 'Wir vermitteln Simultandolmetscher, Verhandlungsdolmetscher, Video- und Telefondolmetscher, Standesamt-, Notar-, Gerichts- und beeidigte Dolmetscher – je nach Anlass und Sprache.'],
@@ -2240,6 +2243,7 @@ const faqByLang = {
     ['original', 'Do you need the original document?', 'In most cases, a clear photo or scan is enough. Whether the original is required depends on the intended use, and we check that individually for you.'],
     ['delivery', 'Do I receive the translation digitally or by post?', 'You can receive the certified translation as a PDF, as an original by post, or collect it from one of our six branches across Germany.'],
     ['request', 'How can I request a translation or interpreter?', 'Simply contact us by WhatsApp, e-mail or our online form. If possible, send a photo or scan of the document, or a short description of the interpreting appointment with place, date, language pair and purpose.'],
+    ['anytime', 'Can I send a request at night or at the weekend?', 'Yes. We accept requests around the clock, every day – including evenings, nights and weekends – by phone, WhatsApp, e-mail or online form. Send a photo or scan of your document and you will receive a fixed price up front. Office visits are by appointment.'],
     ['free', 'Is the request really free and non-binding?', 'Yes. You receive a fixed price and all process information with no obligation, transparently and without hidden costs.'],
     ['languages', 'Which languages do you translate?', 'We provide translation and interpreting services in more than 190 languages, from common European languages to many non-European and rare language pairs.'],
     ['interpreters', 'What types of interpreters do you offer?', 'We arrange simultaneous, negotiation, video and telephone interpreters as well as registry office, notary, court and sworn interpreters, depending on the occasion and language.'],
@@ -2256,6 +2260,7 @@ faqByLang.ar = [
   ['original', 'هل تحتاجون إلى المستند الأصلي؟', 'في معظم الحالات تكفي صورة واضحة أو مسح ضوئي. نتحقق بشكل فردي مما إذا كان الأصل مطلوبا حسب الغرض من الاستخدام.'],
   ['delivery', 'هل أستلم الترجمة رقميا أم بالبريد؟', 'يمكنك استلام الترجمة المعتمدة كملف PDF أو كأصل بالبريد أو استلامها من أحد فروعنا الستة في ألمانيا.'],
   ['request', 'كيف أطلب ترجمة أو مترجما فوريا؟', 'ببساطة عبر واتساب أو البريد الإلكتروني أو النموذج الإلكتروني. أرسل صورة أو مسحا للمستند أو وصفا قصيرا للموعد مع المكان والتاريخ واللغات والسبب.'],
+  ['anytime', 'هل يمكنني إرسال طلب ليلًا أو في عطلة نهاية الأسبوع؟', 'نعم. نستقبل الطلبات على مدار الساعة كل يوم، حتى في المساء والليل وعطلة نهاية الأسبوع، عبر الهاتف أو واتساب أو البريد الإلكتروني أو النموذج الإلكتروني. أرسل صورة أو نسخة ممسوحة من مستندك وستحصل على سعر ثابت مسبقًا. زيارة المكتب بموعد مسبق.'],
   ['free', 'هل الطلب مجاني وغير ملزم؟', 'نعم. تحصل على سعر ثابت وكل معلومات الإجراء بشكل شفاف، دون التزام ودون تكاليف مخفية.'],
   ['languages', 'إلى أي لغات تترجمون؟', 'نقدم خدمات الترجمة والترجمة الفورية بأكثر من 190 لغة، من اللغات الأوروبية الشائعة إلى لغات نادرة وغير أوروبية كثيرة.'],
   ['interpreters', 'ما أنواع المترجمين الفوريين التي توفرونها؟', 'نوفر مترجمي مؤتمرات ومفاوضات وفيديو وهاتف، وكذلك مترجمي السجل المدني والموثق والمحاكم والمترجمين المحلفين حسب الموعد واللغة.'],
@@ -2271,6 +2276,7 @@ faqByLang.tr = [
   ['original', 'Orijinal belge gerekli mi?', 'Çoğu durumda okunaklı bir fotoğraf veya tarama yeterlidir. Orijinalin gerekip gerekmediği kullanım amacına bağlıdır ve bunu sizin için ayrıca kontrol ederiz.'],
   ['delivery', 'Çeviriyi dijital olarak mı postayla mı alırım?', 'Onaylı çeviriyi PDF olarak, posta ile orijinal olarak veya Almanya’daki altı şubemizden teslim alabilirsiniz.'],
   ['request', 'Çeviri veya tercüman talebini nasıl yaparım?', 'WhatsApp, e-posta veya online form üzerinden kolayca başvurabilirsiniz. Mümkünse belge fotoğrafı veya taraması ya da tercüman randevusu için yer, tarih, dil çifti ve amaç bilgilerini gönderin.'],
+  ['anytime', 'Gece veya hafta sonu da talep gönderebilir miyim?', 'Evet. Talepleri her gün 7/24 alıyoruz – akşam, gece ve hafta sonu dahil – telefon, WhatsApp, e-posta veya online form üzerinden. Belgenizin fotoğrafını veya taramasını gönderin, önceden sabit fiyat alın. Ofis ziyaretleri randevu ile.'],
   ['free', 'Talep gerçekten ücretsiz ve bağlayıcı değil mi?', 'Evet. Sabit fiyatı ve süreç bilgilerini şeffaf şekilde, yükümlülük olmadan ve gizli masraf olmadan alırsınız.'],
   ['languages', 'Hangi dillere çeviri yapıyorsunuz?', 'Yaygın Avrupa dillerinden birçok Avrupa dışı ve nadir dil çiftine kadar 190’dan fazla dilde çeviri ve tercümanlık hizmeti sunuyoruz.'],
   ['interpreters', 'Hangi tercüman türlerini sunuyorsunuz?', 'Simultane, müzakere, video ve telefon tercümanlarının yanı sıra nikah, noter, mahkeme ve yeminli tercümanlar sağlıyoruz.'],
@@ -2286,6 +2292,7 @@ faqByLang.ru = [
   ['original', 'Нужен ли оригинал документа?', 'В большинстве случаев достаточно четкой фотографии или скана. Нужен ли оригинал, зависит от цели использования; мы проверяем это индивидуально.'],
   ['delivery', 'Я получу перевод цифровым способом или по почте?', 'Вы можете получить заверенный перевод в PDF, оригинал по почте или забрать его в одном из шести филиалов в Германии.'],
   ['request', 'Как заказать перевод или устного переводчика?', 'Свяжитесь с нами через WhatsApp, e-mail или онлайн-форму. По возможности отправьте фото или скан документа либо краткое описание встречи с местом, датой, языковой парой и целью.'],
+  ['anytime', 'Можно ли отправить заявку ночью или в выходные?', 'Да. Мы принимаем заявки круглосуточно, каждый день – в том числе вечером, ночью и в выходные – по телефону, WhatsApp, e-mail или через онлайн-форму. Пришлите фото или скан документа и заранее получите фиксированную цену. Визит в офис – по предварительной записи.'],
   ['free', 'Запрос действительно бесплатный и ни к чему не обязывает?', 'Да. Вы получите фиксированную цену и всю информацию о процессе прозрачно, без обязательств и скрытых расходов.'],
   ['languages', 'На какие языки вы переводите?', 'Мы предоставляем письменные и устные переводы более чем на 190 языках, от распространенных европейских до редких и внеевропейских языковых пар.'],
   ['interpreters', 'Какие виды устных переводчиков вы предлагаете?', 'Мы организуем синхронных, переговорных, видео- и телефонных переводчиков, а также переводчиков для ЗАГСа, нотариуса, суда и присяжных переводчиков.'],
@@ -2301,6 +2308,7 @@ faqByLang.fr = [
   ['original', 'Avez-vous besoin du document original ?', 'Dans la plupart des cas, une photo ou un scan lisible suffit. La nécessité de l’original dépend de l’usage prévu ; nous le vérifions individuellement.'],
   ['delivery', 'La traduction est-elle envoyée en ligne ou par courrier ?', 'Vous pouvez recevoir la traduction certifiée en PDF, l’original par courrier ou la retirer dans l’une de nos six agences en Allemagne.'],
   ['request', 'Comment demander une traduction ou un interprète ?', 'Contactez-nous par WhatsApp, e-mail ou formulaire en ligne. Si possible, envoyez une photo ou un scan du document, ou une brève description du rendez-vous avec lieu, date, langues et objet.'],
+  ['anytime', 'Puis-je envoyer une demande la nuit ou le week-end ?', 'Oui. Nous recevons les demandes 24h/24, tous les jours – y compris le soir, la nuit et le week-end – par téléphone, WhatsApp, e-mail ou formulaire en ligne. Envoyez une photo ou un scan de votre document et recevez un prix fixe à l’avance. Visites au bureau sur rendez-vous.'],
   ['free', 'La demande est-elle vraiment gratuite et sans engagement ?', 'Oui. Vous recevez un prix fixe et toutes les informations de manière transparente, sans engagement et sans frais cachés.'],
   ['languages', 'Dans quelles langues traduisez-vous ?', 'Nous proposons des traductions et interprétations dans plus de 190 langues, des langues européennes courantes aux combinaisons rares et extra-européennes.'],
   ['interpreters', 'Quels types d’interprètes proposez-vous ?', 'Nous organisons des interprètes simultanés, de négociation, vidéo et téléphone, ainsi que des interprètes pour mariage civil, notaire, tribunal et assermentés.'],
@@ -2316,6 +2324,7 @@ faqByLang.uk = [
   ['original', 'Чи потрібен оригінал документа?', 'У більшості випадків достатньо чіткої фотографії або скану. Чи потрібен оригінал, залежить від мети використання; ми перевіряємо це індивідуально.'],
   ['delivery', 'Я отримаю переклад цифрово чи поштою?', 'Ви можете отримати завірений переклад як PDF, оригінал поштою або забрати його в одному з шести філіалів у Німеччині.'],
   ['request', 'Як замовити переклад або усного перекладача?', 'Зв’яжіться з нами через WhatsApp, e-mail або онлайн-форму. За можливості надішліть фото чи скан документа або короткий опис зустрічі з місцем, датою, мовною парою та метою.'],
+  ['anytime', 'Чи можна надіслати заявку вночі або у вихідні?', 'Так. Ми приймаємо заявки цілодобово, щодня – також увечері, вночі та у вихідні – телефоном, у WhatsApp, електронною поштою або через онлайн-форму. Надішліть фото або скан документа й заздалегідь отримайте фіксовану ціну. Візит до офісу – за попереднім записом.'],
   ['free', 'Запит справді безкоштовний і ні до чого не зобов’язує?', 'Так. Ви отримуєте фіксовану ціну та всю інформацію прозоро, без зобов’язань і прихованих витрат.'],
   ['languages', 'На які мови ви перекладаєте?', 'Ми надаємо письмові й усні переклади більш ніж 190 мовами, від поширених європейських до рідкісних і позаєвропейських мовних пар.'],
   ['interpreters', 'Які види усних перекладачів ви пропонуєте?', 'Ми організовуємо синхронних, переговорних, відео- і телефонних перекладачів, а також перекладачів для РАЦСу, нотаріуса, суду та присяжних перекладачів.'],

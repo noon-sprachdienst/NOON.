@@ -5,7 +5,7 @@
 // general terms only, the requirements are always set by the receiving office.
 import { CITY_FAQ, CITY_LOCAL } from './landing/cityLocal.js';
 import {
-  DELIVERY_SECTION, DOCUMENT_LINKS, FAQ_DIGITAL, FAQ_PRICE, FAQ_SPEED,
+  DELIVERY_SECTION, DOCUMENT_LINKS, FAQ_ANYTIME, FAQ_DIGITAL, FAQ_PRICE, FAQ_SPEED,
   INTERPRETER_LINKS, LANGUAGE_LINKS, LANGUAGES_TEXT, OFFICE_LINKS,
 } from './contentLinks.js';
 
@@ -822,11 +822,11 @@ export const NEW_PAGES_DE = [
     eyebrow: 'Express-Übersetzung',
     title: 'Beglaubigte Übersetzung im Express – am selben Tag.',
     metaTitle: 'Beglaubigte Übersetzung Express – am selben Tag | Noon Übersetzungsbüro',
-    description: 'Beglaubigte Übersetzung sofort: im Express am selben Tag fertig, meist in 4–5 Stunden – Urkunden, Zeugnisse, Führerscheine. Festpreis vorab.',
+    description: 'Beglaubigte Übersetzung sofort: Express am selben Tag, meist in 4–5 Stunden. Rund um die Uhr online anfragen, auch am Wochenende – Festpreis vorab.',
     intro: 'Termin bei Behörde oder Standesamt schon morgen? Im Express-Service übersetzen unsere ermächtigten Übersetzer Ihr Dokument beglaubigt am selben Tag – meist innerhalb von 4–5 Stunden. Sie erhalten die Übersetzung sofort als PDF und auf Wunsch zusätzlich per Post.',
     highlights: ['Am selben Tag', 'Meist 4–5 Stunden', 'Festpreis vorab'],
     sections: [
-      ['So schnell geht es', '• Express: am selben Tag, in der Regel innerhalb von 4–5 Stunden\n• Standard: 2–3 Werktage\n\nDamit es am selben Tag klappt, senden Sie uns Ihr Dokument möglichst früh am Tag. Wir bestätigen Ihnen vorab, ob der Express für Ihr Dokument und Ihre Sprache möglich ist, und nennen den Festpreis.'],
+      ['So schnell geht es', '• Anfrage: rund um die Uhr, jeden Tag – auch abends und am Wochenende\n• Express: am selben Tag, in der Regel innerhalb von 4–5 Stunden\n• Standard: 2–3 Werktage\n\nDamit es am selben Tag klappt, senden Sie uns Ihr Dokument möglichst früh am Tag. Wir bestätigen Ihnen vorab, ob der Express für Ihr Dokument und Ihre Sprache möglich ist, und nennen den Festpreis.'],
       ['Welche Dokumente im Express?', 'Vor allem Standarddokumente wie Geburts- und Heiratsurkunden, Ledigkeitsbescheinigungen, Führerscheine, Zeugnisse und Meldebescheinigungen. Bei umfangreichen Dokumenten oder seltenen Sprachen nennen wir Ihnen die schnellstmögliche Lieferzeit.',
         DOCUMENT_LINKS],
       ['So bestellen Sie den Express', '1. Dokument senden – Foto oder Scan per WhatsApp, E-Mail oder Webformular, mit dem Hinweis „Express“.\n2. Festpreis und Lieferzeit erhalten.\n3. Übersetzung als PDF am selben Tag erhalten – das Original mit Stempel kommt auf Wunsch per Post.'],
@@ -837,6 +837,7 @@ export const NEW_PAGES_DE = [
       ['Kann ich eine beglaubigte Übersetzung sofort bekommen?', 'Im Express ist die Übersetzung am selben Tag fertig, meist innerhalb von 4–5 Stunden. Senden Sie uns Ihr Dokument möglichst früh am Tag.'],
       ['Ist die PDF-Übersetzung schon gültig?', 'Viele Stellen akzeptieren für den ersten Termin die PDF; das gestempelte Original erhalten Sie per Post. Ob Ihre Stelle das Original sehen möchte, erfahren Sie dort.'],
       ['Was kostet der Express?', 'Den Festpreis für Ihr Dokument im Express nennen wir Ihnen vorab und kostenlos.'],
+      FAQ_ANYTIME,
       FAQ_DIGITAL,
     ],
     serviceType: 'Express-Übersetzung',

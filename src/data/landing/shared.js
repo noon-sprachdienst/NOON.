@@ -1,7 +1,7 @@
 // Shared building blocks for the "Leistung/Sprache + Stadt" landing pages and the
 // Germany-wide guides (plan v4, phase 1). Every page keeps its own intro, local
 // sections and FAQs; only the short price/order/office blocks below are shared.
-import { DOCUMENT_LINKS, FAQ_DIGITAL, INTERPRETER_LINKS, LANGUAGE_LINKS } from '../contentLinks.js';
+import { ANYTIME_REQUESTS, DOCUMENT_LINKS, FAQ_DIGITAL, INTERPRETER_LINKS, LANGUAGE_LINKS } from '../contentLinks.js';
 
 export const UPDATED = '2026-10-29';
 
@@ -112,13 +112,13 @@ export function withMore(pages, more) {
 // Closing section for cities without an office of their own.
 export function digitalSection(c, text) {
   return [`Für ${c.short || c.name} komplett digital`,
-    `${text} Persönliche Termine bieten wir nach Vereinbarung ${c.appointments} an. Telefonisch sind wir rund um die Uhr erreichbar.`,
+    `${text} Persönliche Termine bieten wir nach Vereinbarung ${c.appointments} an. ${ANYTIME_REQUESTS}`,
     [c.hub, QUOTE_LINK]];
 }
 
 export function officeSection(c) {
   return [`Unser Büro in ${c.name}`,
-    `Persönliche Termine bieten wir nach vorheriger Vereinbarung in unserem Büro an: ${c.office}. Bitte melden Sie sich vorher, damit Ihre Unterlagen und Ihre Sprachkombination vorbereitet sind. Die meisten Aufträge laufen komplett digital: Dokument per WhatsApp, E-Mail oder Formular senden, Festpreis erhalten, Übersetzung als PDF und per Post bekommen. Telefonisch sind wir rund um die Uhr erreichbar.`,
+    `Persönliche Termine bieten wir nach vorheriger Vereinbarung in unserem Büro an: ${c.office}. Bitte melden Sie sich vorher, damit Ihre Unterlagen und Ihre Sprachkombination vorbereitet sind. Die meisten Aufträge laufen komplett digital: Dokument per WhatsApp, E-Mail oder Formular senden, Festpreis erhalten, Übersetzung als PDF und per Post bekommen. ${ANYTIME_REQUESTS}`,
     [c.hub, QUOTE_LINK]];
 }
 
