@@ -366,7 +366,7 @@ export const translations = {
     'foot.fach': 'الترجمة التخصصية', 'foot.dolm': 'الترجمة الفورية', 'foot.job': 'تدريب العمل', 'foot.lang': 'الدعم اللغوي',
     'foot.about_link': 'من نحن',
     'foot.career': 'الوظائف', 'foot.press': 'الصحافة', 'foot.privacy': 'الخصوصية', 'foot.imprint': 'الإفصاح القانوني', 'foot.agb': 'الشروط العامة', 'foot.cookies': 'إعدادات ملفات الارتباط',
-    'hours.office': 'المكتب الإثنين–الخميس 8–18، الجمعة 8–17',
+    'hours.office': 'المكتب: الإثنين–الخميس 8 ص – 6 م، الجمعة 8 ص – 5 م',
     'hours.anytime': 'الطلبات 24/7 كل يوم',
     'beratung.pers.eyebrow': 'استشارة شخصية',
     'beratung.pers.h2': '\u0633\u062a\u0629 \u0645\u062f\u0646.\n\u062d\u0627\u0636\u0631\u0648\u0646 \u0645\u0646 \u0623\u062c\u0644\u0643.',
