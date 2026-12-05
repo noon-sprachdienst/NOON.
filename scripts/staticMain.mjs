@@ -28,7 +28,7 @@ const INTERPRETING = () => ['/de/dolmetschen', '/de/gerichtsdolmetscher', '/de/d
 const officeList = () => list(OFFICES().map(({ path, location }) => (
   `${link(path, `Übersetzungsbüro ${location.city}`)} – ${esc(`${location.street}, ${location.postalCode} ${location.city}`)}`
 )));
-const contact = () => p(`Telefon +49 160 956 27 666 · E-Mail ${COMPANY.email} · WhatsApp · Zentrale: Rosenplatz 17, 49074 Osnabrück · Mo – Sa, telefonisch 24/7 erreichbar`);
+const contact = () => p(`Telefon +49 160 956 27 666 · E-Mail ${COMPANY.email} · WhatsApp · Zentrale: Rosenplatz 17, 49074 Osnabrück · ${COMPANY.hours}`);
 const FACTS = 'Beglaubigte Übersetzungen durch ermächtigte Übersetzer, anerkannt von Behörden, Gerichten, Standesämtern und Hochschulen. Standard in 2–3 Werktagen, Express am selben Tag in der Regel innerhalb von 4–5 Stunden. Lieferung als PDF und auf Wunsch per Post.';
 
 const HOME_FAQ = [
