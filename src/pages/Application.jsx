@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Clock3, Globe2, Mail, MapPin, Phone, Send, ShieldCheck, UsersRound } from 'lucide-react';
 import { CONTACT } from '../config/contact.js';
 import { useI18n } from '../hooks/useI18n.jsx';
+import AnytimeBadge from '../components/AnytimeBadge.jsx';
 import { STORAGE_LIMITS, UPLOAD_HINT, uploadToStorage } from '../lib/uploads.js';
 
 // Fallback when storage uploads are unavailable: files go into the e-mail request itself,
@@ -18,7 +19,6 @@ const COPY = {
       ['Internationale Aufträge', 'Projekte in über 190 Sprachen weltweit.'],
       ['Vertraulich & sicher', 'Ihre Daten werden vertraulich behandelt.'],
     ],
-    hours: 'Mo – Sa · 24/7 telefonisch erreichbar',
     formTitle: 'Bewerbung einreichen.',
     formSub: 'Füllen Sie das Formular aus und wir prüfen Ihre Bewerbung schnellstmöglich.',
     firstName: 'Vorname',
@@ -56,7 +56,6 @@ const COPY = {
       ['International assignments', 'Projects in more than 190 languages worldwide.'],
       ['Confidential & secure', 'Your data will be handled confidentially.'],
     ],
-    hours: 'Mon – Sat · reachable by phone 24/7',
     formTitle: 'Submit your application.',
     formSub: 'Complete the form and we will review your application as quickly as possible.',
     firstName: 'First name',
@@ -94,7 +93,6 @@ const COPY = {
       ['مهام دولية', 'مشاريع بأكثر من 190 لغة حول العالم.'],
       ['سرية وأمان', 'يتم التعامل مع بياناتكم بسرية.'],
     ],
-    hours: 'الاثنين – السبت · متاحون هاتفيا 24/7',
     formTitle: 'إرسال طلب العمل.',
     formSub: 'املأوا النموذج وسنراجع طلبكم في أسرع وقت ممكن.',
     firstName: 'الاسم الأول',
@@ -132,7 +130,6 @@ const COPY = {
       ['Uluslararası işler', 'Dünya çapında 190’dan fazla dilde projeler.'],
       ['Gizli ve güvenli', 'Verileriniz gizli şekilde işlenir.'],
     ],
-    hours: 'Pzt – Cmt · telefonla 24/7 ulaşılabilir',
     formTitle: 'Başvurunuzu gönderin.',
     formSub: 'Formu doldurun, başvurunuzu en kısa sürede inceleyelim.',
     firstName: 'Ad',
@@ -170,7 +167,6 @@ const COPY = {
       ['Международные заказы', 'Проекты более чем на 190 языках по всему миру.'],
       ['Конфиденциально и безопасно', 'Ваши данные обрабатываются конфиденциально.'],
     ],
-    hours: 'Пн – Сб · по телефону 24/7',
     formTitle: 'Отправить заявку.',
     formSub: 'Заполните форму, и мы рассмотрим вашу заявку как можно скорее.',
     firstName: 'Имя',
@@ -208,7 +204,6 @@ const COPY = {
       ['Missions internationales', 'Projets dans plus de 190 langues dans le monde.'],
       ['Confidentiel et sécurisé', 'Vos données sont traitées de manière confidentielle.'],
     ],
-    hours: 'Lun – Sam · joignables par téléphone 24/7',
     formTitle: 'Envoyer une candidature.',
     formSub: 'Remplissez le formulaire et nous examinerons votre candidature rapidement.',
     firstName: 'Prénom',
@@ -246,7 +241,6 @@ const COPY = {
       ['Міжнародні замовлення', 'Проєкти більш ніж 190 мовами по всьому світу.'],
       ['Конфіденційно та безпечно', 'Ваші дані обробляються конфіденційно.'],
     ],
-    hours: 'Пн – Сб · телефоном 24/7',
     formTitle: 'Надіслати заявку.',
     formSub: 'Заповніть форму, і ми розглянемо вашу заявку якомога швидше.',
     firstName: 'Ім’я',
@@ -355,7 +349,7 @@ function readFileAsBase64(file) {
 }
 
 export default function Application() {
-  const { lang } = useI18n();
+  const { lang, t } = useI18n();
   const copy = COPY[lang] || COPY.de;
   const [status, setStatus] = useState(initialStatus);
   const [languageOpen, setLanguageOpen] = useState(false);
@@ -479,6 +473,7 @@ export default function Application() {
           </div>
 
           <div className="application-contact-box">
+            <AnytimeBadge lang={lang} />
             <a href={CONTACT.phones[0].href}>
               <Phone size={18} strokeWidth={1.8} />
               <span>{CONTACT.phones[0].label}</span>
@@ -493,7 +488,7 @@ export default function Application() {
             </div>
             <div>
               <Clock3 size={18} strokeWidth={1.8} />
-              <span>{copy.hours}</span>
+              <span>{t('hours.office')}</span>
             </div>
           </div>
         </aside>

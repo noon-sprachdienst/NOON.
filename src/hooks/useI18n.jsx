@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, useEffect } from 'react';
-import { translations, LANG_META } from '../data/translations';
+import { translations, translate, LANG_META } from '../data/translations';
 
 const I18nContext = createContext(null);
 
@@ -24,7 +24,7 @@ export function I18nProvider({ children }) {
     document.documentElement.dir = meta.dir;
   }, [lang]);
 
-  const t = (key) => translations[lang]?.[key] ?? translations.de?.[key] ?? key;
+  const t = (key) => translate(lang, key);
   const isRTL = lang === 'ar';
   const meta = LANG_META[lang];
 

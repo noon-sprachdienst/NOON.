@@ -8956,3 +8956,8 @@ a.foot-legal-link { text-decoration: none; }
     text-align-last: center !important;
   }
 }
+
+/* 24/7 request badge (contact card on SEO pages, job application page). */
+.anytime-badge { display: inline-flex; align-items: center; gap: 8px; justify-self: start; width: fit-content; margin: 0; padding: 6px 12px; border-radius: 999px; background: #ECFDF3; color: #05603A; font-size: 13px; font-weight: 650; line-height: 1.3; }
+.anytime-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #12B76A; animation: pulse 2s infinite; }
+@media (prefers-reduced-motion: reduce) { .anytime-dot { animation: none; } }

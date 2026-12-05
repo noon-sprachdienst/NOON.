@@ -5,6 +5,8 @@ import { CONTACT, googleProfileUrl } from '../config/contact.js';
 import { getSeoPage, LOCATIONS, SEO_PAGES } from '../data/seoPages.js';
 import { getServiceNavigation } from '../data/serviceContent.js';
 import { RichServicePanel, VISUAL_COPY } from '../components/Services.jsx';
+import AnytimeBadge from '../components/AnytimeBadge.jsx';
+import { translate } from '../data/translations.js';
 
 const UI = {
   de: {
@@ -13,7 +15,6 @@ const UI = {
     locations: 'Standorte',
     quote: 'Kostenloses Angebot anfordern',
     reachable: 'Persönlich erreichbar.',
-    hours: 'Mo – Sa · 24/7 telefonisch erreichbar',
     reviews: 'Bewertungen auf Google ansehen',
     faq: 'Häufige Fragen',
     mapAlt: 'Karte des Standorts',
@@ -25,7 +26,6 @@ const UI = {
     locations: 'Locations',
     quote: 'Request a free quote',
     reachable: 'Personally available.',
-    hours: 'Mon – Sat · reachable by phone 24/7',
     reviews: 'See our reviews on Google',
     faq: 'Frequently asked questions',
     mapAlt: 'Map of the branch',
@@ -37,7 +37,6 @@ const UI = {
     locations: 'الفروع',
     quote: 'اطلب عرضا مجانيا',
     reachable: 'تواصل شخصي وسريع.',
-    hours: 'الإثنين – السبت · متاحون هاتفيا 24/7',
     reviews: 'شاهد تقييماتنا على جوجل',
     faq: 'أسئلة شائعة',
     mapAlt: 'خريطة الفرع',
@@ -49,7 +48,6 @@ const UI = {
     locations: 'Şubeler',
     quote: 'Ücretsiz teklif iste',
     reachable: 'Kişisel destek.',
-    hours: 'Pzt – Cmt · telefonla 24/7 ulaşılabilir',
     reviews: 'Google yorumlarımızı görün',
     faq: 'Sık sorulan sorular',
     mapAlt: 'Şube haritası',
@@ -61,7 +59,6 @@ const UI = {
     locations: 'Филиалы',
     quote: 'Отправить запрос',
     reachable: 'Личная поддержка.',
-    hours: 'Пн – Сб · по телефону 24/7',
     reviews: 'Отзывы о нас в Google',
     faq: 'Частые вопросы',
     mapAlt: 'Карта филиала',
@@ -73,7 +70,6 @@ const UI = {
     locations: 'Agences',
     quote: 'Demander un devis gratuit',
     reachable: 'Conseil personnalisé.',
-    hours: 'Lun – Sam · joignables par téléphone 24/7',
     reviews: 'Voir nos avis sur Google',
     faq: 'Questions fréquentes',
     mapAlt: 'Carte de l’agence',
@@ -85,7 +81,6 @@ const UI = {
     locations: 'Філії',
     quote: 'Надіслати запит',
     reachable: 'Особиста підтримка.',
-    hours: 'Пн – Сб · телефоном 24/7',
     reviews: 'Відгуки про нас у Google',
     faq: 'Поширені питання',
     mapAlt: 'Карта філії',
@@ -217,9 +212,10 @@ export default function SeoLanding({ page: indexPage }) {
           <aside className="seo-quick-card">
             <span>Noon Dolmetscher &amp; Übersetzungsbüro</span>
             <h2>{copy.reachable}</h2>
+            <AnytimeBadge lang={page.lang} />
             <a href={(page.location?.phone || CONTACT.phones[0]).href}>{(page.location?.phone || CONTACT.phones[0]).label}</a>
             <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-            <small>{copy.hours}</small>
+            <small>{translate(page.lang, 'hours.office')}</small>
             {/* Office pages: the office's Google profile with its reviews. */}
             {isLocation && googleProfileUrl(page.location?.slug) && (
               <a href={googleProfileUrl(page.location.slug)} target="_blank" rel="noopener noreferrer" className="seo-reviews-link">★ {copy.reviews}</a>
