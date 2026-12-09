@@ -16,15 +16,16 @@ export const COMPANY = {
   name: 'Noon Dolmetscher & Übersetzungsbüro',
   email: 'info@noon-sprachdienst.de',
   telephone: '+4916095627666',
-  hours: 'Büros Montag bis Donnerstag 8–18 Uhr, Freitag 8–17 Uhr; Anfragen per Telefon, WhatsApp, E-Mail und Online-Formular rund um die Uhr, jeden Tag',
+  hours: 'Büros Montag bis Donnerstag 8–18 Uhr, Freitag 8–17 Uhr, Samstag 8–18 Uhr; Anfragen per Telefon, WhatsApp, E-Mail und Online-Formular rund um die Uhr, jeden Tag',
   foundingDate: '2019',
 };
 
-// Office hours, the same in every office and on the Google Business Profiles (03.12.2026).
+// Office hours, the same in every office and on the Google Business Profiles (03.12.2026;
+// Saturday added 09.12.2026).
 const OFFICE_HOURS = [
   {
     '@type': 'OpeningHoursSpecification',
-    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Saturday'],
     opens: '08:00',
     closes: '18:00',
   },
