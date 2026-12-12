@@ -878,6 +878,7 @@ export const NEW_PAGES_DE = [
 // Pages whose content changed recently: used for <lastmod> in the sitemap.
 export const CONTENT_UPDATED = {
   '/de/standorte/berlin': '2026-12-12',
+  '/de/ratgeber/was-ist-eine-beglaubigte-uebersetzung': '2026-12-12',
   '/de/sprachen/arabisch': '2026-12-12',
   '/de/standorte/kiel/polnisch': '2026-12-12',
   '/de/sprachen/polnisch': '2026-12-12',
