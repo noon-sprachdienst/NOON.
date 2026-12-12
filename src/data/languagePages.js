@@ -55,7 +55,7 @@ function interpretingText(language, extra = '') {
   return `Unsere ${language}-Dolmetscher begleiten Sie zum Beispiel:\n• bei der Ausländerbehörde\n• beim Standesamt und bei Ihrer Trauung\n• beim Notar und vor Gericht\n• beim Arzt oder im Krankenhaus\n• bei Geschäftsterminen\n\n${extra}Wenn ein Termin vor Ort nicht möglich ist, dolmetschen wir auch per Video oder Telefon.`;
 }
 
-function languagePage({ slug, language, adjective, intro, description, documents, reverse, interpretingExtra = '', special, faqs, highlights, updated, metaTitle }) {
+function languagePage({ slug, language, adjective, intro, description, documents, reverse, interpretingExtra = '', special, faqs, highlights, updated, metaTitle, title }) {
   return {
     path: `${HUB_PATH}/${slug}`,
     kind: 'service',
@@ -64,7 +64,7 @@ function languagePage({ slug, language, adjective, intro, description, documents
     group: `language-${slug}`,
     parent: PARENT,
     eyebrow: `${language} Übersetzer`,
-    title: `${language} Übersetzer & Dolmetscher`,
+    title: title || `${language} Übersetzer & Dolmetscher`,
     metaTitle: metaTitle || `${language} Übersetzer & Dolmetscher – beglaubigt | Noon Übersetzungsbüro`,
     description,
     intro,
@@ -87,11 +87,13 @@ function languagePage({ slug, language, adjective, intro, description, documents
 const LANGUAGE_PAGES_BASE = [
   languagePage({
     slug: 'arabisch',
-    // Searched as "übersetzer arabisch" and "dolmetscher arabisch deutsch" (Search Console, Nov 2026).
-    metaTitle: 'Übersetzer Arabisch–Deutsch & Dolmetscher – beglaubigt | Noon',
+    // Search Console, 90 days to Dec 2026: "übersetzungsbüro (deutsch) arabisch" ~750 impressions at 26-30,
+    // "dolmetscher arabisch (deutsch)" ~620 at 33-44, "übersetzer arabisch" 177 at 19.6.
+    metaTitle: 'Arabisch Übersetzer & Dolmetscher – Übersetzungsbüro | Noon',
+    title: 'Übersetzungsbüro Arabisch–Deutsch: Übersetzer & Dolmetscher',
     language: 'Arabisch',
     adjective: 'Arabische',
-    description: 'Beglaubigte Arabisch-Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für viele arabische Dialekte. Festpreis vorab, Express am selben Tag.',
+    description: 'Übersetzungsbüro Arabisch–Deutsch: beglaubigte Übersetzungen ab 39 € durch ermächtigte Übersetzer und Arabisch-Dolmetscher für viele Dialekte ab 85 €/Std.',
     intro: 'Sie benötigen eine beglaubigte Übersetzung aus dem Arabischen oder einen Dolmetscher für einen wichtigen Termin? Wir übersetzen Ihre Dokumente durch ermächtigte Übersetzer – anerkannt von Behörden, Gerichten, Standesämtern und Hochschulen in ganz Deutschland.',
     documents: 'Wir übersetzen offizielle Dokumente aus allen arabischsprachigen Ländern, zum Beispiel:\n• Geburtsurkunde, Heiratsurkunde, Scheidungsurkunde, Sterbeurkunde\n• Familienbuch und Registerauszüge\n• Zeugnisse und Diplome für die Anerkennung in Deutschland\n• Führerschein für die Umschreibung\n• Führungszeugnis und Gerichtsurteile\n• Arbeitszeugnisse, Verträge und Vollmachten',
     reverse: 'Auch Übersetzungen vom Deutschen ins Arabische sind möglich – etwa für Unterlagen, die Sie in einem arabischen Land vorlegen möchten.',
