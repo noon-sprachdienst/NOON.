@@ -330,10 +330,11 @@ export const PHASE1 = {
     sections: [
       ['Polnisch-Deutsch beglaubigte Übersetzung: häufige Dokumente', 'Besonders oft übersetzen wir Geburts- und Heiratsurkunden (odpis aktu), Zeugnisse und Diplome, Arbeitsbescheinigungen, Führerscheine und Unterlagen für die Familienkasse.',
         [doc('geburtsurkunde-uebersetzung', 'Geburtsurkunde'), doc('arbeitszeugnis-uebersetzung', 'Arbeitszeugnis'), link('/de/standorte/kiel/polnisch/', 'Polnisch Übersetzer Kiel')]],
-      ['Mehrsprachige EU-Formulare', 'Für viele öffentliche Urkunden aus EU-Staaten gibt es mehrsprachige Formulare, die eine Übersetzung ersparen können. Fragen Sie bei der ausstellenden Stelle in Polen danach, wenn die deutsche Behörde das akzeptiert. Wird trotzdem eine Übersetzung verlangt, übernehmen wir sie.'],
+      ['Führerschein und Handelsregisterauszug aus Polen', '• Führerschein (prawo jazdy): Ein polnischer EU-Führerschein gilt in Deutschland in der Regel ohne Umschreibung. Verlangt eine Stelle trotzdem eine Übersetzung – etwa ein Arbeitgeber, eine Versicherung oder eine Behörde für einen Antrag –, übersetzen wir ihn beglaubigt.\n• Handelsregisterauszug (odpis z KRS): Für Gründungen, Niederlassungen, Bankkonten und Verträge in Deutschland übersetzen wir Auszüge aus dem polnischen Landesgerichtsregister KRS, Gesellschaftsverträge und Vollmachten.\n• Umgekehrt übersetzen wir deutsche Handelsregisterauszüge ins Polnische, zum Beispiel für Geschäftspartner und Behörden in Polen.',
+        [doc('fuehrerschein-uebersetzung', 'Führerschein'), doc('handelsregisterauszug-uebersetzung', 'Handelsregisterauszug')]],
     ],
     faqs: [
-      ['Übersetzen Sie Unterlagen für das Kindergeld?', 'Ja, Bescheinigungen und Urkunden für die Familienkasse – beglaubigt und mit einheitlicher Namensschreibweise.'],
+      ['Was kostet eine beglaubigte Übersetzung Polnisch–Deutsch?', 'Standarddokumente wie Geburtsurkunde oder Führerschein beginnen ab 39 € pro Dokument; den genauen Festpreis nennen wir vorab. Die Lieferung dauert in der Regel 2–3 Werktage, als Express meist am selben Tag.'],
     ],
   },
 

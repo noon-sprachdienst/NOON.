@@ -230,9 +230,11 @@ const LANGUAGE_PAGES_BASE = [
   // "beglaubigte übersetzung" / "übersetzer" and that had no page yet.
   languagePage({
     slug: 'polnisch',
+    // Searched as "übersetzungsbüro polnisch (deutsch)" and "beglaubigte übersetzung polnisch deutsch" (Search Console, Dec 2026).
+    metaTitle: 'Übersetzungsbüro Polnisch–Deutsch – beglaubigt ab 39 € | Noon',
     language: 'Polnisch',
     adjective: 'Polnische',
-    description: 'Beglaubigte Polnisch-Übersetzungen und Polnisch-Dolmetscher: Urkunden, Zeugnisse, Arbeits- und Kindergeldunterlagen – Polnisch–Deutsch in beide Richtungen.',
+    description: 'Übersetzungsbüro für Polnisch: beglaubigte Übersetzungen Polnisch–Deutsch ab 39 € und Polnisch-Dolmetscher – Urkunden, Zeugnisse, Führerschein, KRS-Auszug.',
     intro: 'Polnisch gehört zu den meistgesprochenen Sprachen in Deutschland. Wir übersetzen polnische Urkunden, Zeugnisse und Arbeitsunterlagen beglaubigt ins Deutsche und deutsche Dokumente ins Polnische – durch ermächtigte Übersetzer, anerkannt von Behörden in Deutschland und Polen.',
     documents: 'Wir übersetzen zum Beispiel:\n• Geburts- und Heiratsurkunde (akt urodzenia, akt małżeństwa)\n• Scheidungsurteile und Gerichtsentscheidungen\n• Zeugnisse, Diplome und Berufsabschlüsse – etwa für Pflege und Handwerk\n• Arbeitsverträge, Arbeitsbescheinigungen und Unterlagen für das Kindergeld\n• Rentenbescheide (ZUS), Führerscheine und Fahrzeugpapiere',
     reverse: 'Auch vom Deutschen ins Polnische: zum Beispiel deutsche Urkunden, Arbeitszeugnisse, Rentenbescheide und Urteile für Behörden, Gerichte oder Arbeitgeber in Polen.',

@@ -417,7 +417,12 @@ const sitemapEntries = [
   ...simplePages.filter((page) => page.indexed),
   ...pricingPages,
   ...SEO_PAGES,
-].map(({ path, lang }) => ({ path, lang, updated: SEO_PAGES.find((page) => page.path === path)?.updated || CONTENT_UPDATED[path] }));
+// lastmod is the newer of the page's own date and CONTENT_UPDATED: page.updated alone
+// hid later content edits (e.g. Berlin, 12.12.2026). ISO dates compare as strings.
+].map(({ path, lang }) => {
+  const dates = [SEO_PAGES.find((page) => page.path === path)?.updated, CONTENT_UPDATED[path]].filter(Boolean).sort();
+  return { path, lang, updated: dates.at(-1) };
+});
 const urlset = (entries) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${entries.map(({ path, updated }) => `  <url><loc>${getCanonicalUrl(path)}</loc>${updated ? `<lastmod>${updated}</lastmod>` : ''}</url>`).join('\n')}
