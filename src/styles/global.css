@@ -7778,7 +7778,9 @@ html[dir="ltr"] .seo-copy-block p { unicode-bidi: plaintext; }
 @media (max-width: 840px) {
   .seo-hero { padding: 104px 0 52px; }
   .seo-hero-grid, .seo-content-grid { grid-template-columns: 1fr; gap: 26px; }
-  .seo-hero h1 { font-size: clamp(42px, 10vw, 62px); }
+  /* "Übersetzungsbüro" must fit one line on a 360–375 px phone (it overflowed at 42 px);
+     overflow-wrap is only the safety net for even longer words. */
+  .seo-hero h1 { font-size: clamp(30px, 8.5vw, 62px); hyphens: auto; overflow-wrap: anywhere; }
   .seo-hero p { font-size: 15px; }
   .seo-quick-card { max-width: 420px; }
   .seo-content { padding: 56px 0 64px; }

@@ -14,7 +14,7 @@ const DE_TITLES = {
   '/de/dolmetschen/beeidigte-dolmetscher': 'Beeidigte Dolmetscher für Behörden und Gericht',
   '/de/dolmetschen/notardolmetscher': 'Notardolmetscher für Beurkundungen und Verträge',
   '/de/dolmetschen/standesamt-dolmetscher': 'Standesamt-Dolmetscher für Trauung und Anmeldung',
-  '/de/fachuebersetzungen': 'Fachübersetzungen – Recht, Medizin, Technik und mehr',
+  '/de/fachuebersetzungen': 'Fachübersetzung – Recht, Medizin, Technik ab 0,12 €/Wort',
   '/de/fachuebersetzungen/wirtschaft-finanzen': 'Fachübersetzung Wirtschaft und Finanzen',
   '/de/fachuebersetzungen/recht': 'Juristische Fachübersetzung – beglaubigt',
   '/de/fachuebersetzungen/ingenieurwesen': 'Technische Übersetzung – Ingenieurwesen',

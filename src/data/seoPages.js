@@ -760,7 +760,8 @@ const locationPages = LOCATIONS.map((location) => ({
   group: `location-${location.slug}`,
   location,
   eyebrow: `Übersetzungsbüro ${location.city}`,
-  title: `Beglaubigte Übersetzungen und Dolmetschen in ${location.city}.`,
+  // H1 leads with "Übersetzungsbüro <Stadt>": the main office query (Search Console, Dec 2026).
+  title: `Übersetzungsbüro ${location.city}: beglaubigte Übersetzungen und Dolmetscher.`,
   description: `NOON. Sprachdienst in ${location.city}: beglaubigte Übersetzungen, Fachübersetzungen und Dolmetscher. ${location.street}, ${location.postalCode} ${location.city}.`,
   intro: locationIntros[location.slug],
   highlights: ['Beglaubigte Übersetzungen', 'Dolmetschdienste', 'Persönlich erreichbar'],

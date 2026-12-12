@@ -878,6 +878,9 @@ export const NEW_PAGES_DE = [
 // Pages whose content changed recently: used for <lastmod> in the sitemap.
 export const CONTENT_UPDATED = {
   '/de/standorte/berlin': '2026-12-12',
+  '/de/standorte/stuttgart/franzoesisch': '2026-12-12',
+  '/de/sprachen/ukrainisch': '2026-12-12',
+  '/tr/subeler/stuttgart': '2026-12-12',
   '/de/standorte/stuttgart': '2026-12-05',
   '/de/gerichtsdolmetscher': '2026-10-15',
   '/de/standorte/osnabrueck': UPDATED,

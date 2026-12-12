@@ -139,6 +139,8 @@ const LANGUAGE_PAGES_BASE = [
   }),
   languagePage({
     slug: 'franzoesisch',
+    // Searched as "übersetzungsbüro französisch" (Search Console, Dec 2026).
+    metaTitle: 'Französisch Übersetzer & Übersetzungsbüro – beglaubigt | Noon',
     language: 'Französisch',
     adjective: 'Französische',
     description: 'Beglaubigte Französisch-Übersetzungen durch ermächtigte Übersetzer – für Dokumente aus Frankreich, Belgien, Nord- und Westafrika. Express am selben Tag.',
@@ -155,18 +157,22 @@ const LANGUAGE_PAGES_BASE = [
   }),
   languagePage({
     slug: 'ukrainisch',
+    // Searched as "dolmetscher ukrainisch" (Search Console, Dec 2026).
+    metaTitle: 'Ukrainisch Dolmetscher & Übersetzer – beglaubigt | Noon',
     language: 'Ukrainisch',
     adjective: 'Ukrainische',
     description: 'Beglaubigte Ukrainisch-Übersetzungen durch ermächtigte Übersetzer und Ukrainisch-Dolmetscher für Behörden in ganz Deutschland. Express am selben Tag.',
     intro: 'Sie benötigen eine beglaubigte Übersetzung aus dem Ukrainischen oder einen Dolmetscher für einen Behördentermin? Wir übersetzen Ihre Dokumente durch ermächtigte Übersetzer – anerkannt von Behörden, Gerichten und Hochschulen in ganz Deutschland.',
     documents: 'Wir übersetzen offizielle ukrainische Dokumente, zum Beispiel:\n• Geburtsurkunde, Heiratsurkunde und Scheidungsurkunde\n• Zeugnisse und Diplome für die Anerkennung in Deutschland\n• Führerschein\n• Arbeitsbuch und Arbeitsnachweise\n• Vollmachten, Verträge und Gerichtsdokumente',
     reverse: 'Auch Übersetzungen vom Deutschen ins Ukrainische sind möglich. Russischsprachige Dokumente übersetzen wir ebenfalls.',
+    interpretingExtra: 'Ukrainisch-Dolmetscher werden besonders oft für Termine beim Jobcenter, bei der Ausländerbehörde, in Schulen und Kitas, beim Arzt und bei der Anmeldung einer Wohnung gebraucht. Viele unserer Dolmetscher sprechen Ukrainisch und Russisch, sodass auch Familien mit gemischten Sprachen gut verstanden werden. Für Gericht und Notar stellen wir auf Wunsch beeidigte Dolmetscher. Dolmetschen beginnt ab 85 € pro Stunde; den genauen Preis nennen wir vorab.\n\n',
     special: [
       'Namen aus dem Kyrillischen richtig übertragen',
       'Ukrainische Namen werden aus der kyrillischen Schrift in lateinische Buchstaben übertragen – und dabei gibt es oft mehrere Schreibweisen. Damit Ihre Übersetzung zu Ihren anderen Unterlagen passt, übernehmen wir die Schreibweise aus Ihrem Reisepass. Schicken Sie uns dafür einfach eine Kopie mit.',
     ],
     faqs: [
       ['Übersetzen Sie auch russischsprachige Dokumente?', 'Ja. Viele ukrainische Dokumente sind auf Russisch ausgestellt. Auch diese übersetzen wir beglaubigt.'],
+      ['Was kostet ein Ukrainisch-Dolmetscher?', 'Dolmetschen beginnt ab 85 € pro Stunde. Den genauen Preis für Ihren Termin nennen wir vorab; kurze Gespräche sind oft per Video oder Telefon günstiger, weil keine Anfahrt anfällt.'],
     ],
   }),
   languagePage({
@@ -442,7 +448,7 @@ const LANGUAGE_HUB = {
   eyebrow: 'Sprachen',
   title: 'Übersetzungsbüro für alle Sprachen',
   metaTitle: 'Übersetzungsbüro für alle Sprachen – 190+ Sprachen | Noon Übersetzungsbüro',
-  description: 'Beglaubigte Übersetzungen und Dolmetscher in über 190 Sprachen – durch ermächtigte Übersetzer. Festpreis vorab, Express am selben Tag.',
+  description: 'Übersetzungsbüro für alle Sprachen: beglaubigte Übersetzungen und Dolmetscher in über 190 Sprachen. Festpreis vorab, Express am selben Tag.',
   intro: 'Ob Arabisch, Türkisch, Englisch oder eine seltene Sprache: Wir übersetzen Ihre Dokumente in über 190 Sprachen beglaubigt ins Deutsche und aus dem Deutschen – durch ermächtigte Übersetzer, anerkannt von Behörden, Gerichten und Hochschulen.',
   highlights: ['190+ Sprachen', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
   sections: [
