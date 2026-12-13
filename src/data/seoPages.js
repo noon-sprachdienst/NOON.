@@ -209,7 +209,7 @@ const documentPagesDe = [
     slug: 'fuehrerschein-uebersetzung',
     group: 'driving-license-translation',
     eyebrow: 'Führerschein Übersetzung',
-    title: 'Führerschein beglaubigt übersetzen lassen.',
+    title: 'Führerschein übersetzen lassen: beglaubigte Übersetzung für die Umschreibung.',
     description: 'Beglaubigte Führerschein-Übersetzung für deutsche Behörden, Fahrerlaubnisstellen und Umschreibung. Kostenloses Festpreisangebot anfordern.',
     intro: 'Wenn ein ausländischer Führerschein für eine deutsche Behörde, Fahrerlaubnisstelle oder Umschreibung benötigt wird, muss die Übersetzung korrekt, vollständig und amtlich verwertbar sein. NOON prüft Ihr Dokument und erstellt ein transparentes Angebot.',
     highlights: ['Für Behörden', 'Viele Herkunftsländer', 'Digital anfragen'],
@@ -1431,6 +1431,12 @@ function toServiceSeoPage(lang, item) {
   };
 }
 
+// H1 of the overview page: ui.title is also the short heading of the services section on the
+// home page, so the searched phrase "Fachübersetzung" gets its own H1 here (Search Console, Dec 2026).
+const SPECIALIST_OVERVIEW_H1 = {
+  de: 'Fachübersetzung: professionelle Fachübersetzungen für Recht, Medizin, Wirtschaft und Technik.',
+};
+
 function makeSpecialistOverviewPage(lang) {
   const ui = serviceUi[lang] || serviceUi.de;
   const specialistItems = getServiceNavigation(lang).filter((item) => item.group === 'specialist');
@@ -1442,7 +1448,7 @@ function makeSpecialistOverviewPage(lang) {
     serviceNavId: 'fachuebersetzungen',
     serviceGroup: 'specialist',
     eyebrow: ui.kicker,
-    title: ui.title,
+    title: SPECIALIST_OVERVIEW_H1[lang] || ui.title,
     metaTitle: `${ui.title.replace(/\.$/, '')} | NOON. Sprachdienst`,
     description: ui.sub,
     intro: ui.sub,

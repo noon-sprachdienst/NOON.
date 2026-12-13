@@ -287,7 +287,7 @@ const BASE_PAGES = [
     highlights: ['Für die Fahrerlaubnisbehörde', 'Ab 39 €', 'Vorder- und Rückseite'],
     sections: [
       ['Umschreibung beim KVR', 'Für die Umschreibung verlangt die Fahrerlaubnisbehörde neben dem ausländischen Führerschein meist eine Übersetzung, Passfoto, Sehtest und gegebenenfalls eine Prüfung. Welche Übersetzung sie annimmt und welche Fristen gelten, regelt die Behörde selbst – fragen Sie im Zweifel vorher nach. Unsere Übersetzungen stammen von ermächtigten Übersetzern.',
-        [{ href: '/de/ratgeber/fuehrerschein-umschreiben/', label: 'Ausländischen Führerschein umschreiben' }, D('fuehrerschein-uebersetzung', 'Führerschein übersetzen: alles Wichtige')]],
+        [{ href: '/de/ratgeber/fuehrerschein-umschreiben/', label: 'Ausländischen Führerschein umschreiben' }, D('fuehrerschein-uebersetzung', 'Führerschein übersetzen lassen – bundesweit')]],
       ['Deutschen Führerschein für das Ausland übersetzen', 'Ziehen Sie aus München ins Ausland oder brauchen Sie den deutschen Führerschein für einen längeren Aufenthalt, übersetzen wir ihn ebenfalls beglaubigt – zum Beispiel ins Englische, Arabische oder Türkische.'],
       translationPriceSection('München'),
       digitalSection(DIGITAL_TRANSLATION),

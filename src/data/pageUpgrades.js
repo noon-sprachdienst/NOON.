@@ -380,14 +380,14 @@ const SPECIALIST = {
   '/de/fachuebersetzungen': {
     updated: UPDATED,
     description: 'Fachübersetzung durch Fachübersetzer: Recht, Medizin, Wirtschaft, Technik, IT und mehr – ab 0,12 € pro Wort, Festpreis vorab, auf Wunsch beglaubigt.',
-    intro: 'Verträge, Arztberichte, Bilanzen, Bedienungsanleitungen oder Software: Fachtexte brauchen Übersetzer, die das Fachgebiet kennen. Wir übersetzen Fachtexte in allen Sprachen – ab 0,12 Euro pro Wort, mit Festpreis vorab und auf Wunsch als beglaubigte Übersetzung.',
+    intro: 'Professionelle Fachübersetzung für Verträge, Arztberichte, Bilanzen, Bedienungsanleitungen oder Software: Fachtexte brauchen Übersetzer, die das Fachgebiet kennen. Wir übersetzen Fachtexte in allen Sprachen – ab 0,12 Euro pro Wort, mit Festpreis vorab und auf Wunsch als beglaubigte Übersetzung.',
     highlights: ['Fachübersetzer je Fachgebiet', 'Ab 0,12 € pro Wort', 'Auf Wunsch beglaubigt'],
     sections: [
       ['Unsere Fachgebiete', '• Recht: Verträge, Urteile, Vollmachten und Satzungen\n• Medizin und Dentalmedizin: Arztberichte, Befunde und Approbationsunterlagen\n• Wirtschaft und Finanzen: Jahresabschlüsse, Geschäftsberichte und Handelsregisterauszüge\n• Ingenieurwesen: technische Dokumentation, Datenblätter und Anleitungen\n• Pharmazeutik: Beipackzettel, Studienunterlagen und Zulassungsdokumente\n• IT und Software: Benutzeroberflächen, Handbücher und Webseiten\n• Chemie und Biowissenschaften: Sicherheitsdatenblätter und Laborberichte\n• Literatur: Bücher, Sachtexte und kreative Texte',
         [
-          { href: '/de/fachuebersetzungen/recht/', label: 'Recht' },
+          { href: '/de/fachuebersetzungen/recht/', label: 'Juristische Fachübersetzung' },
           { href: '/de/fachuebersetzungen/medizinische-dentalmedizin/', label: 'Medizin und Dental' },
-          { href: '/de/fachuebersetzungen/wirtschaft-finanzen/', label: 'Wirtschaft und Finanzen' },
+          { href: '/de/fachuebersetzungen/wirtschaft-finanzen/', label: 'Übersetzungen Wirtschaft und Finanzen' },
           { href: '/de/fachuebersetzungen/ingenieurwesen/', label: 'Ingenieurwesen' },
           { href: '/de/fachuebersetzungen/pharmazeutik/', label: 'Pharmazeutik' },
           { href: '/de/fachuebersetzungen/it-software/', label: 'IT und Software' },
@@ -397,7 +397,7 @@ const SPECIALIST = {
       ['Was ist eine Fachübersetzung?', 'Eine Fachübersetzung überträgt einen Text aus einem bestimmten Fachgebiet – mit der richtigen Terminologie, im passenden Stil und vollständig. Anders als bei allgemeinen Texten kommt es darauf an, dass Fachbegriffe exakt und im ganzen Dokument einheitlich übersetzt werden. Deshalb übersetzen bei uns Übersetzer mit Erfahrung im jeweiligen Fachgebiet.'],
       ['Fachübersetzung oder beglaubigte Übersetzung?', 'Eine Fachübersetzung ist für die fachliche Nutzung gedacht – etwa im Unternehmen, in der Kanzlei oder in der Klinik. Verlangt eine Behörde, ein Gericht oder eine Anerkennungsstelle eine amtliche Übersetzung, fertigen unsere ermächtigten Übersetzer sie zusätzlich als beglaubigte Übersetzung an.', [CERTIFIED_LINK]],
       ['So läuft es ab', '1. Unterlagen senden – per E-Mail, WhatsApp oder Webformular, gern als Word- oder PDF-Datei.\n2. Festpreis und Lieferzeit erhalten – kostenlos und unverbindlich.\n3. Übersetzung erhalten – im Format Ihrer Vorlage, auf Wunsch beglaubigt.'],
-      ['Qualität und Vertraulichkeit', 'Je nach Auftrag arbeiten wir mit Terminologieprüfung und Vier-Augen-Prinzip. Unsere Übersetzungsprozesse orientieren sich am Standard ISO 17100; wir arbeiten mit CAT-Tools wie SDL Trados und memoQ sowie mit kundenspezifischen Terminologiedatenbanken. Ihre Unterlagen behandeln wir vertraulich und verwenden sie ausschließlich für Ihren Auftrag.'],
+      ['Professionelle Fachübersetzung: Qualität und Vertraulichkeit', 'Je nach Auftrag arbeiten wir mit Terminologieprüfung und Vier-Augen-Prinzip. Unsere Übersetzungsprozesse orientieren sich am Standard ISO 17100; wir arbeiten mit CAT-Tools wie SDL Trados und memoQ sowie mit kundenspezifischen Terminologiedatenbanken. Ihre Unterlagen behandeln wir vertraulich und verwenden sie ausschließlich für Ihren Auftrag.'],
       ['Preise', SPECIALIST_PRICE, [{ href: '/preise/', label: 'Preise ansehen' }]],
       ['Sprachen', LANGUAGES_TEXT, LANGUAGE_LINKS],
       ['Für Unternehmen in ganz Deutschland', 'Wir übersetzen für Unternehmen, Kanzleien, Kliniken und Behörden deutschlandweit – mit Büros in Osnabrück, Stuttgart, Berlin, Bielefeld, Mainz und Kiel.', OFFICE_LINKS],
@@ -877,6 +877,9 @@ export const NEW_PAGES_DE = [
 
 // Pages whose content changed recently: used for <lastmod> in the sitemap.
 export const CONTENT_UPDATED = {
+  '/de/fuehrerschein-uebersetzung': '2026-12-14',
+  '/de/fachuebersetzungen': '2026-12-14',
+  '/de/standorte/berlin/ukrainisch': '2026-12-14',
   '/de/standorte/berlin': '2026-12-12',
   '/de/ratgeber/was-ist-eine-beglaubigte-uebersetzung': '2026-12-12',
   '/de/sprachen/arabisch': '2026-12-12',

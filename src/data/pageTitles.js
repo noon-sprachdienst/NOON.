@@ -24,7 +24,7 @@ const DE_TITLES = {
   '/de/fachuebersetzungen/it-software': 'IT- und Softwareübersetzung',
   '/de/fachuebersetzungen/chemie-biowissenschaften': 'Fachübersetzung Chemie und Biowissenschaften',
   '/preise': 'Preise für beglaubigte Übersetzungen und Dolmetscher',
-  '/de/fuehrerschein-uebersetzung': 'Führerschein übersetzen lassen – beglaubigt',
+  '/de/fuehrerschein-uebersetzung': 'Führerschein übersetzen lassen – beglaubigt ab 39 €',
   '/de/heiratsurkunde-uebersetzung': 'Heiratsurkunde übersetzen lassen – beglaubigt',
   '/de/geburtsurkunde-uebersetzung': 'Geburtsurkunde übersetzen lassen – beglaubigt',
   '/de/zeugnis-uebersetzung': 'Zeugnis übersetzen lassen – beglaubigt',

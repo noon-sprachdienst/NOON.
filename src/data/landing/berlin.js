@@ -19,7 +19,7 @@ export const BERLIN_LINKS = [
   L('arabisch', 'Arabisch Übersetzer Berlin'),
   L('tuerkisch', 'Türkisch Übersetzer Berlin'),
   L('russisch', 'Russisch Übersetzer Berlin'),
-  L('ukrainisch', 'Ukrainisch Übersetzer Berlin'),
+  L('ukrainisch', 'Ukrainisch Übersetzung Berlin'),
   L('italienisch', 'Italienisch Dolmetscher Berlin'),
 ];
 const LANG_PAGES = BERLIN_LINKS.slice(7);
@@ -282,19 +282,22 @@ export const BERLIN_PAGES = [
   },
   {
     slug: 'ukrainisch',
-    eyebrow: 'Ukrainisch Übersetzer Berlin',
-    title: 'Ukrainisch-Deutsch: Übersetzer und Dolmetscher in Berlin.',
-    metaTitle: 'Ukrainisch Übersetzer Berlin – beglaubigt | Noon',
-    description: 'Ukrainisch Übersetzer in Berlin: beglaubigte Übersetzungen Ukrainisch–Deutsch für Aufenthalt, Jobcenter, Anerkennung und Standesamt sowie Dolmetscher.',
+    eyebrow: 'Ukrainisch Übersetzung Berlin',
+    title: 'Ukrainisch-Deutsch Übersetzung in Berlin: beglaubigte Übersetzer und Dolmetscher.',
+    metaTitle: 'Ukrainisch Übersetzung Berlin – beglaubigt ab 39 € | Noon',
+    description: 'Ukrainisch Übersetzung in Berlin: beglaubigt ab 39 € für LEA, Jobcenter, Standesamt und Anerkennung – dazu Dolmetscher Ukrainisch–Deutsch.',
     intro: 'Seit 2022 sind viele Menschen aus der Ukraine nach Berlin gekommen. Für Aufenthaltstitel, Jobcenter, Anerkennung des Berufsabschlusses, Kita, Schule und Standesamt brauchen sie ihre Dokumente auf Deutsch. Wir übersetzen ukrainische Urkunden und Zeugnisse beglaubigt – auch Dokumente, die auf Russisch ausgestellt wurden – und stellen Ukrainisch-Dolmetscher.',
     highlights: ['Ukrainisch und Russisch', 'Für LEA, Jobcenter, Anerkennung', 'Express am selben Tag'],
     sections: [
       ['Ukrainische Dokumente, die wir oft übersetzen', '• Geburts- und Heiratsurkunden, Auszüge aus dem Personenstandsregister\n• Diplome mit Anlage, Schulzeugnisse und Berufsabschlüsse für die Anerkennung\n• Arbeitsbücher und Arbeitsbescheinigungen\n• Führerscheine\n• Medizinische Unterlagen, z. B. Impfnachweise und Arztbriefe\n\nWir übertragen Namen nach der Schreibweise im Reisepass, damit alle Unterlagen zusammenpassen.',
         [{ href: '/de/zeugnis-uebersetzung/', label: 'Zeugnis übersetzen' }, { href: '/de/fuehrerschein-uebersetzung/', label: 'Führerschein übersetzen' }, L('russisch', 'Russisch Übersetzer Berlin')]],
+      ['Beglaubigte Übersetzung Ukrainisch–Deutsch für Berliner Stellen', '• Landesamt für Einwanderung (LEA): Aufenthaltstitel, Familiennachzug und Einbürgerung\n• Standesämter der Berliner Bezirke: Eheschließung und Geburtsbeurkundung\n• Jobcenter und Familienkasse: Nachweise zu Familie, Einkommen und Ausbildung\n• Fahrerlaubnisbehörde beim LABO: Umschreibung des ukrainischen Führerscheins\n• Anerkennungsstellen, Hochschulen und Arbeitgeber: Diplome, Zeugnisse und Arbeitsbücher\n\nWelche Dokumente übersetzt werden müssen, legt die jeweilige Stelle fest – senden Sie uns gern deren Liste mit.',
+        [{ href: '/de/ratgeber/einbuergerung-dokumente/', label: 'Einbürgerung: welche Dokumente?' }, { href: '/de/ratgeber/fuehrerschein-umschreiben/', label: 'Führerschein umschreiben' }, CERTIFIED_LINK]],
       ['Ukrainisch-Dolmetscher in Berlin', 'Für Termine beim Landesamt für Einwanderung, im Jobcenter, beim Arzt, in Schule und Kita sowie bei Notar und Standesamt stellen wir Dolmetscher für Ukrainisch – vor Ort, per Video oder Telefon.',
         [L('dolmetscher', 'Dolmetscher Berlin'), { href: '/de/sprachen/ukrainisch/', label: 'Ukrainisch bundesweit' }]],
       ['Присяжний перекладач у Берліні', 'Потрібен присяжний перекладач у Берліні? Ми робимо завірені переклади з української та російської мови на німецьку для відомств, Jobcenter, визнання дипломів і РАЦСу. Надішліть фото документа через WhatsApp або електронною поштою – ви безкоштовно отримаєте фіксовану ціну.', [{ href: '/uk/filiji/berlin/', label: 'Присяжний перекладач у Берліні (UK)' }]],
       translationPriceSection('Berlin'),
+      interpretingPriceSection('Berlin'),
       officeSection(C),
     ],
     faqs: [
@@ -302,6 +305,7 @@ export const BERLIN_PAGES = [
       ['Was kostet eine Übersetzung Ukrainisch–Deutsch?', 'Standarddokumente beginnen ab 39 € pro Dokument. Den Festpreis nennen wir vorab.'],
       ['Reicht ein Foto meines Dokuments?', 'Für Angebot und Übersetzung reicht meist ein gut lesbares Foto. Ob die Stelle das Original sehen möchte, erfahren Sie dort.'],
       ['Übersetzen Sie Diplome für die Anerkennung?', 'Ja, Diplome mit allen Anlagen und Notenübersichten – so, wie Anerkennungsstellen sie verlangen.'],
+      ['Verlangt das LEA eine beglaubigte Übersetzung?', 'Für ukrainische Urkunden in der Regel ja. Unsere Übersetzungen fertigen in Deutschland ermächtigte Übersetzer an. Welche Unterlagen das LEA in Ihrem Fall braucht, entscheidet das LEA.'],
     ],
     serviceType: 'Ukrainisch Übersetzung',
   },
