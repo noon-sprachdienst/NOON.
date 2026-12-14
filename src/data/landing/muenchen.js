@@ -243,7 +243,7 @@ const BASE_PAGES = [
     sections: [
       ['Wofür Sie die Übersetzung in München brauchen', '• Anmeldung der Eheschließung beim Standesamt München\n• Geburtsbeurkundung Ihres Kindes\n• Aufenthaltstitel, Familiennachzug und Einbürgerung beim KVR\n• Kindergeld, Elterngeld und Rentenversicherung'],
       ['Geburtsurkunden aus aller Welt', 'Geburtsurkunden sehen je nach Land sehr unterschiedlich aus – als Urkunde, Registerauszug, mehrsprachiges Formular oder Online-Auszug. Wir übersetzen alle Formen vollständig. Besonders oft erreichen uns aus München Urkunden aus der Türkei, Syrien, dem Irak, der Ukraine, Rumänien, Kroatien, dem Kosovo und Afghanistan.',
-        [D('geburtsurkunde-uebersetzung', 'Geburtsurkunde übersetzen: alles Wichtige'), APOSTILLE_LINK]],
+        [D('geburtsurkunde-uebersetzung', 'Geburtsurkunde übersetzen lassen – bundesweit'), APOSTILLE_LINK]],
       ['Oft zusammen gebraucht', 'Für die Eheschließung verlangt das Standesamt meist auch Ledigkeitsbescheinigung oder Ehefähigkeitszeugnis, für die Einbürgerung oft die Heiratsurkunde. Gemeinsam angefragt ist das in der Regel günstiger.',
         [L('heiratsurkunde', 'Heiratsurkunde übersetzen München'), L('dolmetscher-standesamt', 'Dolmetscher Standesamt München')]],
       translationPriceSection('München'),
@@ -267,7 +267,7 @@ const BASE_PAGES = [
     sections: [
       ['Wofür Sie die Übersetzung in München brauchen', '• Familiennachzug und Aufenthaltstitel beim KVR\n• Nachbeurkundung einer Auslandsehe beim Standesamt München\n• Namensänderung nach der Heirat\n• Einbürgerung, Elterngeld, Kindergeld und Steuerklasse\n• Scheidungsverfahren am Amtsgericht München'],
       ['Heiratsurkunden, Familienbücher und religiöse Eheverträge', 'Wir übersetzen staatliche Heiratsurkunden, Heiratsregisterauszüge, Familienbücher und religiöse Eheverträge. Ob eine religiöse Eheschließung in Deutschland anerkannt wird, entscheidet die Behörde; die Übersetzung fertigen wir vollständig und beglaubigt an.',
-        [D('heiratsurkunde-uebersetzung', 'Heiratsurkunde übersetzen: alles Wichtige'), { href: '/de/ratgeber/familiennachzug-dokumente/', label: 'Familiennachzug: Dokumente' }]],
+        [D('heiratsurkunde-uebersetzung', 'Heiratsurkunde übersetzen lassen – bundesweit'), { href: '/de/ratgeber/familiennachzug-dokumente/', label: 'Familiennachzug: Dokumente' }]],
       translationPriceSection('München'),
       digitalSection(DIGITAL_TRANSLATION),
     ],

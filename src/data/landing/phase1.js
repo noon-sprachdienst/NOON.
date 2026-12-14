@@ -164,6 +164,8 @@ export const PHASE1 = {
     sections: [
       ['Geburtsurkunde übersetzen lassen – in Ihrer Nähe oder online', 'Sie müssen für die Übersetzung nirgendwo hinfahren: Senden Sie ein Foto oder einen Scan der Geburtsurkunde, und Sie erhalten die beglaubigte Übersetzung als PDF per E-Mail und das gestempelte Original per Post – egal, wo Sie in Deutschland wohnen. Persönlich sind wir nach Terminvereinbarung in Osnabrück, Stuttgart, Berlin, Bielefeld, Mainz und Kiel für Sie da.\n\nKosten: Die beglaubigte Übersetzung einer Geburtsurkunde kostet bei uns ab 39 €. Den Festpreis für Ihre Urkunde und Sprache nennen wir vorab und kostenlos – im Express ist sie am selben Tag fertig.',
         [city('berlin', 'Berlin'), city('stuttgart', 'Stuttgart'), city('osnabrueck', 'Osnabrück'), link('/de/express-uebersetzung/', 'Express am selben Tag')]],
+      ['Was kostet es, eine Geburtsurkunde übersetzen zu lassen?', 'Die beglaubigte Übersetzung einer Geburtsurkunde kostet bei uns ab 39 €. Werden für Heirat oder Familiennachzug mehrere Urkunden gebraucht, fragen Sie sie am besten zusammen an – den Festpreis für alle Dokumente nennen wir vorab. Fertig ist die Übersetzung in der Regel in 2–3 Werktagen, im Express am selben Tag.',
+        [PRICE_LINK, doc('beglaubigte-uebersetzung-dauer', 'Wie lange dauert eine beglaubigte Übersetzung?')]],
       ['Checkliste: Das brauchen wir von Ihnen', CHECKLIST_TEXT('der Geburtsurkunde oder des Registerauszugs'), [PRICE_LINK, QUOTE_LINK]],
       ['Geburtsurkunden aus vielen Ländern', 'Geburtsurkunden sehen je nach Land sehr unterschiedlich aus: als Urkunde, als Auszug aus dem Personen- oder Familienregister, als Formular in mehreren Sprachen oder als ausgedruckter Online-Auszug. Wir übersetzen alle Formen vollständig – mit Stempeln, Vermerken und gegebenenfalls der Apostille. Besonders häufig kommen bei uns Urkunden aus Syrien, dem Irak, Afghanistan, der Türkei, der Ukraine, dem Iran, Rumänien und Polen an.',
         [link('/de/ratgeber/arabische-geburtsurkunde-uebersetzen/', 'Arabische Geburtsurkunde übersetzen'), lang('tuerkisch', 'Türkisch'), lang('ukrainisch', 'Ukrainisch'), lang('persisch', 'Persisch und Dari')]],
@@ -177,6 +179,10 @@ export const PHASE1 = {
 
   '/de/heiratsurkunde-uebersetzung': {
     sections: [
+      ['Heiratsurkunde übersetzen lassen – in Ihrer Nähe oder online', 'Ob die Ehe in Syrien, der Türkei, der Ukraine oder in Deutschland geschlossen wurde: Senden Sie uns ein Foto oder einen Scan der Heiratsurkunde, und Sie erhalten die beglaubigte Übersetzung als PDF per E-Mail und auf Wunsch zusätzlich per Post. Persönliche Termine bieten wir nach Vereinbarung in unseren Büros in Osnabrück, Stuttgart, Berlin, Bielefeld, Mainz und Kiel an.',
+        [link('/de/standorte/muenchen/heiratsurkunde/', 'Heiratsurkunde übersetzen München'), city('berlin', 'Berlin'), city('stuttgart', 'Stuttgart'), city('osnabrueck', 'Osnabrück')]],
+      ['Was kostet die Übersetzung einer Heiratsurkunde?', 'Eine Heiratsurkunde gilt bei uns als Standarddokument: Die beglaubigte Übersetzung kostet ab 39 €. Für ein Familienbuch oder einen mehrseitigen Registerauszug berechnen wir den Festpreis nach Umfang und nennen ihn vorab und kostenlos. Lieferung in der Regel in 2–3 Werktagen, im Express am selben Tag.',
+        [PRICE_LINK, link('/de/express-uebersetzung/', 'Express am selben Tag')]],
       ['Checkliste: Das brauchen wir von Ihnen', CHECKLIST_TEXT('der Heiratsurkunde oder des Heiratsregisterauszugs'), [PRICE_LINK, QUOTE_LINK]],
       ['Wofür die Heiratsurkunde übersetzt wird', '• Familiennachzug und Aufenthaltstitel bei der Ausländerbehörde\n• Nachbeurkundung einer im Ausland geschlossenen Ehe beim Standesamt\n• Namensänderung nach der Heirat\n• Einbürgerung, Elterngeld, Kindergeld und Steuerklasse\n• Scheidungsverfahren vor einem deutschen Gericht',
         [...PURPOSES.slice(0, 4), doc('scheidungsurteil-uebersetzung', 'Scheidungsurteil')]],

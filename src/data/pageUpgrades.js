@@ -877,6 +877,10 @@ export const NEW_PAGES_DE = [
 
 // Pages whose content changed recently: used for <lastmod> in the sitemap.
 export const CONTENT_UPDATED = {
+  '/de/heiratsurkunde-uebersetzung': '2026-12-14',
+  '/de/geburtsurkunde-uebersetzung': '2026-12-14',
+  '/de/standorte/berlin/tuerkisch': '2026-12-14',
+  '/de/standorte/berlin/gerichtsdolmetscher': '2026-12-14',
   '/de/fuehrerschein-uebersetzung': '2026-12-14',
   '/de/fachuebersetzungen': '2026-12-14',
   '/de/standorte/berlin/ukrainisch': '2026-12-14',
