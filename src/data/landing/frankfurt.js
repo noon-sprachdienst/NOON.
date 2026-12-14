@@ -215,9 +215,9 @@ const BASE_PAGES = [
   },
   {
     slug: 'arabisch',
-    eyebrow: 'Arabisch Übersetzer Frankfurt',
-    title: 'Arabisch-Deutsch in Frankfurt: Übersetzer für Marokko, Syrien und mehr.',
-    metaTitle: 'Arabisch Übersetzer Frankfurt – beglaubigt | Noon',
+    eyebrow: 'Arabisch Übersetzer & Dolmetscher Frankfurt',
+    title: 'Arabisch Übersetzer und Dolmetscher in Frankfurt – auch für Darija.',
+    metaTitle: 'Arabisch Übersetzer & Dolmetscher Frankfurt – beglaubigt | Noon',
     description: 'Arabisch Übersetzer in Frankfurt: beglaubigte Übersetzungen aus Marokko, Syrien, Irak und Ägypten für Standesamt und Ausländerbehörde, Dolmetscher mit Dialekt.',
     intro: 'Frankfurt hat eine große marokkanische Gemeinschaft, dazu viele Familien aus Syrien, dem Irak, Ägypten, Tunesien und Algerien. Wir übersetzen arabische und arabisch-französische Urkunden beglaubigt ins Deutsche und stellen Dolmetscher, die neben Hocharabisch auch Ihren Dialekt sprechen – vom marokkanischen Darija bis zum irakischen Arabisch.',
     highlights: ['Auch Darija', 'Arabisch-französische Urkunden', 'Namen wie im Pass'],
@@ -234,6 +234,7 @@ const BASE_PAGES = [
     faqs: [
       ['Übersetzen Sie marokkanische Urkunden auf Arabisch und Französisch?', 'Ja, zweisprachige Urkunden übersetzen wir vollständig in einem Dokument.'],
       ['Haben Sie Dolmetscher für Darija?', 'Ja, für marokkanisches Arabisch ebenso wie für andere Dialekte.'],
+      ['Was kostet ein Arabisch-Dolmetscher in Frankfurt?', 'Dolmetscheinsätze beginnen ab 85 € pro Stunde. Den Festpreis nennen wir vorab, sobald wir Ort, Dauer, Dialekt und Anlass kennen.'],
       ['Wie werden arabische Namen geschrieben?', 'Wie im Reisepass. Fehlt ein Pass, verwenden wir für alle Dokumente dieselbe Umschrift.'],
       ['Was kostet eine Arabisch-Übersetzung in Frankfurt?', 'Standarddokumente beginnen ab 39 €. Den Festpreis nennen wir vorab.'],
     ],
