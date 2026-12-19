@@ -877,6 +877,17 @@ export const NEW_PAGES_DE = [
 
 // Pages whose content changed recently: used for <lastmod> in the sitemap.
 export const CONTENT_UPDATED = {
+  '/de/standorte/kiel': '2026-12-19',
+  '/de/standorte/kiel/ermaechtigter-uebersetzer': '2026-12-19',
+  '/de/standorte/kiel/polnisch': '2026-12-19',
+  '/de/standorte/kiel/persisch': '2026-12-19',
+  '/de/standorte/kiel/medizinischer-dolmetscher': '2026-12-19',
+  '/en/locations/kiel': '2026-12-19',
+  '/ar/locations/kiel': '2026-12-19',
+  '/fr/agences/kiel': '2026-12-19',
+  '/tr/subeler/kiel': '2026-12-19',
+  '/ru/filialy/kiel': '2026-12-19',
+  '/uk/filiji/kiel': '2026-12-19',
   '/de/standorte/stuttgart/dolmetscher': '2026-12-14',
   '/de/standorte/berlin/dolmetscher': '2026-12-14',
   '/de/standorte/frankfurt-am-main/arabisch': '2026-12-14',
@@ -891,7 +902,6 @@ export const CONTENT_UPDATED = {
   '/de/standorte/berlin': '2026-12-12',
   '/de/ratgeber/was-ist-eine-beglaubigte-uebersetzung': '2026-12-12',
   '/de/sprachen/arabisch': '2026-12-12',
-  '/de/standorte/kiel/polnisch': '2026-12-12',
   '/de/sprachen/polnisch': '2026-12-12',
   '/de/standorte/stuttgart/franzoesisch': '2026-12-12',
   '/de/sprachen/ukrainisch': '2026-12-12',
@@ -899,7 +909,6 @@ export const CONTENT_UPDATED = {
   '/de/standorte/stuttgart': '2026-12-05',
   '/de/gerichtsdolmetscher': '2026-10-15',
   '/de/standorte/osnabrueck': UPDATED,
-  '/de/standorte/kiel': UPDATED,
   '/de/standorte/bielefeld': UPDATED,
   '/de/standorte/mainz': UPDATED,
   '/de/sprachen': UPDATED,

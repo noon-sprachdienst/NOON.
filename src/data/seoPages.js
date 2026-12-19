@@ -119,8 +119,8 @@ export const LOCATIONS = [
   { slug: 'berlin', city: 'Berlin', street: 'Potsdamer Str. 63', postalCode: '10785', image: 'berlin.jpg' },
   { slug: 'bielefeld', city: 'Bielefeld', street: 'Teichstraße 24', postalCode: '33615', image: 'bielefeld.jpg' },
   { slug: 'mainz', city: 'Mainz', street: 'Richard-Wagner-Straße 13', postalCode: '55118', image: 'mainz.jpg' },
-  { slug: 'kiel', city: 'Kiel', street: 'Bothwellstraße 25', postalCode: '24143', image: 'kiel.jpg', phone: { href: 'tel:+4915567478943', label: '+49 15567 478943', e164: '+4915567478943' }, whatsappUrl: 'https://wa.me/4915567478943' },
-  // Optional per branch: `whatsappUrl` sends WhatsApp buttons on that office page to the branch number.
+  { slug: 'kiel', city: 'Kiel', street: 'Bothwellstraße 25', postalCode: '24143', image: 'kiel.jpg' },
+  // Optional per branch: `phone` ({ href, label, e164 }) and `whatsappUrl` replace the main number on that office page.
 ];
 
 const deFaqs = {
@@ -676,10 +676,10 @@ const locationDetails = {
   },
   kiel: {
     description: 'Übersetzungsbüro Kiel, Bothwellstraße 25: beglaubigte Übersetzungen ab 39 € für Ausländerbehörde und Standesamt, 24/7 online anfragen – plus Dolmetscher.',
-    intro: 'Noon Dolmetscher & Übersetzungsbüro in Kiel: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine bei Ausländerbehörde, Standesamt, Gericht und Notar – in der Bothwellstraße 25 in Kiel-Gaarden, mit eigener Kieler Telefon- und WhatsApp-Nummer.',
-    highlights: ['Eigene Kieler Nummer', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
+    intro: 'Noon Dolmetscher & Übersetzungsbüro in Kiel: beglaubigte Übersetzungen durch ermächtigte Übersetzer und Dolmetscher für Termine bei Ausländerbehörde, Standesamt, Gericht und Notar – in der Bothwellstraße 25 in Kiel-Gaarden.',
+    highlights: ['Büro in Kiel-Gaarden', 'Ermächtigte Übersetzer', 'Express am selben Tag'],
     sections: [
-      ['Unser Büro in Kiel-Gaarden', 'Sie finden uns in der Bothwellstraße 25, 24143 Kiel. Damit Ihre Unterlagen und Ihre Sprachkombination vorbereitet sind, vereinbaren Sie bitte vorab einen Termin – am schnellsten über unsere Kieler Nummer +49 15567 478943, telefonisch oder per WhatsApp. Ihre Dokumente können Sie auch digital per WhatsApp, E-Mail oder Webformular senden.'],
+      ['Unser Büro in Kiel-Gaarden', 'Sie finden uns in der Bothwellstraße 25, 24143 Kiel. Damit Ihre Unterlagen und Ihre Sprachkombination vorbereitet sind, vereinbaren Sie bitte vorab einen Termin – am schnellsten telefonisch oder per WhatsApp unter +49 160 956 27 666. Ihre Dokumente können Sie auch digital per WhatsApp, E-Mail oder Webformular senden.'],
       ['Beglaubigte Übersetzungen für Kieler Behörden', 'Wir übersetzen Ihre Unterlagen so, wie Kieler Stellen sie üblicherweise verlangen:\n• Ausländerbehörde der Landeshauptstadt Kiel: Urkunden und Nachweise für Aufenthaltstitel, Familiennachzug und Einbürgerung\n• Standesamt Kiel: Geburts- und Heiratsurkunden, Ledigkeitsbescheinigungen und Scheidungsurteile für die Anmeldung der Eheschließung oder die Geburtsbeurkundung\n• Führerscheinstelle: Übersetzung ausländischer Führerscheine für die Umschreibung\n• Christian-Albrechts-Universität, Fachhochschule Kiel und Anerkennungsstellen: Schulzeugnisse, Diplome und Fächer- und Notenübersichten\n• Amtsgericht und Landgericht Kiel sowie Notare: Urteile, Beschlüsse, Verträge und Vollmachten\n\nWelche Dokumente im Einzelfall nötig sind, legt die jeweilige Behörde fest. Senden Sie uns gern deren Liste – wir nennen Ihnen vorab einen Festpreis.',
         [...DOCUMENT_LINKS, { href: '/de/beglaubigte-uebersetzungen/', label: 'Beglaubigte Übersetzungen im Überblick' }]],
       ['Dolmetscher in Kiel und Schleswig-Holstein', 'Wir organisieren Dolmetscher für Ihren Termin in Kiel und Umgebung:\n• Vorsprache bei der Ausländerbehörde oder beim Jobcenter\n• Anmeldung der Eheschließung und Trauung im Standesamt\n• Verhandlungen am Amts- oder Landgericht – auf Wunsch mit beeidigten Dolmetschern\n• Beurkundungen beim Notar, etwa Kaufverträge und Vollmachten\n• Arzt- und Kliniktermine sowie Geschäftsgespräche\n\nAuch für Neumünster, Rendsburg, Eckernförde und Plön sind wir da. Wenn ein Termin vor Ort nicht möglich ist, dolmetschen wir per Video oder Telefon.',
@@ -690,7 +690,7 @@ const locationDetails = {
     ],
     faqs: [
       ['Werden Ihre Übersetzungen von Kieler Behörden anerkannt?', 'Ja. Unsere beglaubigten Übersetzungen werden von in Deutschland ermächtigten Übersetzern angefertigt und sind für Ausländerbehörde, Standesamt, Gerichte und Hochschulen in Kiel und bundesweit geeignet.'],
-      ['Wie erreiche ich das Kieler Büro?', 'Über unsere Kieler Nummer +49 15567 478943 – telefonisch oder per WhatsApp. Für einen Besuch in der Bothwellstraße 25 vereinbaren Sie bitte vorab einen Termin.'],
+      ['Wie erreiche ich das Kieler Büro?', 'Telefonisch oder per WhatsApp unter +49 160 956 27 666. Für einen Besuch in der Bothwellstraße 25 vereinbaren Sie bitte vorab einen Termin.'],
       ['Wie schnell erhalte ich meine beglaubigte Übersetzung in Kiel?', 'In der Regel innerhalb von 2–3 Werktagen. Im Express-Service ist die Übersetzung am selben Tag fertig, meist innerhalb von 4–5 Stunden.'],
       ['Betreuen Sie auch Kunden außerhalb von Kiel?', 'Ja. Kundinnen und Kunden aus ganz Schleswig-Holstein, etwa aus Neumünster, Rendsburg, Eckernförde und Plön, senden ihre Dokumente digital und erhalten die Übersetzung per E-Mail und auf Wunsch per Post.'],
       ['Kann ich Dokumente auch digital senden?', 'Ja. Ein gut lesbares Foto oder ein Scan per WhatsApp, E-Mail oder Formular reicht für das Angebot und meist auch für die Übersetzung.'],

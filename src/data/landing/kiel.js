@@ -16,7 +16,7 @@ export const KIEL_LINKS = [
   L('medizinischer-dolmetscher', 'Medizinischer Dolmetscher Kiel'),
 ];
 
-const KIEL_CONTACT = 'Über unsere Kieler Nummer +49 15567 478943 erreichen Sie uns telefonisch und per WhatsApp – rund um die Uhr.';
+const KIEL_CONTACT = 'Unter +49 160 956 27 666 erreichen Sie uns telefonisch und per WhatsApp – rund um die Uhr.';
 
 export const KIEL_PAGES = [
   {
@@ -26,7 +26,7 @@ export const KIEL_PAGES = [
     metaTitle: 'Ermächtigter Übersetzer Kiel – beglaubigt | Noon',
     description: 'Ermächtigter Übersetzer in Kiel: beglaubigte Übersetzungen für Ausländerbehörde, Standesamt, Gericht und Hochschule – staatlich anerkannt, ab 39 € pro Dokument.',
     intro: 'In Schleswig-Holstein dürfen nur gerichtlich ermächtigte Übersetzer beglaubigte Übersetzungen anfertigen – umgangssprachlich oft „staatlich anerkannte Übersetzer“ genannt. Unsere ermächtigten Übersetzer übersetzen Ihre Urkunden für Kieler Behörden, Gerichte und die Universität vollständig und bestätigen die Richtigkeit mit Unterschrift und Stempel.',
-    highlights: ['Gerichtlich ermächtigt', 'Ab 39 € pro Dokument', 'Kieler Nummer & WhatsApp'],
+    highlights: ['Gerichtlich ermächtigt', 'Ab 39 € pro Dokument', 'Telefon & WhatsApp'],
     sections: [
       ['Was „ermächtigt“ bedeutet', 'Ein ermächtigter Übersetzer ist von der Justiz für seine Sprache zugelassen. Er bestätigt auf der Übersetzung, dass sie vollständig und richtig ist. In anderen Bundesländern heißen solche Übersetzer vereidigt, beeidigt oder öffentlich bestellt – gemeint ist dieselbe Qualifikation, und die Übersetzung wird bundesweit anerkannt. Einen Notar brauchen Sie für Kieler Behörden in der Regel nicht.',
         [NOTARY_GUIDE_LINK]],
@@ -57,7 +57,7 @@ export const KIEL_PAGES = [
     metaTitle: 'Polnisch Übersetzer Kiel – ermächtigt, beglaubigt ab 39 € | Noon',
     description: 'Übersetzungsbüro Polnisch in Kiel: ermächtigte Übersetzer für beglaubigte Übersetzungen Polnisch–Deutsch ab 39 € und Polnisch-Dolmetscher für Termine.',
     intro: 'Viele Polinnen und Polen leben und arbeiten in Kiel und Schleswig-Holstein – auf Werften, im Hafen, in Pflege und Handwerk. Wir übersetzen polnische Urkunden und Zeugnisse beglaubigt ins Deutsche, deutsche Dokumente ins Polnische und stellen Polnisch-Dolmetscher für Termine in Kiel.',
-    highlights: ['Ermächtigte Übersetzer', 'Beide Richtungen', 'Kieler Nummer & WhatsApp'],
+    highlights: ['Ermächtigte Übersetzer', 'Beide Richtungen', 'Telefon & WhatsApp'],
     sections: [
       ['Polnische Dokumente, die wir oft übersetzen', '• Geburts- und Heiratsurkunden (akt urodzenia, akt małżeństwa)\n• Scheidungsurteile polnischer Gerichte\n• Zeugnisse, Diplome und Berufsabschlüsse, z. B. für Pflege und Handwerk\n• Arbeitsverträge, Arbeitsbescheinigungen und Unterlagen für Kindergeld\n• Führerscheine, Fahrzeugpapiere und Rentenbescheide (ZUS)\n\nFür viele Urkunden aus Polen gibt es mehrsprachige EU-Formulare – ob Ihre Stelle trotzdem eine Übersetzung verlangt, entscheidet sie selbst.',
         [{ href: '/de/geburtsurkunde-uebersetzung/', label: 'Geburtsurkunde übersetzen' }, { href: '/de/zeugnis-uebersetzung/', label: 'Zeugnis übersetzen' }]],
@@ -67,7 +67,7 @@ export const KIEL_PAGES = [
         [L('medizinischer-dolmetscher', 'Medizinischer Dolmetscher Kiel')]],
       ['Ermächtigter oder vereidigter Übersetzer für Polnisch?', 'Gesucht wird oft ein „vereidigter“ oder „beeidigter“ Übersetzer für Polnisch. Gemeint ist dasselbe: ein Übersetzer, den ein deutsches Gericht für Polnisch zugelassen hat. In Schleswig-Holstein heißt das „ermächtigt“. Nur ermächtigte Übersetzer dürfen mit Stempel und Bestätigungsvermerk bescheinigen, dass die Übersetzung vollständig und richtig ist – diese beglaubigte Übersetzung gilt in ganz Deutschland, nicht nur in Kiel.\n\nFür Polen gilt: Polnische Stellen verlangen oft einen tłumacz przysięgły, also einen in Polen vereidigten Übersetzer. Ob sie eine in Deutschland beglaubigte Übersetzung annehmen, entscheidet die jeweilige Stelle – fragen Sie dort vorher nach, wir sagen Ihnen dann, welcher Weg passt.',
         [L('ermaechtigter-uebersetzer', 'Ermächtigter Übersetzer Kiel')]],
-      ['Kiel und Umgebung: so läuft es ab', 'Die meisten Kundinnen und Kunden aus Kiel, Neumünster, Rendsburg, Eckernförde, Plön und Preetz bestellen digital: Foto oder Scan per WhatsApp an die Kieler Nummer schicken, Festpreis erhalten, beglaubigte Übersetzung als PDF per E-Mail und im Original per Post bekommen. Die Lieferung dauert in der Regel 2–3 Werktage, als Express meist am selben Tag in etwa 4–5 Stunden. Persönlich kommen Sie nach Terminvereinbarung in unser Büro in der Bothwellstraße 25 in Gaarden.',
+      ['Kiel und Umgebung: so läuft es ab', 'Die meisten Kundinnen und Kunden aus Kiel, Neumünster, Rendsburg, Eckernförde, Plön und Preetz bestellen digital: Foto oder Scan per WhatsApp schicken, Festpreis erhalten, beglaubigte Übersetzung als PDF per E-Mail und im Original per Post bekommen. Die Lieferung dauert in der Regel 2–3 Werktage, als Express meist am selben Tag in etwa 4–5 Stunden. Persönlich kommen Sie nach Terminvereinbarung in unser Büro in der Bothwellstraße 25 in Gaarden.',
         [{ href: '/de/sprachen/polnisch/', label: 'Polnisch Übersetzer bundesweit' }]],
       ['Biuro tłumaczeń w Kilonii', 'Szukają Państwo tłumacza przysięgłego w Kilonii? Tłumaczymy dokumenty z języka polskiego na niemiecki i z niemieckiego na polski – akty stanu cywilnego, świadectwa, dyplomy, umowy i wyroki – z uwierzytelnieniem uznawanym przez niemieckie urzędy. Organizujemy też tłumaczy ustnych do urzędu, lekarza, notariusza i sądu. Prosimy przesłać zdjęcie dokumentu przez WhatsApp lub e-mail – otrzymają Państwo bezpłatnie stałą cenę.'],
       translationPriceSection('Kiel'),
@@ -90,7 +90,7 @@ export const KIEL_PAGES = [
     metaTitle: 'Persisch Übersetzer Kiel – Farsi & Dari | Noon',
     description: 'Persisch Übersetzer in Kiel: beglaubigte Übersetzungen Farsi und Dari ins Deutsche und Dolmetscher Farsi/Dari für Behörde, Asylverfahren, Arzt und Familien.',
     intro: 'In Kiel und Umgebung leben viele Familien aus Afghanistan und dem Iran. Für Ausländerbehörde, Asylverfahren, Standesamt, Schule und Arzt brauchen sie Dokumente auf Deutsch und Dolmetscher, die ihre Sprache wirklich verstehen. Wir übersetzen iranisches Farsi und afghanisches Dari beglaubigt und stellen Dolmetscher für beide Varianten.',
-    highlights: ['Farsi und Dari', 'Asyl, Familie, Behörde', 'Kieler Nummer & WhatsApp'],
+    highlights: ['Farsi und Dari', 'Asyl, Familie, Behörde', 'Telefon & WhatsApp'],
     sections: [
       ['Dokumente aus dem Iran und Afghanistan', '• Iranische Geburtsurkunden (Shenasnameh) und Heiratsurkunden\n• Afghanische Tazkira und Heiratsurkunden\n• Scheidungsurkunden und Gerichtsentscheidungen\n• Schul- und Universitätszeugnisse für Anerkennung und Bewerbung\n• Führerscheine für die Umschreibung\n\nDatumsangaben nach dem persischen Sonnenkalender rechnen wir in den gregorianischen Kalender um und vermerken beides, damit Behörden die Daten eindeutig zuordnen können.',
         [{ href: '/de/geburtsurkunde-uebersetzung/', label: 'Geburtsurkunde übersetzen' }, { href: '/de/sprachen/persisch/', label: 'Persisch bundesweit' }]],

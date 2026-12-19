@@ -169,10 +169,10 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     faqs: [['هل تخدمون فيسبادن أيضاً؟', 'نعم، مكتبنا في ماينتس على الضفة الأخرى من الراين، ومعظم عملاء فيسبادن يطلبون عبر الإنترنت.'], ['هل تترجمون الشهادات الطبية للمعادلة؟', 'نعم، شهادات الطب والصيدلة وشهادات الامتياز بترجمة معتمدة.']],
   }),
   page('ar', 'kiel', 'كيل', {
-    intro: 'مكتب ترجمة عربي في كيل برقم خاص بالمكتب ‎+49 15567 478943 (هاتف وواتساب): ترجمة معتمدة من العربية إلى الألمانية لدائرة الأجانب ومكتب السجل المدني والمحاكم وجامعة كيل، ومترجمون فوريون للمواعيد الرسمية والطبية في كيل وشليسفيغ-هولشتاين.',
+    intro: 'مكتب ترجمة عربي في كيل – هاتف وواتساب ‎+49 160 956 27 666: ترجمة معتمدة من العربية إلى الألمانية لدائرة الأجانب ومكتب السجل المدني والمحاكم وجامعة كيل، ومترجمون فوريون للمواعيد الرسمية والطبية في كيل وشليسفيغ-هولشتاين.',
     local: ['طلبات شائعة في كيل', '• طلاب وباحثو جامعة كيل (CAU): الشهادات وكشوف العلامات\n• العاملون في أحواض بناء السفن والميناء واللوجستيات: المؤهلات ووثائق العمل\n• العائلات العربية: وثائق السجل المدني ولمّ الشمل والتجنّس\n• المرضى والعيادات مثل مستشفى UKSH: مترجم طبي\n• عملاء من نويمونستر ورندسبورغ وإكرنفورده وبلون – عبر الإنترنت', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['ترجمة فورية طبية ورسمية في كيل', 'في المستشفيات والعيادات يجب أن يفهم المريض التشخيص والعلاج بدقة. لذلك نوفّر مترجمين طبيين للعربية في كيل حضورياً أو عبر الفيديو. كما نرافقكم في مواعيد دائرة الأجانب ومكتب الشؤون الاجتماعية والمدرسة والمحكمة، مع مترجمين محلفين للمحكمة والكاتب العدل.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['كيف أتواصل مع مكتب كيل؟', 'اتصلوا أو راسلونا عبر واتساب على ‎+49 15567 478943 على مدار الساعة، والزيارة بموعد في بوثفيل شتراسه 25.'], ['هل يوجد مترجم عربي في المستشفى؟', 'نعم، حضورياً أو عبر الفيديو، حسب الموعد ونوع الحالة.']],
+    faqs: [['كيف أتواصل مع مكتب كيل؟', 'اتصلوا أو راسلونا عبر واتساب على ‎+49 160 956 27 666 على مدار الساعة، والزيارة بموعد في بوثفيل شتراسه 25.'], ['هل يوجد مترجم عربي في المستشفى؟', 'نعم، حضورياً أو عبر الفيديو، حسب الموعد ونوع الحالة.']],
   }),
 
   // ───────────── French ─────────────
@@ -207,10 +207,10 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     faqs: [['Desservez-vous aussi Wiesbaden ?', 'Oui, notre bureau de Mayence est juste de l’autre côté du Rhin ; la plupart des clients de Wiesbaden commandent en ligne.'], ['Traduisez-vous de l’allemand vers le français ?', 'Oui, par exemple des actes ou jugements allemands destinés à une administration française.']],
   }),
   page('fr', 'kiel', 'Kiel', {
-    intro: 'Traducteur assermenté à Kiel, avec un numéro propre au bureau +49 15567 478943 (téléphone et WhatsApp) : traductions certifiées du français vers l’allemand pour le service des étrangers, l’état civil, les tribunaux et l’université de Kiel, et interprètes pour vos rendez-vous au Schleswig-Holstein.',
+    intro: 'Traducteur assermenté à Kiel, joignable au +49 160 956 27 666 (téléphone et WhatsApp) : traductions certifiées du français vers l’allemand pour le service des étrangers, l’état civil, les tribunaux et l’université de Kiel, et interprètes pour vos rendez-vous au Schleswig-Holstein.',
     local: ['Demandes fréquentes à Kiel', '• Étudiants et chercheurs à l’université Christian-Albrecht (CAU), notamment en sciences marines\n• Marins, ingénieurs navals et logisticiens : brevets, qualifications et contrats\n• Familles d’Afrique francophone : actes d’état civil et regroupement familial\n• Patients et cliniques comme l’UKSH : interprètes médicaux\n• Clients de Neumünster, Rendsburg, Eckernförde et Plön – en ligne', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Interprétation médicale et administrative', 'À l’hôpital, le patient doit comprendre exactement le diagnostic et le traitement. Nous proposons à Kiel des interprètes médicaux français sur place ou par vidéo, et nous accompagnons aussi les rendez-vous au service des étrangers, à l’aide sociale, à l’école et au tribunal – avec des interprètes assermentés pour le tribunal et le notaire.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Comment joindre le bureau de Kiel ?', 'Par téléphone ou WhatsApp au +49 15567 478943, 24 h/24 ; visite sur rendez-vous, Bothwellstraße 25.'], ['Traduisez-vous des documents maritimes ?', 'Oui, brevets, certificats de qualification et contrats d’engagement.']],
+    faqs: [['Comment joindre le bureau de Kiel ?', 'Par téléphone ou WhatsApp au +49 160 956 27 666, 24 h/24 ; visite sur rendez-vous, Bothwellstraße 25.'], ['Traduisez-vous des documents maritimes ?', 'Oui, brevets, certificats de qualification et contrats d’engagement.']],
   }),
 
   // ───────────── Turkish ─────────────
@@ -233,10 +233,10 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     faqs: [['Wiesbaden’e de hizmet veriyor musunuz?', 'Evet, Mainz ofisimiz Ren’in hemen karşısında; Wiesbaden’deki müşterilerin çoğu online sipariş veriyor.'], ['Noterde tercüman sağlıyor musunuz?', 'Evet, yeminli tercüman yüz yüze gelir.']],
   }),
   page('tr', 'kiel', ['Kiel', 'Kiel’de'], {
-    intro: 'Kiel’de yeminli tercüman – ofise özel numara +49 15567 478943 (telefon ve WhatsApp): Türkçe belgelerinizi Ausländerbehörde, Standesamt, mahkemeler ve Kiel Üniversitesi için Almanca’ya onaylı olarak çeviriyoruz; Schleswig-Holstein genelinde sözlü tercüman sağlıyoruz.',
+    intro: 'Kiel’de yeminli tercüman – +49 160 956 27 666 (telefon ve WhatsApp): Türkçe belgelerinizi Ausländerbehörde, Standesamt, mahkemeler ve Kiel Üniversitesi için Almanca’ya onaylı olarak çeviriyoruz; Schleswig-Holstein genelinde sözlü tercüman sağlıyoruz.',
     local: ['Kiel’de sık gelen talepler', '• Tersane, liman ve lojistik çalışanları: ustalık ve iş belgeleri\n• Kiel Üniversitesi (CAU) öğrencileri: diploma ve transkript\n• Aileler: nikâh, doğum ve vatandaşlık için nüfus belgeleri\n• Hastalar ve UKSH gibi klinikler: tıbbi tercüman\n• Neumünster, Rendsburg, Eckernförde ve Plön’den müşteriler – online', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Hastanede ve resmî dairede tercüman', 'Hastanede teşhisi ve tedaviyi tam anlamak önemlidir; Kiel’de tıbbi tercümanlarımız yüz yüze veya görüntülü olarak yardımcı olur. Ausländerbehörde, sosyal daire, okul ve mahkeme randevularına da eşlik ediyoruz – mahkeme ve noter için yeminli tercümanlarla.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Kiel ofisine nasıl ulaşırım?', '+49 15567 478943 numarasını arayın veya WhatsApp’tan yazın – 7/24. Ziyaret randevu ile Bothwellstraße 25’te.'], ['Hastanede Türkçe tercüman var mı?', 'Evet, yüz yüze veya görüntülü olarak.']],
+    faqs: [['Kiel ofisine nasıl ulaşırım?', '+49 160 956 27 666 numarasını arayın veya WhatsApp’tan yazın – 7/24. Ziyaret randevu ile Bothwellstraße 25’te.'], ['Hastanede Türkçe tercüman var mı?', 'Evet, yüz yüze veya görüntülü olarak.']],
   }),
 
   // ───────────── Russian ─────────────
@@ -259,10 +259,10 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     faqs: [['Обслуживаете ли вы Висбаден?', 'Да, офис в Майнце на другом берегу Рейна; большинство клиентов из Висбадена заказывают онлайн.'], ['Нужен ли переводчик у нотариуса?', 'Если вы не владеете немецким достаточно хорошо – да, нотариус обычно требует присяжного переводчика.']],
   }),
   page('ru', 'kiel', ['Киль', 'Киле'], {
-    intro: 'Присяжный переводчик в Киле – с отдельным номером офиса +49 15567 478943 (телефон и WhatsApp): заверенные переводы с русского на немецкий для ведомства по делам иностранцев, ЗАГСа, судов и университета Киля, а также устные переводчики по всему Шлезвиг-Гольштейну.',
+    intro: 'Присяжный переводчик в Киле – +49 160 956 27 666 (телефон и WhatsApp): заверенные переводы с русского на немецкий для ведомства по делам иностранцев, ЗАГСа, судов и университета Киля, а также устные переводчики по всему Шлезвиг-Гольштейну.',
     local: ['Типичные ситуации в Киле', '• Моряки, судостроители и логисты: дипломы, сертификаты и трудовые договоры\n• Студенты и учёные университета Киля (CAU)\n• Семьи: свидетельства для ЗАГСа, воссоединения семьи и натурализации\n• Пациенты и клиники, например UKSH: медицинский переводчик\n• Клиенты из Ноймюнстера, Рендсбурга, Эккернфёрде и Плёна – онлайн', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Медицинский и официальный перевод', 'В больнице пациент должен точно понимать диагноз и лечение. Наши медицинские переводчики в Киле помогают лично или по видео. Мы также сопровождаем встречи в ведомстве по делам иностранцев, социальной службе, школе и суде – для суда и нотариуса с присяжными переводчиками.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Как связаться с офисом в Киле?', 'Звоните или пишите в WhatsApp: +49 15567 478943, круглосуточно. Визит по записи – Bothwellstraße 25.'], ['Переводите ли вы морские дипломы?', 'Да, дипломы, сертификаты квалификации и контракты.']],
+    faqs: [['Как связаться с офисом в Киле?', 'Звоните или пишите в WhatsApp: +49 160 956 27 666, круглосуточно. Визит по записи – Bothwellstraße 25.'], ['Переводите ли вы морские дипломы?', 'Да, дипломы, сертификаты квалификации и контракты.']],
   }),
 
   // ───────────── Ukrainian ─────────────
@@ -291,9 +291,9 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     faqs: [['Чи обслуговуєте ви Вісбаден?', 'Так, офіс у Майнці на іншому березі Рейну; більшість клієнтів із Вісбадена замовляють онлайн.'], ['Чи потрібен перекладач у нотаріуса?', 'Якщо ви недостатньо володієте німецькою – так, нотаріус зазвичай вимагає присяжного перекладача.']],
   }),
   page('uk', 'kiel', ['Кіль', 'Кілі'], {
-    intro: 'Присяжний перекладач у Кілі – з окремим номером офісу +49 15567 478943 (телефон і WhatsApp): завірені переклади з української на німецьку для відомства у справах іноземців, Jobcenter, РАЦСу, судів та університету Кіля, а також усні перекладачі по всьому Шлезвіг-Гольштейну.',
-    local: ['Типові ситуації в Кілі', '• Посвідка на проживання та Jobcenter: свідоцтва, дипломи, трудові книжки\n• Моряки, суднобудівники та логісти: дипломи й сертифікати\n• Студенти та науковці університету Кіля (CAU)\n• Пацієнти та клініки, наприклад UKSH: медичний перекладач\n• Клієнти з Ноймюнстера, Рендсбурга, Еккернферде та Плена – онлайн', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
+    intro: 'Присяжний перекладач у Кілі, в районі Гаарден (Bothwellstraße 25): завіряємо ваші українські документи німецькою для міських відомств, РАЦСу, судів та університету Кіля й організовуємо усних перекладачів по всьому Шлезвіг-Гольштейну. Телефон і WhatsApp: +49 160 956 27 666.',
+    local: ['Типові ситуації в Кілі', '• Відомство у справах іноземців і Jobcenter Кіля: свідоцтва про народження та шлюб, атестати, довідки\n• Моряки, суднобудівники та логісти: дипломи й сертифікати\n• Студенти та науковці університету Кіля (CAU)\n• Пацієнти та клініки, наприклад UKSH: медичний перекладач\n• Клієнти з Ноймюнстера, Рендсбурга, Еккернферде та Плена – онлайн', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Медичний та офіційний переклад', 'У лікарні пацієнт має точно розуміти діагноз і лікування. Наші медичні перекладачі в Кілі допомагають особисто або по відео. Ми також супроводжуємо зустрічі у відомстві у справах іноземців, соціальній службі, школі та суді – для суду й нотаріуса з присяжними перекладачами.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Як зв’язатися з офісом у Кілі?', 'Телефонуйте або пишіть у WhatsApp: +49 15567 478943, цілодобово. Візит за записом – Bothwellstraße 25.'], ['Чи є український перекладач у лікарні?', 'Так, особисто або по відео.']],
+    faqs: [['Як зв’язатися з офісом у Кілі?', 'Телефонуйте або пишіть у WhatsApp: +49 160 956 27 666, цілодобово. Візит за записом – Bothwellstraße 25.'], ['Чи є український перекладач у лікарні?', 'Так, особисто або по відео.']],
   }),
 ]));

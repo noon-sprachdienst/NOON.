@@ -1,6 +1,7 @@
 // Shared building blocks for the "Leistung/Sprache + Stadt" landing pages and the
 // Germany-wide guides (plan v4, phase 1). Every page keeps its own intro, local
 // sections and FAQs; only the short price/order/office blocks below are shared.
+import { CONTACT } from '../../config/contact.js';
 import { ANYTIME_REQUESTS, DOCUMENT_LINKS, FAQ_DIGITAL, INTERPRETER_LINKS, LANGUAGE_LINKS } from '../contentLinks.js';
 
 export const UPDATED = '2026-10-29';
@@ -68,8 +69,8 @@ export const CITY = {
     name: 'Kiel',
     hub: { href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel' },
     office: 'Bothwellstraße 25, 24143 Kiel (Gaarden)',
-    // Same values as LOCATIONS in seoPages.js: Kiel pages show the Kiel number and WhatsApp.
-    contact: { city: 'Kiel', street: 'Bothwellstraße 25', postalCode: '24143', phone: { href: 'tel:+4915567478943', label: '+49 15567 478943', e164: '+4915567478943' }, whatsappUrl: 'https://wa.me/4915567478943' },
+    // `phone` makes the Kiel pages show the Kiel address in the contact section.
+    contact: { city: 'Kiel', street: 'Bothwellstraße 25', postalCode: '24143', phone: CONTACT.phones[0] },
   },
 };
 

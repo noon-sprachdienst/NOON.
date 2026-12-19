@@ -97,7 +97,6 @@ Current values:
 Email:     info@noon-sprachdienst.de
 WhatsApp:  +49 160 956 27 666
 Phone:     +49 160 956 27 666
-Kiel:      +49 15567 478943 (own phone and WhatsApp on the Kiel pages)
 ```
 
 Office addresses, coordinates and per-office phone numbers live in
