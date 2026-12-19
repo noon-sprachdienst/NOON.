@@ -213,7 +213,7 @@ export default function SeoLanding({ page: indexPage }) {
             <span>Noon Dolmetscher &amp; Übersetzungsbüro</span>
             <h2>{copy.reachable}</h2>
             <AnytimeBadge lang={page.lang} />
-            <a href={(page.location?.phone || CONTACT.phones[0]).href}>{(page.location?.phone || CONTACT.phones[0]).label}</a>
+            <a href={(page.location?.phone || CONTACT.phones[0]).href}><bdi dir="ltr">{(page.location?.phone || CONTACT.phones[0]).label}</bdi></a>
             <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
             <small>{translate(page.lang, 'hours.office')}</small>
             {/* Office pages: the office's Google profile with its reviews. */}

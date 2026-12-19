@@ -50,7 +50,7 @@ export default function ContactCard({ branch = null, lang }) {
           <div>
             <CmsText k="contact.phoneLabel" as="div" className="info-lbl" />
             <div className="info-val info-val-stack">
-              {phones.map((phone) => <a key={phone.href} href={phone.href}>{phone.label}</a>)}
+              {phones.map((phone) => <a key={phone.href} href={phone.href}><bdi dir="ltr">{phone.label}</bdi></a>)}
             </div>
           </div>
         </div>

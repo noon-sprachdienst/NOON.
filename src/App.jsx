@@ -350,7 +350,7 @@ function FloatingButtons({ branch = null }) {
         <div className="fab-phone-menu" role="menu" aria-label="Telefonnummer auswählen">
           {floatingPhoneNumbers.map((phone) => (
             <a key={phone.href} href={phone.href} role="menuitem" onClick={() => setPhoneMenuOpen(false)}>
-              {phone.label}
+              <bdi dir="ltr">{phone.label}</bdi>
             </a>
           ))}
         </div>

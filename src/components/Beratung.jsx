@@ -48,7 +48,7 @@ export default function Beratung() {
                 },
                 {
                   icon: <PhoneCall size={15} strokeWidth={1.8} />,
-                  text: CONTACT.phones[0].label,
+                  text: <bdi dir="ltr">{CONTACT.phones[0].label}</bdi>,
                 },
               ].map(({ icon, text }, i) => (
                 <div key={i} className="beratung-info-row">
@@ -109,7 +109,7 @@ function PhoneMenuButton({ label }) {
         <div className="beratung-call-options" role="menu" aria-label="Telefonnummer auswaehlen">
           {CONTACT.phones.map((phone) => (
             <a key={phone.href} href={phone.href} role="menuitem" onClick={() => setOpen(false)}>
-              {phone.label}
+              <bdi dir="ltr">{phone.label}</bdi>
             </a>
           ))}
         </div>

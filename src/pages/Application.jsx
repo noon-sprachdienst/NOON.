@@ -476,7 +476,7 @@ export default function Application() {
             <AnytimeBadge lang={lang} />
             <a href={CONTACT.phones[0].href}>
               <Phone size={18} strokeWidth={1.8} />
-              <span>{CONTACT.phones[0].label}</span>
+              <bdi dir="ltr">{CONTACT.phones[0].label}</bdi>
             </a>
             <a href={`mailto:${CONTACT.email}`}>
               <Mail size={18} strokeWidth={1.8} />
