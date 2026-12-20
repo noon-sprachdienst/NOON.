@@ -877,6 +877,14 @@ export const NEW_PAGES_DE = [
 
 // Pages whose content changed recently: used for <lastmod> in the sitemap.
 export const CONTENT_UPDATED = {
+  '/ar/locations/berlin': '2026-12-20',
+  '/ar/locations/stuttgart': '2026-12-20',
+  '/tr/subeler/berlin': '2026-12-20',
+  '/tr/subeler/stuttgart': '2026-12-20',
+  '/ru/filialy/berlin': '2026-12-20',
+  '/ru/filialy/stuttgart': '2026-12-20',
+  '/uk/filiji/berlin': '2026-12-20',
+  '/uk/filiji/stuttgart': '2026-12-20',
   '/de/standorte/kiel': '2026-12-19',
   '/de/standorte/kiel/ermaechtigter-uebersetzer': '2026-12-19',
   '/de/standorte/kiel/polnisch': '2026-12-19',
@@ -905,7 +913,6 @@ export const CONTENT_UPDATED = {
   '/de/sprachen/polnisch': '2026-12-12',
   '/de/standorte/stuttgart/franzoesisch': '2026-12-12',
   '/de/sprachen/ukrainisch': '2026-12-12',
-  '/tr/subeler/stuttgart': '2026-12-12',
   '/de/standorte/stuttgart': '2026-12-05',
   '/de/gerichtsdolmetscher': '2026-10-15',
   '/de/standorte/osnabrueck': UPDATED,

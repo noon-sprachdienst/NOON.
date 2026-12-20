@@ -6,6 +6,8 @@
 // Dolmetscher, from 39 € per standard document, interpreters from 85 € per hour, specialist
 // translation from 0.12 € per word, 2–3 working days, express the same day (about 4–5 hours).
 
+import { FOREIGN_OFFICE_EXTRA } from './foreignOffices.js';
+
 const link = (href, label) => ({ href, label });
 const doc = (slug, label) => link(`/de/${slug}/`, label);
 const lang = (slug, label) => link(`/de/sprachen/${slug}/`, label);
@@ -107,6 +109,7 @@ const QUOTE_LINK = link('/angebot/', 'Kostenloses Angebot anfordern');
 const CHECKLIST_TEXT = (what) => `• Ein gut lesbares Foto oder einen Scan ${what} – alle Seiten, auch Rückseiten mit Stempeln oder Vermerken\n• Falls vorhanden: die Apostille oder Legalisation\n• Die Schreibweise der Namen, wie sie in Ihrem Reisepass steht\n• Für welche Stelle die Übersetzung ist und bis wann Sie sie brauchen\n\nDas Original brauchen wir nur, wenn die empfangende Stelle es ausdrücklich verlangt.`;
 
 export const PHASE1 = {
+  ...FOREIGN_OFFICE_EXTRA,
   '/de/beglaubigte-uebersetzungen': {
     sections: [
       ['Amtlich beglaubigt, vereidigt, ermächtigt – dieselbe Leistung', 'Im Alltag hat die beglaubigte Übersetzung viele Namen: amtlich beglaubigte Übersetzung, Übersetzung von einem vereidigten, beeidigten oder ermächtigten Übersetzer. Gemeint ist immer dasselbe – eine Übersetzung von einem Übersetzer, den die Justiz eines Bundeslandes für seine Sprache zugelassen hat. Welcher Begriff verwendet wird, hängt nur vom Bundesland ab. Die Übersetzung gilt bundesweit, egal in welchem Bundesland der Übersetzer zugelassen ist.\n\nAm Ende der Übersetzung steht der Bestätigungsvermerk: Der Übersetzer bestätigt, dass die Übersetzung vollständig und richtig ist, mit Ort, Datum, Unterschrift und Stempel. Stempel, Siegel, Randvermerke und Unterschriften des Originals werden mit übersetzt oder beschrieben.',

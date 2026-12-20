@@ -88,7 +88,7 @@ export const FOREIGN_UPGRADES_2 = {
     title: 'Stuttgart’ta yeminli tercüman ve onaylı çeviri.',
     metaTitle: 'Yeminli Tercüman Stuttgart – fiyat ve onaylı çeviri | Noon',
     description: 'Stuttgart’ta yeminli tercüman: nüfus kayıt örneği, evlilik cüzdanı, boşanma kararı ve ehliyet için onaylı çeviri – belge başına 39 €’dan başlayan fiyatlar.',
-    intro: 'Stuttgart’ta yeminli tercüman mı arıyorsunuz? Mahkeme tarafından yetkilendirilmiş tercümanlarımız Türkçe belgelerinizi Almanca’ya, Almanca belgelerinizi Türkçe’ye onaylı olarak çevirir. Çevirilerimiz Ausländerbehörde, Standesamt, Führerscheinstelle ve mahkemeler tarafından tüm Almanya’da kabul edilir. Ofisimiz: Friedrichstraße 15, 70174 Stuttgart – randevu ile.',
+    intro: 'Stuttgart’ta yeminli tercüman mı arıyorsunuz? Mahkeme tarafından yetkilendirilmiş tercümanlarımız Türkçe belgelerinizi Almanca’ya, Almanca belgelerinizi Türkçe’ye onaylı olarak çevirir. Çevirilerimiz Ausländerbehörde, Standesamt ve mahkemeler tarafından tüm Almanya’da kabul edilir. Ofisimiz: Friedrichstraße 15, 70174 Stuttgart – randevu ile.',
     highlights: ['Yetkili tercümanlar', 'Belge başına 39 €’dan', 'Aynı gün ekspres'],
     sections: [
       ['Hangi belgeleri çeviriyoruz?', '• nüfus kayıt örneği ve doğum belgeleri\n• evlilik cüzdanı ve uluslararası evlenme belgeleri\n• kesinleşme şerhli boşanma kararları\n• ehliyet (Führerschein değişimi için)\n• diploma, transkript ve iş belgeleri\n• Türkiye’de kullanılacak Almanca belgeler (vekaletname, boşanma kararı, nüfus belgeleri)', [{ href: '/de/standorte/stuttgart/tuerkisch/', label: 'Türkisch Übersetzer Stuttgart (DE)' }, QUOTE_TR]],
