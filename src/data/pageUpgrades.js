@@ -36,7 +36,7 @@ function cityPage({ city, region, intro, description, authorities, focus, nearby
     intro,
     highlights: ['Ermächtigte Übersetzer', 'Komplett digital', 'Express am selben Tag'],
     sections: [
-      [`Beglaubigte Übersetzungen für ${city}`, `Dokument als Foto oder Scan senden, Festpreis erhalten, beglaubigte Übersetzung als PDF und per Post bekommen – ohne Bürobesuch. Unsere ermächtigten Übersetzer werden in ${city}, in ${region} und bundesweit anerkannt.`,
+      [`Beglaubigte Übersetzungen für ${city}`, `Dokument als Foto oder Scan senden, Festpreis erhalten, beglaubigte Übersetzung als PDF und per Post bekommen – ohne Bürobesuch. Unsere ermächtigten Übersetzer werden in ${city}${region === city ? '' : `, in ${region}`} und bundesweit anerkannt.`,
         [...DOCUMENT_LINKS, CERTIFIED_LINK]],
       [`Für diese Stellen in ${city} übersetzen wir häufig`, `${authorities}\n\nWelche Dokumente nötig sind, legt die jeweilige Stelle fest – senden Sie uns gern deren Liste.`],
       focus,
