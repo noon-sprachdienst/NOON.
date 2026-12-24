@@ -4,6 +4,7 @@
 import { translations } from './translations.js';
 import { FORM_CONFIRMATION, FORM_LANGUAGE_LISTS, FORM_LANGUAGES, FORM_OTHER_LANGUAGE } from './formLanguages.js';
 import { SITE_LANGS, OTHER_LANGUAGE, DEFAULT_DELIVERY } from './formSchema.js';
+import { SIMPLE_PAGE_META } from './simplePages.js';
 
 const fromKey = (key) => Object.fromEntries(SITE_LANGS.map((lang) => [lang, translations[lang]?.[key] || translations.de[key]]));
 const same = (value) => Object.fromEntries(SITE_LANGS.map((lang) => [lang, value]));
@@ -48,6 +49,7 @@ export const DEFAULT_FORM_CONFIG = {
   section: {
     eyebrow: fromKey('how.eyebrow'),
     title: fromKey('how.title'),
+    pageTitle: pick(SIMPLE_PAGE_META['/angebot'], 'heading'),
     sub: fromKey('how.sub'),
   },
   steps: [1, 2, 3, 4, 5].map((n) => ({ id: `step${n}`, label: fromKey(`how.step${n}.label`), desc: fromKey(`how.step${n}.desc`) })),

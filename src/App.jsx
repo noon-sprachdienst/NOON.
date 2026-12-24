@@ -259,13 +259,13 @@ export default function App() {
         ) : legalPage ? (
           <LegalPage type={legalPage.key} />
         ) : isRequestPage ? (
-          <HowContact headingAs="h1" />
+          <HowContact asPage />
         ) : isAppointmentPage ? (
           <Appointment />
         ) : isApplicationPage ? (
           <Application />
         ) : isServicesPage ? (
-          <Services headingAs="h1" />
+          <Services />
         ) : isPricingPage ? (
           <Pricing headingAs="h1" />
         ) : isSpecialtiesPage ? (

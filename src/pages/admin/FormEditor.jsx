@@ -235,6 +235,7 @@ function SectionCard({ config, lang, t, update }) {
       <header className="np-card-head"><div><h2>{t.sectionTitle}</h2><p>{t.sectionSub}</p></div></header>
       <TextField label={t.sEyebrow} map={config.section?.eyebrow} max={TEXT_PATHS['section.eyebrow']} lang={lang} onChange={(v) => update((c) => { c.section = { ...c.section, eyebrow: v }; })} />
       <TextField label={t.sTitle} map={config.section?.title} max={TEXT_PATHS['section.title']} lang={lang} onChange={(v) => update((c) => { c.section = { ...c.section, title: v }; })} />
+      <TextField label={t.sPageTitle} map={config.section?.pageTitle} max={TEXT_PATHS['section.pageTitle']} lang={lang} onChange={(v) => update((c) => { c.section = { ...c.section, pageTitle: v }; })} />
       <TextField label={t.sSub} map={config.section?.sub} max={TEXT_PATHS['section.sub']} lang={lang} onChange={(v) => update((c) => { c.section = { ...c.section, sub: v }; })} multiline rows={2} />
       <div className="np-options">
         <span className="np-options-title">{t.steps} · <span className="np-muted">{t.stepsHint}</span></span>
@@ -655,6 +656,7 @@ export default function FormEditor({ t, locale, onDirtyChange }) {
       // Settings saved before the section heading and steps were editable get the built-in ones.
       const builtIn = defaultFormConfig();
       if (!start.section) start.section = builtIn.section;
+      if (!start.section.pageTitle) start.section.pageTitle = builtIn.section.pageTitle;
       if (!start.steps?.length) start.steps = builtIn.steps;
       if (!start.contact) start.contact = builtIn.contact;
       if (!start.delivery) start.delivery = builtIn.delivery;

@@ -3,7 +3,7 @@
 //
 // config = {
 //   schema: 1,
-//   section: { eyebrow, title, sub },                  // heading of the section above the form
+//   section: { eyebrow, title, pageTitle, sub },       // heading of the section above the form; pageTitle replaces title on /angebot
 //   steps: [{ id, label, desc }],                      // 2–6 steps shown above the form
 //   texts: { title, sub, submit, otherName, otherLabel, otherPlaceholder },  // each { de, en, ar, … }
 //   fields: [{ id, type, width, required, show, hidden, builtin, label, placeholder, help, options }],
@@ -77,7 +77,7 @@ export const CMS_ELEMENTS = {
   'contact.whatsapp': { text: 'contact.whatsapp', max: 60, button: true },
 };
 // Texts that are edited in the panel only (no element of their own in the preview).
-const PANEL_TEXTS = { 'texts.otherName': 60, 'texts.otherLabel': LIMITS.label, 'texts.otherPlaceholder': LIMITS.placeholder };
+const PANEL_TEXTS = { 'section.pageTitle': LIMITS.label, 'texts.otherName': 60, 'texts.otherLabel': LIMITS.label, 'texts.otherPlaceholder': LIMITS.placeholder };
 // Every per-language text of the config with its maximum length, by path ("contact.title").
 export const TEXT_PATHS = {
   ...Object.fromEntries(Object.values(CMS_ELEMENTS).filter((el) => el.text).map((el) => [el.text, el.max])),
