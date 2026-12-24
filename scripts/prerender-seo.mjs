@@ -15,6 +15,7 @@ import {
 } from '../src/data/seoPages.js';
 import { getServiceNavigation } from '../src/data/serviceContent.js';
 import { CONTENT_UPDATED } from '../src/data/pageUpgrades.js';
+import { getPageContent, specialistServiceId } from './page-content.mjs';
 import { homeExtraMarkup, simpleExtraMarkup } from './staticMain.mjs';
 import { isSimplePageIndexed, SIMPLE_PAGE_CTA, SIMPLE_PAGE_META } from '../src/data/simplePages.js';
 import { LEGAL_INFO, LEGAL_PAGES } from '../src/data/legalInfo.js';
@@ -104,19 +105,25 @@ const template = await readFile(join(distDir, 'index.html'), 'utf8');
 // SEO pages render with the SeoLanding chunk (page content), which the app would only request after
 // the main file has run. Preloading it lets the browser download both at the same time.
 // The list comes from Vite's build manifest, which is removed afterwards (it is not needed online).
+// The specialist pages also need the chunk of their illustrated panel.
 let seoPreload = '';
+let specialistPreload = '';
 try {
   const manifest = JSON.parse(await readFile(join(distDir, '.vite', 'manifest.json'), 'utf8'));
-  const files = new Set();
-  const visit = (key) => {
-    const item = manifest[key];
-    if (!item || item.isEntry || files.has(item.file)) return;
-    files.add(item.file);
-    (item.imports || []).forEach(visit);
+  const preloadFor = (...keys) => {
+    const files = new Set();
+    const visit = (key) => {
+      const item = manifest[key];
+      if (!item || item.isEntry || files.has(item.file)) return;
+      files.add(item.file);
+      (item.imports || []).forEach(visit);
+    };
+    keys.forEach(visit);
+    return [...files].filter((file) => !template.includes(file))
+      .map((file) => `  <link rel="modulepreload" crossorigin href="/${file}">`).join('\n');
   };
-  visit('src/pages/SeoLanding.jsx');
-  seoPreload = [...files].filter((file) => !template.includes(file))
-    .map((file) => `  <link rel="modulepreload" crossorigin href="/${file}">`).join('\n');
+  seoPreload = preloadFor('src/pages/SeoLanding.jsx');
+  specialistPreload = preloadFor('src/pages/SeoLanding.jsx', 'src/components/Services.jsx');
 } catch {
   // No manifest: the pages still work, just without the preload.
 }
@@ -250,6 +257,10 @@ function setSchemas(html, schemas) {
   return withoutTemplate.replace('</head>', `${schemas.map((schema) => `  <script type="application/ld+json">${JSON.stringify(schema)}</script>`).join('\n')}\n</head>`);
 }
 
+function pageContentJson(page) {
+  return JSON.stringify(getPageContent(page));
+}
+
 function renderPage(page) {
   const canonical = getCanonicalUrl(page.path);
   const schemas = [getOrganizationSchema(), getWebsiteSchema(), ...getPageSchema(page)];
@@ -274,7 +285,11 @@ function renderPage(page) {
     : null;
   const markup = activeService ? specialistFallbackMarkup(page, activeService) : fallbackMarkup(page);
   html = fillRoot(html, markup, page.lang);
-  if (seoPreload && SEO_PAGE_SET.has(page)) html = html.replace('</head>', `${seoPreload}\n</head>`);
+  if (SEO_PAGE_SET.has(page)) {
+    const preload = specialistServiceId(page) ? specialistPreload : seoPreload;
+    if (preload) html = html.replace('</head>', `${preload}\n</head>`);
+    html = html.replace('</body>', () => `<script type="application/json" id="page-content">${pageContentJson(page).replaceAll('<', '\\u003c')}</script>\n</body>`);
+  }
   return html;
 }
 
@@ -297,6 +312,9 @@ for (const page of prerenderPages) {
   const target = join(distDir, page.path.slice(1), 'index.html');
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, renderPage(page), 'utf8');
+  const contentTarget = join(distDir, 'page-content', `${page.path.slice(1)}.json`);
+  await mkdir(dirname(contentTarget), { recursive: true });
+  await writeFile(contentTarget, pageContentJson(page), 'utf8');
 }
 
 for (const page of pricingPages) {

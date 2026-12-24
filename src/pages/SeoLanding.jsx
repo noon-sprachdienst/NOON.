@@ -1,12 +1,14 @@
+import { lazy } from 'react';
 import HowContact from '../components/HowContact.jsx';
 import { BRANCHES, BranchCard, useExternalMapsConsent } from '../components/Branches.jsx';
 import { useI18n } from '../hooks/useI18n';
 import { CONTACT, googleProfileUrl } from '../config/contact.js';
-import { getSeoPage, LOCATIONS, SEO_PAGES } from '../data/seoPages.js';
-import { getServiceNavigation } from '../data/serviceContent.js';
-import { RichServicePanel, VISUAL_COPY } from '../components/Services.jsx';
 import AnytimeBadge from '../components/AnytimeBadge.jsx';
 import { translate } from '../data/translations.js';
+import { usePageContent } from '../lib/pageContent.js';
+
+// Large (illustrations and all service texts) and only used by the specialist pages.
+const SpecialistPanel = lazy(() => import('../components/Services.jsx').then((module) => ({ default: module.SpecialistPanel })));
 
 const UI = {
   de: {
@@ -119,33 +121,22 @@ function CopyBlocks({ sections, faqs, faqLabel }) {
   );
 }
 
-// App passes the light index entry; the full page (sections, FAQs …) comes from seoPages.js,
-// which is loaded together with this page.
+// App passes the light index entry; the full page (sections, FAQs …) is loaded by path.
 export default function SeoLanding({ page: indexPage }) {
-  const page = getSeoPage(indexPage.path) || indexPage;
+  const page = usePageContent(indexPage.path);
+  if (!page) return <div className="route-loading" aria-live="polite" />;
+  return <SeoPage page={page} />;
+}
+
+function SeoPage({ page }) {
   const isLocation = page.kind === 'location';
   const copy = UI[page.lang] || UI.de;
   const { t } = useI18n();
   const externalMapsAllowed = useExternalMapsConsent();
   const branch = isLocation && !page.serviceArea ? BRANCHES.find((item) => item.id === page.location.slug) : null;
-  const relatedServices = getServiceNavigation(page.lang)
-    .map((service) => SEO_PAGES.find((item) => (
-      item.kind === 'service'
-      && item.lang === page.lang
-      && item.serviceNavId === service.id
-    )))
-    .filter(Boolean);
-  const getLocationHref = (slug) => (
-    SEO_PAGES.find((item) => item.kind === 'location' && item.lang === page.lang && item.location?.slug === slug)?.path
-    || `/de/standorte/${slug}`
-  );
   const servicesHref = page.lang === 'de' ? '/leistungen/' : `/${page.lang}/leistungen/`;
-  const activeService = !isLocation
-    ? getServiceNavigation(page.lang).find((item) => item.id === page.serviceNavId)
-    : null;
-  const isSpecialistDetail = !isLocation && page.serviceGroup === 'specialist' && !!activeService;
 
-  if (isSpecialistDetail) {
+  if (page.specialistServiceId) {
     return (
       <div className="seo-page seo-page--specialist">
         <section className="services" aria-labelledby="seo-specialist-heading">
@@ -162,12 +153,8 @@ export default function SeoLanding({ page: indexPage }) {
                 <h1 id="seo-specialist-heading">{page.title}</h1>
               </div>
               <div className="specialty-layout specialty-layout--solo">
-                <article className="service-visual-panel service-visual-panel--rich" data-active-service={activeService.id}>
-                  <RichServicePanel
-                    active={activeService}
-                    visualCopy={VISUAL_COPY[page.lang] || VISUAL_COPY.de}
-                    lang={page.lang}
-                  />
+                <article className="service-visual-panel service-visual-panel--rich" data-active-service={page.specialistServiceId}>
+                  <SpecialistPanel serviceId={page.specialistServiceId} lang={page.lang} />
                 </article>
               </div>
               <div className="seo-hub-link">
@@ -247,11 +234,7 @@ export default function SeoLanding({ page: indexPage }) {
             )}
             <h3>{isLocation ? copy.services : copy.locations}</h3>
             <div className="seo-link-list">
-              {(isLocation ? relatedServices : LOCATIONS).map((item) => {
-                const href = `${(isLocation ? item.path : getLocationHref(item.slug)).replace(/\/+$/, '')}/`;
-                const label = isLocation ? (item.serviceType || item.eyebrow) : item.city;
-                return <a key={href} href={href}>{label}<span>›</span></a>;
-              })}
+              {page.relatedLinks.map(({ href, label }) => <a key={href} href={href}>{label}<span>›</span></a>)}
             </div>
           </aside>
         </div>

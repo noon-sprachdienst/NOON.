@@ -65,7 +65,7 @@ const SIDE_LABELS = {
   uk: { interpreting: 'Усний переклад', translation: 'Засвідчені переклади', specialist: 'Фаховий переклад', faq: 'FAQ', close: 'Закрити меню' },
 };
 
-export const VISUAL_COPY = {
+const VISUAL_COPY = {
   de: {
     overview: 'Überblick',
     highlights: 'Wichtig für Sie',
@@ -701,7 +701,7 @@ function getRichServiceData(active, visualCopy, lang = 'de') {
   };
 }
 
-export function RichServicePanel({ active, visualCopy, lang }) {
+function RichServicePanel({ active, visualCopy, lang }) {
   const rich = getRichServiceData(active, visualCopy, lang);
   if (!rich) return null;
   if (active?.id === 'it-software') {
@@ -726,6 +726,12 @@ export function RichServicePanel({ active, visualCopy, lang }) {
     return <InterpretingSheet active={active} rich={rich} visualCopy={visualCopy} lang={lang} />;
   }
   return <SpecialistSheet active={active} rich={rich} visualCopy={visualCopy} lang={lang} />;
+}
+
+// The panel of one service on its own page (SeoLanding).
+export function SpecialistPanel({ serviceId, lang }) {
+  const active = getServiceNavigation(lang).find((item) => item.id === serviceId);
+  return <RichServicePanel active={active} visualCopy={VISUAL_COPY[lang] || VISUAL_COPY.de} lang={lang} />;
 }
 
 function IconBubble({ icon: Icon }) {

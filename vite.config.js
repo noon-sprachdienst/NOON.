@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { devApi } from './scripts/dev-api.mjs'
+import { pageContentDev } from './scripts/page-content.mjs'
 
 export default defineConfig({
-  plugins: [react(), devApi()],
+  plugins: [react(), devApi(), pageContentDev()],
   server: {
     host: '127.0.0.1',
     port: 5173,

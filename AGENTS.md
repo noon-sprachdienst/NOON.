@@ -49,7 +49,8 @@ hides a failure.
 | Document pages / guides | `landing/documents.js`, `landing/ratgeber.js` | Guides need an entry in `RATGEBER_LINKS`. |
 | More content for existing pages | `landing/phase1.js` (`PHASE1`) | Applied in `seoPages.js` (`withPhase1`). |
 | Page pipeline, meta | `src/data/seoPages.js`, `src/data/pageTitles.js` | |
-| Light route index | `src/data/seoRoutes.js` | App, Nav and Footer must import this, never `seoPages.js` (keeps the main JS small). |
+| Light route index | `src/data/seoRoutes.js` | Code in `src/` (App, Nav, Footer, pages) must import this, never `seoPages.js` (it holds the text of all pages, about 1 MB). |
+| Content of the open page | `scripts/page-content.mjs`, `src/lib/pageContent.js` | The prerender puts a page's content into its HTML (`#page-content`) and into `dist/page-content/<path>.json` for links inside the app. A new field that `SeoLanding.jsx` uses must be added to `FIELDS`. |
 | Homepage sections | `src/components/*`, order in `src/App.jsx` | Homepage link block: `src/data/homeLinks.js`. |
 | Static HTML / prerender | `scripts/prerender-seo.mjs`, `scripts/staticMain.mjs` | Also writes `sitemap.xml` (all URLs; the checks and IndexNow read it), `sitemap-<lang>.xml` with `sitemap-index.xml` (for Search Console), and `llms.txt`. Foreign `/termin`, `/bewerbung`, `/leistungen`, `/fachuebersetzungen` are noindex (`isSimplePageIndexed` in `simplePages.js`). |
 | Redirects, headers | `vercel.json` | |
