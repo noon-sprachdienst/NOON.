@@ -50,7 +50,8 @@ function cityPage(city, page, phase) {
     group: `city-${c.slug}-${page.slug}`,
     parent: c.hub,
     areaCity: c.name,
-    branchSlug: c.slug,
+    // Only real offices are a #branch in the schema; other cities are served by the organisation.
+    branchSlug: c.office ? c.slug : null,
     // Branch phone/WhatsApp (only Kiel has its own) for the contact card and buttons.
     ...(c.contact ? { location: c.contact } : {}),
   };

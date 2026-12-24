@@ -366,6 +366,8 @@ function renderLanguageHome(page) {
     `  <link rel="alternate" hreflang="${meta.html}" href="${getCanonicalUrl(code === 'de' ? '/' : `/${code}`)}" />`
   ));
   html = html.replace('</head>', `${alternates.join('\n')}\n  <link rel="alternate" hreflang="x-default" href="${getCanonicalUrl('/')}" />\n</head>`);
+  // The hero map exists on the home pages only, so only they preload it.
+  html = html.replace('</head>', '  <link rel="preload" as="image" href="/assets/world-map-hero.webp" fetchpriority="high" />\n</head>');
   html = setSchemas(html, [getOrganizationSchema(), getWebsiteSchema()]);
   html = fillRoot(html, languageHomeMarkup(meta, page.code), page.code);
   return html;
