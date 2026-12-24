@@ -259,15 +259,15 @@ export default function App() {
         ) : legalPage ? (
           <LegalPage type={legalPage.key} />
         ) : isRequestPage ? (
-          <HowContact />
+          <HowContact headingAs="h1" />
         ) : isAppointmentPage ? (
           <Appointment />
         ) : isApplicationPage ? (
           <Application />
         ) : isServicesPage ? (
-          <Services />
+          <Services headingAs="h1" />
         ) : isPricingPage ? (
-          <Pricing />
+          <Pricing headingAs="h1" />
         ) : isSpecialtiesPage ? (
           <Specialties />
         ) : isNotFound ? (
@@ -277,7 +277,7 @@ export default function App() {
             <Hero />
              <Beratung />
             <StatsStrip />
-            <Specialties />
+            <Specialties headingAs="h2" />
             <Branches />
             <PopularLinks />
             <Testimonials />

@@ -786,7 +786,7 @@ const DOCUMENT_SPECIALTY_CONTENT = {
   },
 };
 
-export default function Specialties() {
+export default function Specialties({ headingAs: Heading = 'h1' }) {
   const { lang } = useI18n();
   const copy = PAGE_COPY[lang] || PAGE_COPY.de;
   const specialties = useMemo(() => getSpecialties(lang), [lang]);
@@ -839,7 +839,7 @@ export default function Specialties() {
     <section className="specialty-page" id="fachuebersetzungen" aria-labelledby="specialty-page-heading" ref={sectionRef}>
       <div className="container specialty-page-intro">
         <span className="specialty-page-eyebrow">{copy.eyebrow}</span>
-        <h1 id="specialty-page-heading">{copy.title}</h1>
+        <Heading id="specialty-page-heading">{copy.title}</Heading>
         <p>{copy.sub}</p>
       </div>
 

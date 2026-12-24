@@ -177,7 +177,7 @@ function readFileAsBase64(file) {
 
 // `branch` (optional) is set on an office page: its own phone, address and WhatsApp
 // replace the head-office details so calls from e.g. the Kiel page reach Kiel.
-export default function HowContact({ branch = null }) {
+export default function HowContact({ branch = null, headingAs = 'h2' }) {
   const { t, lang } = useI18n();
   const phones = branch?.phone ? [branch.phone] : CONTACT.phones;
   const whatsappUrl = branch?.whatsappUrl || CONTACT.whatsappUrl;
@@ -381,7 +381,7 @@ export default function HowContact({ branch = null }) {
       <div className="wrap">
         <CmsText k="section.eyebrow" as="div" className="section-eyebrow" />
         {/* The heading stays for screen readers when hidden, because the section is labelled by it. */}
-        <CmsText k="section.title" as="h2" id="how-heading" data-reveal="" keepForReaders />
+        <CmsText k="section.title" as={headingAs} id="how-heading" data-reveal="" keepForReaders />
         <CmsText k="section.sub" as="p" className="section-sub" data-reveal="" style={{ '--ri': 1 }} />
 
         {/* Steps bar */}

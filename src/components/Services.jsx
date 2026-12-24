@@ -1707,7 +1707,7 @@ function CertifiedTranslationSheet({ active, rich, visualCopy, lang }) {
   );
 }
 
-export default function Services({ initialActiveId } = {}) {
+export default function Services({ initialActiveId, headingAs: Heading = 'h2' } = {}) {
   const { lang } = useI18n();
   const navItems = useMemo(() => getServiceNavigation(lang), [lang]);
   const interpretingItems = navItems.filter((item) => item.group === 'interpreting');
@@ -1786,7 +1786,7 @@ export default function Services({ initialActiveId } = {}) {
       <div className="container">
         <div className="specialties" id="fachuebersetzungen" ref={sectionRef}>
           <div className="section-head specialties-head">
-            <h2 data-reveal="">{ui.title}</h2>
+            <Heading data-reveal="">{ui.title}</Heading>
             <p data-reveal="" style={{ '--ri': 1 }}>
               {ui.sub}
             </p>

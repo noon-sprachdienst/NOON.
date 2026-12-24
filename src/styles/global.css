@@ -88,7 +88,9 @@ h1 { font-weight: 800; }
 .container-narrow { max-width: 960px; margin: 0 auto; padding: 0 32px; }
 section { padding: 0px 0; position: relative; }
 .section-head { text-align: center; margin-bottom: 64px; }
-.section-head h2 { font-size: clamp(34px, 4.2vw, 58px); line-height: 1.0; letter-spacing: -0.04em; font-weight: 800; max-width: 920px; margin: 0 auto; }
+.section-head h2,
+.services-page .section-head h1,
+.pricing-page .section-head h1 { font-size: clamp(34px, 4.2vw, 58px); line-height: 1.0; letter-spacing: -0.04em; font-weight: 800; max-width: 920px; margin: 0 auto; }
 .section-head p { color: var(--muted); font-size: 17px; max-width: 540px; margin: 20px auto 0; line-height: 1.5; }
 
 .hero p.lead,
@@ -815,7 +817,8 @@ html[dir="rtl"] .stats-strip .item:last-child { border-left: 0; }
   width: 100%;
   /* background-color: red; */
 }
-.specialties-head h2 {
+.specialties-head h2,
+.services-page .specialties-head h1 {
   max-width: 18ch;
 }
 .specialties-head p {
@@ -5734,10 +5737,11 @@ html[dir="rtl"] .it-word-check-text {
   line-height: 1.2;
   text-transform: uppercase;
 }
-.specialty-page-intro h1 {
+.specialty-page-intro :is(h1, h2) {
   max-width: 830px;
   margin-top: 12px;
   font-size: clamp(38px, 5vw, 68px);
+  font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 0.98;
 }
@@ -5941,7 +5945,7 @@ html[dir="rtl"] .specialty-page-rail button > svg:last-child { transform: scaleX
   .specialty-page-intro,
   .specialty-page-shell { padding-inline: 18px; }
   .specialty-page-intro { margin-bottom: 24px; }
-  .specialty-page-intro h1 { font-size: 40px; }
+  .specialty-page-intro :is(h1, h2) { font-size: 40px; }
   .specialty-page-intro p { font-size: 15px; }
   .specialty-page-rail { grid-template-columns: 1fr; padding: 10px; }
   .specialty-page-rail button { min-height: 48px; }
@@ -7361,7 +7365,7 @@ html[dir="rtl"] .faq-more {
 .how-contact { background: #FAF9F6; padding: 72px 48px; }
 .how-contact .wrap { max-width: 1280px; margin: 0 auto; }
 .section-eyebrow { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #999; margin-bottom: 16px; }
-.how-contact h2  { font-size: clamp(26px,3.5vw,44px); font-weight: 400; letter-spacing: -.025em; line-height: 1.15; margin-bottom: 8px; color: #0A0A0A; }
+.how-contact :is(h1, h2) { font-size: clamp(26px,3.5vw,44px); font-weight: 400; letter-spacing: -.025em; line-height: 1.15; margin-bottom: 8px; color: #0A0A0A; }
 .how-contact .section-sub { font-size: 15px; color: #888; max-width: 440px; line-height: 1.65; margin-bottom: 52px; }
 .steps-bar { --steps: 5; display: grid; grid-template-columns: repeat(var(--steps), 1fr); position: relative; margin-bottom: 56px; }
 .steps-bar::after { content:''; position:absolute; top:18px; left:calc(50% / var(--steps) + 18px); right:calc(50% / var(--steps) + 18px); height:1px; background:#e0ddd8; z-index:0; }

@@ -44,14 +44,14 @@ const CARDS = [
   },
 ];
 
-export default function Pricing() {
+export default function Pricing({ headingAs: Heading = 'h2' }) {
   const { t } = useI18n();
 
   return (
     <section className="pricing" id="pricing" aria-labelledby="pricing-heading">
       <div className="container">
         <div className="section-head">
-          <h2 id="pricing-heading" data-reveal="">{t('pricing.title')}</h2>
+          <Heading id="pricing-heading" data-reveal="">{t('pricing.title')}</Heading>
           <p data-reveal="" style={{ '--ri': 1 }}>{t('pricing.sub')}</p>
         </div>
 
