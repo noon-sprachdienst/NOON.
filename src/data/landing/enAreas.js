@@ -127,7 +127,7 @@ export const EN_AREA_UPGRADES = Object.fromEntries(Object.entries(AREAS).map(([s
       local,
       [`Certified translations for ${city}`, `Send a clear photo or scan of your document by WhatsApp, e-mail or web form. You receive a fixed price in advance, and the certified translation as PDF and by post to your address in ${city} – usually in 2–3 working days, by express the same day. Standard documents start at €39.`, [{ href: '/en/certified-translations/', label: 'Certified translations' }]],
       [`Interpreters in ${city}`, `For registry offices, notaries, courts, immigration offices and doctors in ${city} we arrange interpreters on site, by video or by phone – sworn interpreters where required, from €85 per hour.`],
-      [`Nearest office: ${officeName}`, `Our nearest office to ${city} is in ${officeName}. Most clients from ${city} never need to visit: the whole process works online. Phone and WhatsApp are available around the clock.`, [{ href: `/en/locations/${office}/`, label: `Translation Office ${officeName}` }, { href: `/en/locations/${next}/`, label: `Translations for ${AREAS[next][0]}` }]],
+      [`Nearest office: ${officeName}`, `Our nearest office to ${city} is in ${officeName}. Most clients from ${city} never need to visit: the whole process works online. WhatsApp and e-mail requests are welcome around the clock.`, [{ href: `/en/locations/${office}/`, label: `Translation Office ${officeName}` }, { href: `/en/locations/${next}/`, label: `Translations for ${AREAS[next][0]}` }]],
     ],
     faqs: [
       faq,

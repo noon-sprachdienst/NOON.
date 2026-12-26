@@ -16,7 +16,7 @@ function office(city, { street, district, intro, local, extra, faqs, de }) {
     intro,
     highlights: ['Court-authorised translators', 'From €39 per document', 'Same-day express'],
     sections: [
-      [`Our office in ${city}`, `Visit us by appointment at ${street}${district ? ` (${district})` : ''}. Most clients never need to come in: you send your documents digitally and receive the translation as a PDF and by post. Phone and WhatsApp are available around the clock.`, [{ href: de, label: `Übersetzungsbüro ${city} (Deutsch)` }, QUOTE_EN]],
+      [`Our office in ${city}`, `Visit us by appointment at ${street}${district ? ` (${district})` : ''}. Most clients never need to come in: you send your documents digitally and receive the translation as a PDF and by post. WhatsApp and e-mail requests are welcome around the clock.`, [{ href: de, label: `Übersetzungsbüro ${city} (Deutsch)` }, QUOTE_EN]],
       local,
       extra,
       prices(city),
@@ -81,7 +81,7 @@ export const FOREIGN_UPGRADES_2 = {
     intro: 'Translation services in Kiel – phone and WhatsApp +49 160 956 27 666: certified translations for the immigration office, registry office, courts and Kiel University, plus interpreters – including Polish, Persian (Farsi and Dari) and medical interpreting.',
     local: ['Typical requests in Kiel', '• Students and researchers at Kiel University (CAU): diplomas and transcripts\n• Shipyard, port and logistics workers: qualifications and employment documents\n• Polish, Afghan and Iranian families: certificates for registry office, immigration office and family reunification\n• Patients and clinics: medical interpreters\n• Clients from Neumünster, Rendsburg, Eckernförde and Plön – fully online', [{ href: '/de/standorte/kiel/polnisch/', label: 'Polnisch Übersetzer Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Polish, Persian and medical interpreting', 'In Kiel we are especially often asked for Polish and for Persian – both Iranian Farsi and Afghan Dari. We translate certificates, Tazkiras and qualifications into German and provide interpreters for social services, asylum procedures, schools and hospitals such as the UKSH. Medical interpreting is available on site or by video.', [{ href: '/de/standorte/kiel/persisch/', label: 'Persisch Übersetzer Kiel (DE)' }, { href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['How do I reach the Kiel office?', 'Call or WhatsApp +49 160 956 27 666 – around the clock. Visits by appointment at Bothwellstraße 25.'], ['Do you provide interpreters for Dari and Farsi?', 'Yes, for both varieties – please tell us which one you speak so that we can choose the right interpreter.']],
+    faqs: [['How do I reach the Kiel office?', 'Call or WhatsApp +49 160 956 27 666. We accept WhatsApp messages and e-mails around the clock. Visits by appointment at Bothwellstraße 25.'], ['Do you provide interpreters for Dari and Farsi?', 'Yes, for both varieties – please tell us which one you speak so that we can choose the right interpreter.']],
   }),
   '/tr/subeler/stuttgart': {
     eyebrow: 'Yeminli tercüman Stuttgart',

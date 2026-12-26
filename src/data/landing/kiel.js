@@ -16,7 +16,7 @@ export const KIEL_LINKS = [
   L('medizinischer-dolmetscher', 'Medizinischer Dolmetscher Kiel'),
 ];
 
-const KIEL_CONTACT = 'Unter +49 160 956 27 666 erreichen Sie uns telefonisch und per WhatsApp – rund um die Uhr.';
+const KIEL_CONTACT = 'Unter +49 160 956 27 666 erreichen Sie uns telefonisch und per WhatsApp. Anfragen per WhatsApp, E-Mail oder Online-Formular nehmen wir rund um die Uhr an.';
 
 export const KIEL_PAGES = [
   {

@@ -80,6 +80,8 @@ hides a failure.
   authorities in general terms and say that the responsible authority decides.
 - Never claim an office that does not exist. Offices: Osnabrück, Stuttgart, Berlin,
   Bielefeld, Mainz, Kiel.
+- "Rund um die Uhr" / 24/7 is only for written requests (WhatsApp, e-mail, online form), never
+  for phone calls.
 - Bavaria: translators are "öffentlich bestellt und beeidigt".
 - No pages or keywords for interest-based loans, gambling or alcohol.
 - New German landing pages must pass the audit: at least 400 words, no near-duplicates,

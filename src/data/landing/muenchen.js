@@ -442,7 +442,7 @@ const BATCH2_PAGES = [
     faqs: [
       ['Wie schnell ist eine Express-Übersetzung fertig?', 'In der Regel am selben Tag, meist innerhalb von 4–5 Stunden nach Ihrer Bestätigung.'],
       ['Gilt Express auch für mehrere Dokumente?', 'Ja, wenn der Umfang es zulässt. Bei vielen oder langen Dokumenten nennen wir Ihnen den frühestmöglichen Liefertermin.'],
-      ['Bekomme ich die Express-Übersetzung auch am Wochenende?', 'Fragen Sie uns einfach an – wir sind telefonisch rund um die Uhr erreichbar und sagen Ihnen sofort, was möglich ist.'],
+      ['Bekomme ich die Express-Übersetzung auch am Wochenende?', 'Fragen Sie uns einfach an – per WhatsApp, E-Mail oder Online-Formular geht das rund um die Uhr. Wir sagen Ihnen dann, was möglich ist.'],
       ['Wird die Express-Übersetzung vom KVR anerkannt?', 'Ja. Express ändert nur die Lieferzeit – es ist dieselbe beglaubigte Übersetzung eines zugelassenen Übersetzers.'],
     ],
     serviceType: 'Beglaubigte Übersetzung',

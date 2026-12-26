@@ -20,7 +20,7 @@ const LANG = {
     metaTitle: (c) => `مترجم محلف في ${c} – ترجمة معتمدة | Noon`,
     description: (c) => `مكتب ترجمة في ${c}: ترجمة معتمدة من العربية إلى الألمانية تقبلها جميع الدوائر الألمانية، ومترجمون فوريون للمواعيد – ابتداءً من 39 يورو للمستند.`,
     highlights: ['مترجمون معتمدون من المحكمة', 'ابتداءً من 39 يورو للمستند', 'خدمة مستعجلة في نفس اليوم'],
-    office: (c, street) => [`مكتبنا في ${c}`, `يمكنكم زيارتنا بموعد مسبق في العنوان: ${street}. لكن معظم عملائنا لا يحتاجون إلى الحضور: ترسلون صورة المستند عبر واتساب أو البريد الإلكتروني، وتستلمون الترجمة بصيغة PDF وبالبريد. الهاتف وواتساب متاحان على مدار الساعة.`],
+    office: (c, street) => [`مكتبنا في ${c}`, `يمكنكم زيارتنا بموعد مسبق في العنوان: ${street}. لكن معظم عملائنا لا يحتاجون إلى الحضور: ترسلون صورة المستند عبر واتساب أو البريد الإلكتروني، وتستلمون الترجمة بصيغة PDF وبالبريد. نستقبل الطلبات عبر واتساب أو البريد الإلكتروني أو النموذج الإلكتروني على مدار الساعة.`],
     prices: (c) => [`الأسعار وطريقة الطلب في ${c}`, 'تبدأ الترجمة المعتمدة للمستندات القياسية من 39 يورو للمستند، والترجمة الفورية من 85 يورو للساعة. نخبركم بالسعر الثابت مجاناً قبل البدء. مدة التسليم المعتادة 2–3 أيام عمل، والخدمة المستعجلة في نفس اليوم.'],
     links: (de) => [{ href: de, label: 'صفحة المكتب بالألمانية' }, { href: '/angebot/', label: 'اطلب عرض سعر مجاني' }],
     docs: ['الوثائق التي نترجمها', `• شهادات الميلاد والزواج والطلاق وبيان القيد العائلي
@@ -38,7 +38,7 @@ const LANG = {
     metaTitle: (c) => `Traducteur assermenté ${c} – traduction certifiée | Noon`,
     description: (c) => `Traducteur assermenté à ${c} : traductions certifiées du français vers l’allemand reconnues en Allemagne, interprètes – dès 39 € par document.`,
     highlights: ['Traducteurs assermentés', 'Dès 39 € par document', 'Express le jour même'],
-    office: (c, street) => [`Notre bureau à ${c}`, `Sur rendez-vous à l’adresse ${street}. La plupart de nos clients n’ont pas besoin de se déplacer : vous envoyez une photo de vos documents, vous recevez la traduction en PDF et par courrier. Téléphone et WhatsApp disponibles 24 h/24.`],
+    office: (c, street) => [`Notre bureau à ${c}`, `Sur rendez-vous à l’adresse ${street}. La plupart de nos clients n’ont pas besoin de se déplacer : vous envoyez une photo de vos documents, vous recevez la traduction en PDF et par courrier. Demandes par WhatsApp, e-mail ou formulaire en ligne 24 h/24.`],
     prices: (c) => [`Prix et commande à ${c}`, 'Dès 39 € par document standard, 0,12 € par mot pour les textes spécialisés, 85 € de l’heure pour un interprète. Prix fixe communiqué gratuitement à l’avance ; livraison en 2–3 jours ouvrés, ou le jour même en express.'],
     links: (de) => [{ href: de, label: 'Page du bureau (allemand)' }, { href: '/angebot/', label: 'Demander un devis gratuit' }],
     faq0: (c) => [`Vos traductions sont-elles acceptées par les autorités de ${c} ?`, 'Oui, les traductions certifiées de traducteurs assermentés sont acceptées dans toute l’Allemagne.'],
@@ -50,7 +50,7 @@ const LANG = {
     metaTitle: (c, n) => `Yeminli Tercüman ${n} – onaylı çeviri | Noon`,
     description: (c) => `${c} yeminli tercüman: Türkçe–Almanca onaylı çeviri ve sözlü tercüman, tüm Alman makamlarınca kabul edilir – belge başına 39 €’dan.`,
     highlights: ['Yetkili tercümanlar', 'Belge başına 39 €’dan', 'Aynı gün ekspres'],
-    office: (c, street, n) => [`${n} ofisimiz`, `Randevu ile ziyaret: ${street}. Müşterilerimizin çoğu hiç gelmek zorunda kalmaz: belgenin fotoğrafını gönderir, çeviriyi PDF ve posta ile alır. Telefon ve WhatsApp 7/24 açık.`],
+    office: (c, street, n) => [`${n} ofisimiz`, `Randevu ile ziyaret: ${street}. Müşterilerimizin çoğu hiç gelmek zorunda kalmaz: belgenin fotoğrafını gönderir, çeviriyi PDF ve posta ile alır. WhatsApp, e-posta veya online form ile 7/24 talep gönderebilirsiniz.`],
     prices: (c) => [`${c} fiyatlar ve sipariş`, 'Standart belgeler belge başına 39 €’dan, sözlü tercüme saatlik 85 €’dan başlar. Sabit fiyatı önceden ve ücretsiz bildiririz. Teslim 2–3 iş günü, ekspres aynı gün.'],
     links: (de) => [{ href: de, label: 'Ofis sayfası (Almanca)' }, { href: '/tr/angebot/', label: 'Ücretsiz teklif alın' }],
     docs: ['Hangi belgeleri çeviriyoruz?', `• nüfus kayıt örneği, doğum ve evlilik belgeleri, boşanma kararları
@@ -68,7 +68,7 @@ Belgeyi mühürleri, imzaları ve apostil dahil eksiksiz çeviririz. Her çeviri
     metaTitle: (c, n) => `Присяжный переводчик ${n} – заверенный перевод | Noon`,
     description: (c) => `Присяжный переводчик в ${c}: заверенные переводы с русского на немецкий для ведомств, ЗАГСа и пенсии, устные переводчики. От 39 € за документ.`,
     highlights: ['Уполномоченные переводчики', 'От 39 € за документ', 'Срочно – в тот же день'],
-    office: (c, street) => [`Наш офис в ${c}`, `По предварительной записи: ${street}. Большинству клиентов приходить не нужно: пришлите фото документа и получите перевод в PDF и по почте. Телефон и WhatsApp – круглосуточно.`],
+    office: (c, street) => [`Наш офис в ${c}`, `По предварительной записи: ${street}. Большинству клиентов приходить не нужно: пришлите фото документа и получите перевод в PDF и по почте. Заявки через WhatsApp, e-mail или онлайн-форму принимаем круглосуточно.`],
     prices: (c) => [`Цены и заказ в ${c}`, 'Стандартные документы – от 39 € за документ, устный перевод – от 85 € в час. Фиксированную цену называем заранее и бесплатно. Обычно 2–3 рабочих дня, срочно – в тот же день.'],
     links: (de) => [{ href: de, label: 'Страница офиса (немецкий)' }, { href: '/angebot/', label: 'Запросить цену' }],
     docs: ['Какие документы мы переводим', `• свидетельства о рождении, браке, разводе и перемене имени
@@ -86,7 +86,7 @@ Belgeyi mühürleri, imzaları ve apostil dahil eksiksiz çeviririz. Her çeviri
     metaTitle: (c, n) => `Присяжний перекладач ${n} – завірений переклад | Noon`,
     description: (c) => `Присяжний перекладач у ${c}: завірені переклади з української на німецьку для відомств, Jobcenter і визнання дипломів, усні перекладачі. Від 39 €.`,
     highlights: ['Уповноважені перекладачі', 'Від 39 € за документ', 'Терміново – того ж дня'],
-    office: (c, street) => [`Наш офіс у ${c}`, `За попереднім записом: ${street}. Більшості клієнтів приходити не потрібно: надішліть фото документа й отримайте переклад у PDF і поштою. Телефон і WhatsApp – цілодобово.`],
+    office: (c, street) => [`Наш офіс у ${c}`, `За попереднім записом: ${street}. Більшості клієнтів приходити не потрібно: надішліть фото документа й отримайте переклад у PDF і поштою. Заявки через WhatsApp, електронну пошту або онлайн-форму приймаємо цілодобово.`],
     prices: (c) => [`Ціни та замовлення в ${c}`, 'Стандартні документи – від 39 € за документ, усний переклад – від 85 € за годину. Фіксовану ціну повідомляємо заздалегідь і безкоштовно. Зазвичай 2–3 робочі дні, терміново – того ж дня.'],
     links: (de) => [{ href: de, label: 'Сторінка офісу (німецькою)' }, { href: '/angebot/', label: 'Запит ціни' }],
     docs: ['Які документи ми перекладаємо', `• свідоцтва про народження, шлюб, розлучення та зміну імені
@@ -172,7 +172,7 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     intro: 'مكتب ترجمة عربي في كيل – هاتف وواتساب ‎+49 160 956 27 666: ترجمة معتمدة من العربية إلى الألمانية لدائرة الأجانب ومكتب السجل المدني والمحاكم وجامعة كيل، ومترجمون فوريون للمواعيد الرسمية والطبية في كيل وشليسفيغ-هولشتاين.',
     local: ['طلبات شائعة في كيل', '• طلاب وباحثو جامعة كيل (CAU): الشهادات وكشوف العلامات\n• العاملون في أحواض بناء السفن والميناء واللوجستيات: المؤهلات ووثائق العمل\n• العائلات العربية: وثائق السجل المدني ولمّ الشمل والتجنّس\n• المرضى والعيادات مثل مستشفى UKSH: مترجم طبي\n• عملاء من نويمونستر ورندسبورغ وإكرنفورده وبلون – عبر الإنترنت', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['ترجمة فورية طبية ورسمية في كيل', 'في المستشفيات والعيادات يجب أن يفهم المريض التشخيص والعلاج بدقة. لذلك نوفّر مترجمين طبيين للعربية في كيل حضورياً أو عبر الفيديو. كما نرافقكم في مواعيد دائرة الأجانب ومكتب الشؤون الاجتماعية والمدرسة والمحكمة، مع مترجمين محلفين للمحكمة والكاتب العدل.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['كيف أتواصل مع مكتب كيل؟', 'اتصلوا أو راسلونا عبر واتساب على ‎+49 160 956 27 666 على مدار الساعة، والزيارة بموعد في بوثفيل شتراسه 25.'], ['هل يوجد مترجم عربي في المستشفى؟', 'نعم، حضورياً أو عبر الفيديو، حسب الموعد ونوع الحالة.']],
+    faqs: [['كيف أتواصل مع مكتب كيل؟', 'اتصلوا أو راسلونا عبر واتساب على ‎+49 160 956 27 666. نستقبل رسائل واتساب والبريد الإلكتروني على مدار الساعة، والزيارة بموعد في بوثفيل شتراسه 25.'], ['هل يوجد مترجم عربي في المستشفى؟', 'نعم، حضورياً أو عبر الفيديو، حسب الموعد ونوع الحالة.']],
   }),
 
   // ───────────── French ─────────────
@@ -210,7 +210,7 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     intro: 'Traducteur assermenté à Kiel, joignable au +49 160 956 27 666 (téléphone et WhatsApp) : traductions certifiées du français vers l’allemand pour le service des étrangers, l’état civil, les tribunaux et l’université de Kiel, et interprètes pour vos rendez-vous au Schleswig-Holstein.',
     local: ['Demandes fréquentes à Kiel', '• Étudiants et chercheurs à l’université Christian-Albrecht (CAU), notamment en sciences marines\n• Marins, ingénieurs navals et logisticiens : brevets, qualifications et contrats\n• Familles d’Afrique francophone : actes d’état civil et regroupement familial\n• Patients et cliniques comme l’UKSH : interprètes médicaux\n• Clients de Neumünster, Rendsburg, Eckernförde et Plön – en ligne', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Interprétation médicale et administrative', 'À l’hôpital, le patient doit comprendre exactement le diagnostic et le traitement. Nous proposons à Kiel des interprètes médicaux français sur place ou par vidéo, et nous accompagnons aussi les rendez-vous au service des étrangers, à l’aide sociale, à l’école et au tribunal – avec des interprètes assermentés pour le tribunal et le notaire.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Comment joindre le bureau de Kiel ?', 'Par téléphone ou WhatsApp au +49 160 956 27 666, 24 h/24 ; visite sur rendez-vous, Bothwellstraße 25.'], ['Traduisez-vous des documents maritimes ?', 'Oui, brevets, certificats de qualification et contrats d’engagement.']],
+    faqs: [['Comment joindre le bureau de Kiel ?', 'Par téléphone ou WhatsApp au +49 160 956 27 666 ; messages WhatsApp et e-mails reçus 24 h/24. Visite sur rendez-vous, Bothwellstraße 25.'], ['Traduisez-vous des documents maritimes ?', 'Oui, brevets, certificats de qualification et contrats d’engagement.']],
   }),
 
   // ───────────── Turkish ─────────────
@@ -236,7 +236,7 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     intro: 'Kiel’de yeminli tercüman – +49 160 956 27 666 (telefon ve WhatsApp): Türkçe belgelerinizi Ausländerbehörde, Standesamt, mahkemeler ve Kiel Üniversitesi için Almanca’ya onaylı olarak çeviriyoruz; Schleswig-Holstein genelinde sözlü tercüman sağlıyoruz.',
     local: ['Kiel’de sık gelen talepler', '• Tersane, liman ve lojistik çalışanları: ustalık ve iş belgeleri\n• Kiel Üniversitesi (CAU) öğrencileri: diploma ve transkript\n• Aileler: nikâh, doğum ve vatandaşlık için nüfus belgeleri\n• Hastalar ve UKSH gibi klinikler: tıbbi tercüman\n• Neumünster, Rendsburg, Eckernförde ve Plön’den müşteriler – online', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Hastanede ve resmî dairede tercüman', 'Hastanede teşhisi ve tedaviyi tam anlamak önemlidir; Kiel’de tıbbi tercümanlarımız yüz yüze veya görüntülü olarak yardımcı olur. Ausländerbehörde, sosyal daire, okul ve mahkeme randevularına da eşlik ediyoruz – mahkeme ve noter için yeminli tercümanlarla.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Kiel ofisine nasıl ulaşırım?', '+49 160 956 27 666 numarasını arayın veya WhatsApp’tan yazın – 7/24. Ziyaret randevu ile Bothwellstraße 25’te.'], ['Hastanede Türkçe tercüman var mı?', 'Evet, yüz yüze veya görüntülü olarak.']],
+    faqs: [['Kiel ofisine nasıl ulaşırım?', '+49 160 956 27 666 numarasını arayın veya WhatsApp’tan yazın. WhatsApp mesajlarını ve e-postaları 7/24 alıyoruz. Ziyaret randevu ile Bothwellstraße 25’te.'], ['Hastanede Türkçe tercüman var mı?', 'Evet, yüz yüze veya görüntülü olarak.']],
   }),
 
   // ───────────── Russian ─────────────
@@ -262,7 +262,7 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     intro: 'Присяжный переводчик в Киле – +49 160 956 27 666 (телефон и WhatsApp): заверенные переводы с русского на немецкий для ведомства по делам иностранцев, ЗАГСа, судов и университета Киля, а также устные переводчики по всему Шлезвиг-Гольштейну.',
     local: ['Типичные ситуации в Киле', '• Моряки, судостроители и логисты: дипломы, сертификаты и трудовые договоры\n• Студенты и учёные университета Киля (CAU)\n• Семьи: свидетельства для ЗАГСа, воссоединения семьи и натурализации\n• Пациенты и клиники, например UKSH: медицинский переводчик\n• Клиенты из Ноймюнстера, Рендсбурга, Эккернфёрде и Плёна – онлайн', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Медицинский и официальный перевод', 'В больнице пациент должен точно понимать диагноз и лечение. Наши медицинские переводчики в Киле помогают лично или по видео. Мы также сопровождаем встречи в ведомстве по делам иностранцев, социальной службе, школе и суде – для суда и нотариуса с присяжными переводчиками.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Как связаться с офисом в Киле?', 'Звоните или пишите в WhatsApp: +49 160 956 27 666, круглосуточно. Визит по записи – Bothwellstraße 25.'], ['Переводите ли вы морские дипломы?', 'Да, дипломы, сертификаты квалификации и контракты.']],
+    faqs: [['Как связаться с офисом в Киле?', 'Звоните или пишите в WhatsApp: +49 160 956 27 666. Сообщения в WhatsApp и e-mail принимаем круглосуточно. Визит по записи – Bothwellstraße 25.'], ['Переводите ли вы морские дипломы?', 'Да, дипломы, сертификаты квалификации и контракты.']],
   }),
 
   // ───────────── Ukrainian ─────────────
@@ -294,6 +294,6 @@ export const FOREIGN_UPGRADES_3 = Object.fromEntries(ring([
     intro: 'Присяжний перекладач у Кілі, в районі Гаарден (Bothwellstraße 25): завіряємо ваші українські документи німецькою для міських відомств, РАЦСу, судів та університету Кіля й організовуємо усних перекладачів по всьому Шлезвіг-Гольштейну. Телефон і WhatsApp: +49 160 956 27 666.',
     local: ['Типові ситуації в Кілі', '• Відомство у справах іноземців і Jobcenter Кіля: свідоцтва про народження та шлюб, атестати, довідки\n• Моряки, суднобудівники та логісти: дипломи й сертифікати\n• Студенти та науковці університету Кіля (CAU)\n• Пацієнти та клініки, наприклад UKSH: медичний перекладач\n• Клієнти з Ноймюнстера, Рендсбурга, Еккернферде та Плена – онлайн', [{ href: '/de/standorte/kiel/', label: 'Übersetzungsbüro Kiel (DE)' }, { href: '/de/standorte/kiel/medizinischer-dolmetscher/', label: 'Medizinischer Dolmetscher Kiel (DE)' }]],
     extra: ['Медичний та офіційний переклад', 'У лікарні пацієнт має точно розуміти діагноз і лікування. Наші медичні перекладачі в Кілі допомагають особисто або по відео. Ми також супроводжуємо зустрічі у відомстві у справах іноземців, соціальній службі, школі та суді – для суду й нотаріуса з присяжними перекладачами.', [{ href: '/de/standorte/kiel/ermaechtigter-uebersetzer/', label: 'Ermächtigter Übersetzer Kiel (DE)' }]],
-    faqs: [['Як зв’язатися з офісом у Кілі?', 'Телефонуйте або пишіть у WhatsApp: +49 160 956 27 666, цілодобово. Візит за записом – Bothwellstraße 25.'], ['Чи є український перекладач у лікарні?', 'Так, особисто або по відео.']],
+    faqs: [['Як зв’язатися з офісом у Кілі?', 'Телефонуйте або пишіть у WhatsApp: +49 160 956 27 666. Повідомлення у WhatsApp та електронні листи приймаємо цілодобово. Візит за записом – Bothwellstraße 25.'], ['Чи є український перекладач у лікарні?', 'Так, особисто або по відео.']],
   }),
 ]));

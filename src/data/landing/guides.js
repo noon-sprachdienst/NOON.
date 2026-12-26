@@ -55,7 +55,7 @@ export const GUIDE_PAGES = [
     ],
     faqs: [
       ['Kann ich eine beglaubigte Übersetzung sofort bekommen?', 'Im Express am selben Tag, meist innerhalb von 4–5 Stunden – wenn wir das Dokument früh am Tag erhalten.'],
-      ['Wird am Wochenende übersetzt?', 'Fragen Sie uns gern an – telefonisch sind wir rund um die Uhr erreichbar, und wir prüfen, was möglich ist.'],
+      ['Wird am Wochenende übersetzt?', 'Fragen Sie uns gern an – per WhatsApp, E-Mail oder Online-Formular geht das rund um die Uhr, und wir prüfen, was möglich ist.'],
       ['Wie lange dauert der Postversand?', 'Innerhalb Deutschlands meist 1–3 Tage nach Fertigstellung.'],
       ['Ist die PDF schon gültig?', 'Viele Stellen akzeptieren sie für den ersten Schritt; das Original kommt per Post nach.'],
     ],
